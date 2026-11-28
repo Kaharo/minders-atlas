@@ -52,7 +52,7 @@ export function AtlasPage() {
   const counts = useMemo(() => { const c: Record<string, number> = {}; entries.forEach(e => { c[e.domain.domain] = (c[e.domain.domain] ?? 0) + 1; }); return c; }, [entries]);
   const narrowNow = cw < 760;
   // простой режим: точки записей появляются, когда человек открыл список, выбрал область или запись
-  const browse = simple && !narrowNow && !req;
+  const browse = simple && !req;
   const ptsOn = req ? false : browse || !simple || (narrowNow ? sheet === 'points' : show.list) || !!f.zone || !!key || tr.hits.length > 0;
   const points: ArchPoint[] = useMemo(() => (ptsOn ? entries.map((e, i) => ({ id: e.key, n: i + 1, title: pick(e.title), color: S === 'glossary' ? BLOCK_BY_ID[e.domain.domain as BlockId]?.color ?? entryColor(e) : entryColor(e), dom: e.domain.domain })) : []), [entries, pick, ptsOn, S]);
   const pointsKey = useMemo(() => S + ':' + locale + ':' + points.length, [S, locale, points.length]);
@@ -98,12 +98,12 @@ export function AtlasPage() {
     <div className={s.stage}>
       <ArchMap modelId={modelId} focus={S === 'incidents' ? 'incidents' : S === 'glossary' ? 'learn' : 'glossary'} points={points} pointsKey={pointsKey} selected={key ?? null} hitsKey={tr.hits.map(h => h.id).join(',')} zone={f.zone || null} zoneCounts={zoneCounts} supportKey={support.key}
         stepKey={cur?.key ?? null} stepN={tr.runId * 1000 + (tr.step ?? -1)} stepTitle={cur?.title} stepDone={cur?.done} stepColor={cur?.color}
-        insetL={dock ? sideW + 34 : asideW ? asideW + 34 : 16} insetR={leftW ? leftW + 34 : 16} insetT={narrow ? (tr.steps ? 150 : 124) : dock ? 46 : 190} insetB={narrow ? (learn ? 250 : 64) : timeOn ? 132 : dock ? (cw < 1320 ? 150 : 104) : 104} plain={simple} browse={browse} en={locale === 'en'} hwDock="bottom" hwHidden onPoint={go} onZone={onZone} onHw={setHw} onModelClick={() => (simple ? setShow(v => ({ ...v, model: !v.model })) : setPicker(true))} />
-      {!dock && <PromptBar onSubmit={onSubmit} steps={tr.steps} step={tr.step} open={tr.open} hits={tr.hits} hitLabel={id => { const e = entries.find(x => x.key === id); return e ? { label: pick(e.title).length > 26 ? pick(e.title).slice(0, 25) + '…' : pick(e.title), color: entryColor(e) } : null; }} onHit={go} onJump={tr.jump} onClear={tr.clearHits}
+        insetL={dock ? sideW + 34 : asideW ? asideW + 34 : 16} insetR={leftW ? leftW + 34 : 16} insetT={narrow ? (browse ? 16 : tr.steps ? 150 : 124) : dock ? 46 : 190} insetB={narrow ? (learn ? 250 : 64) : timeOn ? 132 : dock ? (cw < 1320 ? 150 : 104) : 104} plain={simple} browse={browse} en={locale === 'en'} hwDock="bottom" hwHidden onPoint={go} onZone={onZone} onHw={setHw} onModelClick={() => (simple ? setShow(v => ({ ...v, model: !v.model })) : setPicker(true))} />
+      {!dock && !browse && <PromptBar onSubmit={onSubmit} steps={tr.steps} step={tr.step} open={tr.open} hits={tr.hits} hitLabel={id => { const e = entries.find(x => x.key === id); return e ? { label: pick(e.title).length > 26 ? pick(e.title).slice(0, 25) + '…' : pick(e.title), color: entryColor(e) } : null; }} onHit={go} onJump={tr.jump} onClear={tr.clearHits}
         showSamples={!narrow && cw >= 460} cardBottom={narrow ? 60 : timeOn ? 150 : 60} style={{ top: narrow ? 12 : 92, width: narrow ? 'calc(100% - 36px)' : `min(520px, calc(100% - ${2 * (Math.max(leftW, asideW) + 46)}px))` }} />}
       {list.loading && !list.data && <span className={s.status}>{t('Загружаю записи…', 'Loading entries…')}</span>}
       {list.error && <span className={s.status} style={{ color: '#b91c1c' }}>{list.error}</span>}
-      {dock && browse && (
+      {dock && browse && !narrow && (
         <div className={s.side} style={{ width: sideW }}>
           <div className={s.sideList}>{blockEl}{listEl}</div>
         </div>

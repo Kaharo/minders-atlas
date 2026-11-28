@@ -76,7 +76,7 @@ export function RecordCard({ section, recordKey, modelId, onClose, onOpen, onMod
               <EntryGlyph domain={x.domain ?? 'd_models'} color={color} seed={x.id * 131} />
               <dl className={s.facts}>
                 <dt>{L.found[li]}</dt><dd className={s.mono}>{dateLabel(x.date, en)}</dd>
-                <dt>{L.where[li]}</dt><dd>{pick(x.origin) || '—'}</dd>
+                {(pick(x.origin) || section !== 'glossary') && <><dt>{L.where[li]}</dt><dd>{pick(x.origin) || '—'}</dd></>}
                 <dt>{t('статус', 'status')}</dt><dd style={{ display: 'flex', alignItems: 'center', gap: 6, color: x.status !== 'draft' && x.sources.length ? '#15803d' : '#a16207' }}><i style={{ width: 6, height: 6, borderRadius: '50%', background: 'currentColor' }} />{status}</dd>
                 {x.aliases.length > 0 && <><dt>{t('также', 'also')}</dt><dd>{x.aliases.join(' · ')}</dd></>}
               </dl>

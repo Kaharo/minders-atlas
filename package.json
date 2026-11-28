@@ -10,6 +10,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.server.json --noEmit",
     "preview": "vite preview",
     "data:check": "node scripts/validate-data.mjs",
+    "test:ui": "node tests/ui-layout.mjs",
     "db:migrate": "node scripts/migrate.mjs",
     "db:seed": "node scripts/seed.mjs",
     "db:local": "node scripts/migrate.mjs && node scripts/seed.mjs"

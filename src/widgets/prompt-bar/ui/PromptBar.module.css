@@ -39,7 +39,7 @@
 .cardDock { position: static; transform: none; width: 100%; max-width: none; flex: none; }
 
 /* шаги в колонке: текущий раскрывается с описанием, остальные свёрнуты */
-.acc { display: flex; flex-direction: column; gap: 1px; padding: 5px; border-radius: 18px; background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, 0.75); pointer-events: auto; }
+.acc { display: flex; flex-direction: column; gap: 1px; padding: 5px; border-radius: 20px; background: rgba(255, 255, 255, 0.5); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, 0.75); pointer-events: auto; }
 .item { border-radius: 14px; }
 .itemCur { background: #fff; box-shadow: 0 6px 22px rgba(16, 24, 64, 0.12); animation: stepIn 0.7s ease-out; }
 .acc .st { width: 100%; font-size: 12px; padding: 6px 11px; border-radius: 12px; gap: 8px; text-align: left; }

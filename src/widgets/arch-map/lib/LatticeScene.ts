@@ -203,7 +203,7 @@ export class ArchScene {
     const now = performance.now(), dt = Math.min(0.05, (ts - (this._last || ts)) / 1000); this._last = ts;
     const t = ts - this._t0, W = this.W, H = this.H, dpr = this.dpr, pr = this.props, P = this.panes, B = this.blocks;
     const IL = pr.insetL != null ? pr.insetL : 16, IR = pr.insetR != null ? pr.insetR : 16, IT = pr.insetT != null ? pr.insetT : 70, IB = pr.insetB != null ? pr.insetB : 80, AW = Math.max(240, W - IL - IR), AH = Math.max(240, H - IT - IB);
-    const U = this._U = Math.min(AW / (2 * this.Xh * 0.95 + 1.5), AH / (this.sM - this.YI + 1.1)) * this.zoom, ox = IL + AW / 2, oy = IT + AH / 2 + (this.sM + this.YI - 0.1) / 2 * U, fz = U * 16;
+    const U = this._U = Math.min(Math.max(190, AW - (pr.browse ? 20 : 150)) / (2 * this.Xh * 0.95 + 1.5), AH / (this.sM - this.YI + 1.1)) * this.zoom, ox = IL + AW / 2, oy = IT + AH / 2 + (this.sM + this.YI - 0.1) / 2 * U, fz = U * 16;
     const yaw = 0.4 + this.yawOff + Math.sin(t * 0.00013) * 0.035, tilt = 0.23 + this.pitchOff + Math.sin(t / 7000) * 0.012;
     const cy1 = Math.cos(yaw), sy1 = Math.sin(yaw), cx1 = Math.cos(tilt), sx1 = Math.sin(tilt);
     const born = Math.min(1, (now - this._born) / 1100), fan = 0.35 + 0.65 * (1 - Math.pow(1 - born, 3));
@@ -297,7 +297,8 @@ export class ArchScene {
   /** Подписи: одно название цветом блока, без плашек. */
   _labels(prj, U, dimOf) {
     const c = this.ctx, B = this.blocks, li = this.props.en ? 1 : 0, at = this.at && this.props.stepKey ? this.at : null, zone = this.props.zone;
-    const put = (p, dx, dy, key, ink, al, size, alpha, on) => { c.font = (on ? '700 ' : '600 ') + (size || 13.5) + 'px Geist, system-ui, sans-serif'; c.textAlign = al || 'center'; c.textBaseline = 'middle'; c.globalAlpha = alpha; c.lineWidth = 3.5; c.strokeStyle = 'rgba(246,247,251,0.85)'; c.strokeText(TXT[key][li], p[0] + dx, p[1] + dy); c.fillStyle = ink; c.fillText(TXT[key][li], p[0] + dx, p[1] + dy); c.globalAlpha = 1; };
+    let lx0 = 1e9, lx1 = -1e9; // крайние точки подписей: по ним тест вёрстки проверяет, что подписи не ушли за край
+    const put = (p, dx, dy, key, ink, al, size, alpha, on) => { c.font = (on ? '700 ' : '600 ') + (size || 13.5) + 'px Geist, system-ui, sans-serif'; { const w = c.measureText(TXT[key][li]).width, x0 = p[0] + dx - (al === 'right' ? w : al === 'left' ? 0 : w / 2); if (x0 < lx0) lx0 = x0; if (x0 + w > lx1) lx1 = x0 + w; } c.textAlign = al || 'center'; c.textBaseline = 'middle'; c.globalAlpha = alpha; c.lineWidth = 3.5; c.strokeStyle = 'rgba(246,247,251,0.85)'; c.strokeText(TXT[key][li], p[0] + dx, p[1] + dy); c.fillStyle = ink; c.fillText(TXT[key][li], p[0] + dx, p[1] + dy); c.globalAlpha = 1; };
     // в просмотре раздела подписи скрыты: название блока появляется только под указателем или у выбранной области
     const br = !!this.props.browse, hz = this.state.hover && this.state.hover.indexOf('z:') === 0 ? this.state.hover.slice(2) : null, vis = (id) => !br || ZONE[id] === hz || ZONE[id] === zone;
     const act = { gi: at === 'd_trust', ctx: at === 'd_context', model: at === 'core' || at === 'tok' || at === 'emb' || at === 'kv', go: at === 'd_trust_out', mem: at === 'd_context' || at === 'd_quality', perm: at === 'perm', tools: at === 'd_runtime' };
@@ -316,5 +317,6 @@ export class ArchScene {
     put(prj(-this.Xh, this.YI, -Math.max(0.6, this.sM * 0.95)), -2, 17, 'obs', INK.quality, 'left', 13.5, zone && zone !== 'd_quality' ? 0.4 : this.at === 'd_quality' && at ? 1 : 0.86, this.at === 'd_quality' && !!at);
     put(prj(g.x0, 0.1, -g.s), -16, 0, 'req', INK.req, 'right', 13.5, at === 'in' ? 1 : 0.86, at === 'in');
     put(prj(o.x1, 0, o.s), 16, 0, 'ans', INK.req, 'left', 13.5, at === 'out' ? 1 : 0.86, at === 'out');
+    { const v = Math.round(lx0) + ',' + Math.round(lx1) + ',' + Math.round(this.W); if (v !== this._lxs) { this._lxs = v; this.canvas.dataset.labels = v; } }
   }
 }

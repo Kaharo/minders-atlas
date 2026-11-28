@@ -37,6 +37,7 @@ function Plates({ gb, need, label }: { gb: number; need: number; label: string }
       }
     }
   }, [gb, need, cnt, shown, cols, rows, pw, ph, W, H, PX]);
+  if (room < 34) return <span ref={box} className={s.plates} />;
   return <span ref={box} className={s.plates}><canvas ref={ref} style={{ width: W, height: H }} role="img" aria-label={label} />{cnt > shown && <i className={s.more}>+{cnt - shown}</i>}</span>;
 }
 

@@ -126,13 +126,13 @@
    "where": "OpenAI, ChatGPT",
    "title": "Память ChatGPT",
    "text": "Ассистент запоминает факты о пользователе между разговорами.",
-   "response": "Модель сама сохраняет или обновляет заметки о пользователе. Пользователь видит сохранённое, может удалить отдельные записи или отключить память; есть временный чат без памяти."
+   "response": "Ассистент сохраняет отдельные факты о пользователе и опирается на прошлые разговоры, а при новом диалоге подходящие сведения добавляются в контекст модели. Сама модель при этом не меняется: память хранится отдельно, и её можно посмотреть, исправить или отключить. Риск — запись ложных сведений через подсунутый текст, которая потом влияет на все диалоги."
   },
   "en": {
    "where": "OpenAI, ChatGPT",
    "title": "ChatGPT memory",
    "text": "The assistant remembers facts about the user across conversations.",
-   "response": "The model saves or updates notes about the user. The user can see what is saved, delete entries or turn memory off; a temporary chat runs without memory."
+   "response": "The assistant saves individual facts about the user and draws on earlier conversations; in a new chat, relevant items are added to the model's context. The model itself does not change: memory is stored separately and can be viewed, corrected or turned off. The risk is false entries written through planted text, which then influence every later conversation."
   },
   "sources": [
    {
@@ -151,13 +151,13 @@
    "where": "Microsoft 365 Copilot",
    "title": "Copilot в Microsoft Word",
    "text": "Ассистент пишет черновик, переписывает и суммирует документ прямо в Word.",
-   "response": "Запрос дополняется данными из Microsoft Graph — документами, письмами, встречами — только в пределах прав пользователя. Результат возвращается в Word как черновик или правка, которую пользователь принимает или отклоняет."
+   "response": "Ассистент встроен в редактор и видит открытый документ, а через Microsoft Graph может обращаться к другим файлам и письмам пользователя. Запрос вместе с этим контекстом уходит в языковую модель, а ответ вставляется в документ как черновик. Это пример того, как модель становится частью привычного приложения, а не отдельным чатом."
   },
   "en": {
    "where": "Microsoft 365 Copilot",
    "title": "Copilot in Microsoft Word",
    "text": "The assistant drafts, rewrites and summarises a document inside Word.",
-   "response": "The request is grounded in Microsoft Graph data — documents, email, meetings — within the user's permissions only. The result returns to Word as a draft or edit the user accepts or rejects."
+   "response": "The assistant is built into the editor and sees the open document; through Microsoft Graph it can reach the user's other files and emails. The request and that context go to a language model, and the answer is inserted into the document as a draft. It is an example of a model becoming part of a familiar application rather than a separate chat."
   },
   "sources": [
    {
@@ -176,13 +176,13 @@
    "where": "OpenAI API",
    "title": "Вызов функций (function calling)",
    "text": "Модель отвечает не текстом, а запросом на вызов функции с аргументами.",
-   "response": "Разработчик описывает функции JSON-схемой, модель возвращает имя функции и аргументы. Выполняет вызов само приложение — модель только предлагает действие."
+   "response": "Разработчик передаёт модели список функций с именами, описаниями и схемой аргументов. Если модель решает, что нужна функция, она возвращает её имя и аргументы в формате JSON. Код приложения сам выполняет вызов и отдаёт результат модели. Сама модель ничего не исполняет: она только формулирует запрос, и это главный рубеж контроля."
   },
   "en": {
    "where": "OpenAI API",
    "title": "Function calling",
    "text": "The model answers with a request to call a function with arguments instead of text.",
-   "response": "The developer describes functions with a JSON schema; the model returns a function name and arguments. The application performs the call — the model only proposes it."
+   "response": "The developer gives the model a list of functions with names, descriptions and an argument schema. If the model decides a function is needed, it returns the name and arguments as JSON. The application code makes the call and hands the result back. The model itself executes nothing; it only phrases the request, and that is the main point of control."
   },
   "sources": [
    {
@@ -207,13 +207,13 @@
    "where": "Anthropic, открытый стандарт",
    "title": "Model Context Protocol (MCP)",
    "text": "Единый протокол подключения инструментов и данных к ассистентам.",
-   "response": "Инструменты и источники данных публикуются как MCP-серверы; клиент (ассистент, IDE) узнаёт их возможности и вызывает по одному протоколу. Одна интеграция работает с разными моделями и приложениями."
+   "response": "Приложение с моделью (хост) подключается к серверам MCP, и каждый сервер объявляет, что он умеет: инструменты, ресурсы с данными, готовые промпты. Обмен идёт сообщениями JSON-RPC. Написав сервер один раз, его можно подключить к любому совместимому ассистенту, и не нужно делать отдельную интеграцию под каждую пару «модель — сервис»."
   },
   "en": {
    "where": "Anthropic, open standard",
    "title": "Model Context Protocol (MCP)",
    "text": "One protocol for connecting tools and data to assistants.",
-   "response": "Tools and data sources are exposed as MCP servers; a client (assistant, IDE) discovers their capabilities and calls them over one protocol. One integration works across models and apps."
+   "response": "An application with a model (the host) connects to MCP servers, and each server declares what it offers: tools, data resources, ready-made prompts. They exchange JSON-RPC messages. A server written once can be plugged into any compatible assistant, with no separate integration for every model–service pair."
   },
   "sources": [
    {
@@ -241,13 +241,13 @@
    "where": "Anthropic, Claude",
    "title": "Управление компьютером (computer use)",
    "text": "Модель работает с интерфейсом компьютера как человек.",
-   "response": "Модель получает скриншоты и отдаёт действия: движение курсора, клики, ввод текста. Выпущено как бета с рекомендацией запускать в изолированной виртуальной машине."
+   "response": "Модель получает снимок экрана, решает, куда нажать или что ввести, и возвращает действие: координаты клика, текст, сочетание клавиш. Окружение выполняет действие и присылает новый снимок, и так по кругу. Это позволяет работать с программами, у которых нет API, но каждый шаг медленный и требует ограничений: агент видит всё, что на экране, включая чужие инструкции."
   },
   "en": {
    "where": "Anthropic, Claude",
    "title": "Computer use",
    "text": "The model operates a computer interface the way a person does.",
-   "response": "The model receives screenshots and returns actions: cursor moves, clicks, typing. Released as a beta with guidance to run it in an isolated virtual machine."
+   "response": "The model receives a screenshot, decides where to click or what to type, and returns an action: click coordinates, text, a key combination. The harness performs it and sends back a new screenshot, and the cycle repeats. This lets an agent use software that has no API, but every step is slow and needs limits: the agent sees everything on screen, including instructions planted by others."
   },
   "sources": [
    {
@@ -4426,13 +4426,13 @@
    "where": "",
    "title": "Память агента",
    "text": "Сохранённая информация, которую агент использует за пределами текущего входа модели.",
-   "response": ""
+   "response": "Модель помнит только то, что находится в её контекстном окне. Память агента — это внешнее хранилище: файлы, база, векторный индекс, куда записывают важное и откуда нужное возвращают в контекст. Главные вопросы проектирования: что записывать, когда доставать и кто может менять записи, потому что отравленная память действует долго."
   },
   "en": {
    "where": "",
    "title": "Agent memory",
    "text": "Stored information an agent can use beyond the immediate model input.",
-   "response": ""
+   "response": "A model remembers only what is in its context window. Agent memory is external storage: files, a database, a vector index, where important things are written and from which the relevant ones are returned to context. The main design questions are what to write, when to retrieve and who may change entries, because poisoned memory keeps acting for a long time."
   },
   "sources": [
    {
@@ -4454,13 +4454,13 @@
    "where": "",
    "title": "Контрольная точка состояния",
    "text": "Сохранённое состояние выполнения для продолжения процесса или создания новой ветки.",
-   "response": ""
+   "response": "После каждого шага процесс сохраняет снимок своего состояния. К снимку можно вернуться: продолжить после сбоя, показать человеку и дождаться решения, откатиться к более раннему шагу и пойти другим путём. Для отладки агентов это способ воспроизвести ошибку с того места, где она возникла."
   },
   "en": {
    "where": "",
    "title": "Checkpoint",
    "text": "A saved execution state from which a workflow can resume or branch.",
-   "response": ""
+   "response": "After each step the process saves a snapshot of its state. The snapshot can be returned to: to resume after a failure, to show a person and wait for a decision, to roll back to an earlier step and take another path. For debugging agents it is a way to reproduce an error from the point where it arose."
   },
   "sources": [
    {
@@ -4481,13 +4481,13 @@
    "where": "",
    "title": "История диалога",
    "text": "Упорядоченная запись сообщений, которыми обменялись участники диалога.",
-   "response": ""
+   "response": "Модель не хранит прошлые реплики: приложение при каждом запросе заново отправляет ей весь диалог. Поэтому история растёт вместе с разговором, занимает контекстное окно и увеличивает стоимость каждого следующего сообщения. Когда она перестаёт помещаться, её обрезают, сжимают или выносят часть во внешнюю память."
   },
   "en": {
    "where": "",
    "title": "Conversation history",
    "text": "The ordered record of messages exchanged in a conversation.",
-   "response": ""
+   "response": "The model does not store earlier turns: the application resends the whole dialogue with every request. The history therefore grows with the conversation, fills the context window and raises the cost of every next message. When it no longer fits, it is truncated, summarised or partly moved to external memory."
   },
   "sources": [
    {
@@ -4508,13 +4508,13 @@
    "where": "",
    "title": "Суммаризация диалога",
    "text": "Создание сокращённого представления диалога для последующего использования.",
-   "response": ""
+   "response": "Когда диалог приближается к пределу контекста, старые сообщения заменяют кратким пересказом, который пишет сама модель, а недавние оставляют как есть. Разговор может продолжаться дольше, чем позволяет окно. При пересказе теряются детали, и то, что модель сочла неважным, позже уже не восстановить."
   },
   "en": {
    "where": "",
    "title": "Conversation summarization",
    "text": "Producing a shorter account of a conversation for later use.",
-   "response": ""
+   "response": "When a dialogue nears the context limit, older messages are replaced by a short summary written by the model, and recent ones are kept as they are. The conversation can run longer than the window allows. Summaries lose detail, and what the model judged unimportant cannot be recovered later."
   },
   "sources": [
    {
@@ -4539,13 +4539,13 @@
    "where": "",
    "title": "Эпизодическая память",
    "text": "Записи прошлых событий или взаимодействий, полезные для дальнейших действий.",
-   "response": ""
+   "response": "Агент записывает, что произошло: какая была задача, что он сделал, чем кончилось. При похожей задаче эти записи находят и добавляют в контекст как примеры удачных и неудачных решений. Так агент учится на собственном опыте без дообучения модели."
   },
   "en": {
    "where": "",
    "title": "Episodic memory",
    "text": "Records of previous events or interactions useful for future behavior.",
-   "response": ""
+   "response": "The agent records what happened: what the task was, what it did, how it ended. For a similar task those records are retrieved and added to context as examples of what worked and what did not. This is how an agent learns from its own experience without retraining the model."
   },
   "sources": [
    {
@@ -4567,13 +4567,13 @@
    "where": "",
    "title": "Долговременная память",
    "text": "Информация, сохраняемая для повторного использования между сессиями или задачами.",
-   "response": ""
+   "response": "Сведения сохраняются во внешнем хранилище и переживают конец диалога: предпочтения пользователя, факты о проекте, итоги прошлой работы. В начале новой сессии или по запросу нужные записи находят и кладут в контекст. Качество зависит от поиска: память, которую не удалось вовремя достать, бесполезна, а устаревшая вредит."
   },
   "en": {
    "where": "",
    "title": "Long-term memory",
    "text": "Information retained for reuse across separate sessions or tasks.",
-   "response": ""
+   "response": "Information is kept in external storage and outlives the conversation: user preferences, project facts, results of earlier work. At the start of a new session or on demand the relevant entries are found and placed in context. Quality depends on retrieval: memory that cannot be found in time is useless, and stale memory does harm."
   },
   "sources": [
    {
@@ -4595,13 +4595,13 @@
    "where": "",
    "title": "Консолидация памяти",
    "text": "Объединение и обновление сохранённой информации в более полезные устойчивые представления.",
-   "response": ""
+   "response": "Сырые записи о прошлых диалогах периодически перерабатываются: повторы объединяются, противоречия разрешаются в пользу более свежих данных, из отдельных случаев выводятся общие правила. Обычно это делает отдельный фоновый проход модели. Без консолидации память разрастается и начинает возвращать устаревшие или противоречивые сведения."
   },
   "en": {
    "where": "",
    "title": "Memory consolidation",
    "text": "Combining and updating stored information into more useful persistent representations.",
-   "response": ""
+   "response": "Raw records of past conversations are periodically reworked: duplicates are merged, contradictions resolved in favour of newer data, and general rules drawn from individual cases. Usually a separate background model pass does this. Without consolidation memory swells and starts returning stale or conflicting information."
   },
   "sources": [
    {
@@ -4626,13 +4626,13 @@
    "where": "",
    "title": "Процедурная память",
    "text": "Сохранённые инструкции и процедуры выполнения задач.",
-   "response": ""
+   "response": "Это знание о том, как делать: инструкции, чек-листы, системные промпты, навыки, отлаженные последовательности шагов. Агент может пополнять её сам, записывая способ, который сработал. В отличие от фактов, процедурная память меняет само поведение агента, поэтому её изменения требуют особого контроля."
   },
   "en": {
    "where": "",
    "title": "Procedural memory",
    "text": "Stored instructions or procedures describing how to perform tasks.",
-   "response": ""
+   "response": "This is knowledge of how to do things: instructions, checklists, system prompts, skills, proven sequences of steps. An agent can add to it itself by recording an approach that worked. Unlike facts, procedural memory changes the agent's behaviour, so changes to it need particular control."
   },
   "sources": [
    {
@@ -4654,13 +4654,13 @@
    "where": "",
    "title": "Семантическая память",
    "text": "Сохранённые факты и общие знания, а не записи отдельных эпизодов.",
-   "response": ""
+   "response": "Здесь хранятся утверждения, верные вне конкретного эпизода: «клиент работает в такой-то отрасли», «в проекте используется такая-то база». Их обычно извлекают из диалогов и держат как записи профиля или узлы графа знаний. Такую память проще проверять и исправлять, чем сырые записи разговоров."
   },
   "en": {
    "where": "",
    "title": "Semantic memory",
    "text": "Stored facts and general knowledge, rather than records of individual experiences.",
-   "response": ""
+   "response": "It holds statements that are true beyond any one episode: \"the client works in such-and-such an industry\", \"the project uses this database\". They are usually extracted from conversations and kept as profile entries or knowledge-graph nodes. Such memory is easier to audit and correct than raw conversation logs."
   },
   "sources": [
    {
@@ -4682,13 +4682,13 @@
    "where": "",
    "title": "Сессия",
    "text": "Ограниченный период взаимодействия со связанным контекстом и состоянием.",
-   "response": ""
+   "response": "В пределах сессии сохраняются история сообщений, промежуточное состояние и открытые ресурсы; по её идентификатору запросы связываются между собой. Когда сессия заканчивается, всё это исчезает, если не было записано в долговременную память. Границы сессии определяют, что агент помнит по умолчанию и чьи данные не должны смешиваться."
   },
   "en": {
    "where": "",
    "title": "Session",
    "text": "A bounded interaction period with associated execution context and state.",
-   "response": ""
+   "response": "Within a session the message history, intermediate state and open resources are kept; its identifier ties requests together. When the session ends all of this is gone unless it was written to long-term memory. Session boundaries define what the agent remembers by default and whose data must not be mixed."
   },
   "sources": [
    {
@@ -4713,13 +4713,13 @@
    "where": "",
    "title": "Общая память агентов",
    "text": "Хранилище памяти, доступное нескольким агентам по установленным правилам доступа.",
-   "response": ""
+   "response": "Несколько агентов читают и пишут в одно хранилище: общий список задач, доску с находками, базу знаний команды. Это избавляет от пересылки всего контекста при передаче работы. Нужны правила: кто что может менять и как разрешать конфликты записей, иначе ошибка или вредная запись одного агента разойдётся по всем."
   },
   "en": {
    "where": "",
    "title": "Shared agent memory",
    "text": "A memory store accessible to multiple agents under defined access rules.",
-   "response": ""
+   "response": "Several agents read from and write to one store: a shared task list, a board of findings, a team knowledge base. This avoids sending the whole context at every handoff. Rules are needed: who may change what and how conflicting writes are resolved; otherwise one agent's mistake or harmful entry spreads to all."
   },
   "sources": [
    {
@@ -4744,13 +4744,13 @@
    "where": "",
    "title": "Кратковременная память",
    "text": "Информация, поддерживаемая внутри текущего диалога или потока задачи.",
-   "response": ""
+   "response": "Это то, что сейчас находится в контекстном окне: последние сообщения, результаты инструментов, заметки по текущей задаче. Модель обращается к этим сведениям напрямую, без поиска. Объём ограничен размером окна, и после конца диалога всё пропадает, если не перенести важное в долговременную память."
   },
   "en": {
    "where": "",
    "title": "Short-term memory",
    "text": "Information maintained within the current conversation or task thread.",
-   "response": ""
+   "response": "This is what is in the context window right now: recent messages, tool results, notes on the current task. The model uses this information directly, without retrieval. Its size is limited by the window, and once the conversation ends it is gone unless the important parts are moved to long-term memory."
   },
   "sources": [
    {
@@ -4772,13 +4772,13 @@
    "where": "",
    "title": "Состояние",
    "text": "Информация, описывающая текущую ситуацию системы на определённом шаге.",
-   "response": ""
+   "response": "Состояние включает всё, что нужно для следующего шага: сообщения, план, результаты инструментов, счётчики, флаги. Его хранит окружение, а не модель; модель на каждом шаге получает ту часть, которую ей передали в контексте. Явно описанное состояние позволяет остановить процесс, возобновить его и понять, почему агент поступил так, а не иначе."
   },
   "en": {
    "where": "",
    "title": "State",
    "text": "The information representing a system's current situation at a given step.",
-   "response": ""
+   "response": "State includes everything needed for the next step: messages, the plan, tool results, counters, flags. The harness holds it, not the model; at each step the model receives the part passed to it in context. Explicitly defined state makes it possible to pause a process, resume it and understand why the agent acted as it did."
   },
   "sources": [
    {
@@ -4803,13 +4803,13 @@
    "where": "",
    "title": "Сохранение состояния",
    "text": "Сохранение состояния выполнения за пределами одного запроса или жизни процесса.",
-   "response": ""
+   "response": "Состояние записывается в базу или на диск после каждого шага и не зависит от того, жив ли процесс, который его создал. Благодаря этому диалог можно продолжить на другой день, длительную задачу — после перезапуска сервера, а работу агента — на другой машине. Без сохранения любой сбой означает начало с нуля."
   },
   "en": {
    "where": "",
    "title": "State persistence",
    "text": "Retaining execution state beyond one process lifetime or request.",
-   "response": ""
+   "response": "State is written to a database or disk after every step and does not depend on whether the process that created it is still alive. A conversation can thus continue another day, a long task after a server restart, an agent's work on another machine. Without persistence any failure means starting from scratch."
   },
   "sources": [
    {
@@ -4830,13 +4830,13 @@
    "where": "",
    "title": "Воспроизведение состояния",
    "text": "Восстановление или продолжение процесса по сохранённым состояниям либо событиям выполнения.",
-   "response": ""
+   "response": "По сохранённым контрольным точкам или журналу событий выполнение проигрывают заново: уже сделанные шаги берутся из записи, а не выполняются повторно. Это позволяет продолжить работу после сбоя и разобрать ошибку шаг за шагом. Можно вернуться к любому шагу, изменить состояние и посмотреть, как пошла бы работа дальше."
   },
   "en": {
    "where": "",
    "title": "State replay",
    "text": "Reconstructing or continuing a workflow using saved execution states or events.",
-   "response": ""
+   "response": "From saved checkpoints or an event log, execution is played again: steps already done are taken from the record instead of being run a second time. This allows work to continue after a failure and an error to be examined step by step. One can return to any step, change the state and see how the run would have gone from there."
   },
   "sources": [
    {
@@ -4857,13 +4857,13 @@
    "where": "",
    "title": "Пространство действий",
    "text": "Множество действий, доступных агенту в определённой среде.",
-   "response": ""
+   "response": "Пространство действий задаётся набором инструментов и их параметров: что агент может прочитать, изменить, отправить или удалить. Узкое пространство проще проверять и защищать, широкое даёт больше возможностей и больше способов ошибиться. Сужение набора действий под задачу — один из самых дешёвых способов повысить надёжность агента."
   },
   "en": {
    "where": "",
    "title": "Action space",
    "text": "The set of actions available to an agent in an environment.",
-   "response": ""
+   "response": "The action space is set by the available tools and their parameters: what the agent can read, change, send or delete. A narrow space is easier to test and secure; a wide one gives more capability and more ways to fail. Trimming the action set to the task is one of the cheapest ways to make an agent more reliable."
   },
   "sources": [
    {
@@ -4890,13 +4890,13 @@
    "where": "",
    "title": "Инженерное окружение агента",
    "text": "Программное окружение модели, управляющее выполнением, инструментами, состоянием и ограничениями агента.",
-   "response": ""
+   "response": "Окружение собирает контекст для модели, передаёт ей описания инструментов, исполняет вызовы, хранит состояние, проверяет вход и выход и записывает каждый шаг. Модель только предлагает следующий ход; всё остальное делает окружение. Поэтому одна и та же модель в разных окружениях ведёт себя по-разному, а многие сбои агентов относятся к окружению, а не к модели."
   },
   "en": {
    "where": "",
    "title": "Agent harness",
    "text": "Software surrounding a model that manages its execution, tools, state, and controls.",
-   "response": ""
+   "response": "The harness assembles the context for the model, passes it tool descriptions, executes calls, keeps state, checks input and output, and records every step. The model only proposes the next move; the harness does the rest. That is why the same model behaves differently in different harnesses, and why many agent failures belong to the harness rather than the model."
   },
   "sources": [
    {
@@ -4921,13 +4921,13 @@
    "where": "",
    "title": "Цикл агента",
    "text": "Повторяющаяся последовательность наблюдения, выбора действия, выполнения и учёта обратной связи.",
-   "response": ""
+   "response": "На каждом круге модель получает текущий контекст и либо отвечает, либо просит вызвать инструмент. Окружение исполняет вызов, добавляет результат в контекст и снова обращается к модели. Цикл заканчивается по условию остановки: готов ответ, исчерпан лимит шагов или бюджета, нужна помощь человека. Без явного условия агент может крутиться бесконечно."
   },
   "en": {
    "where": "",
    "title": "Agent loop",
    "text": "Repeatedly observing, deciding, acting, and incorporating resulting feedback.",
-   "response": ""
+   "response": "On each turn the model receives the current context and either answers or asks for a tool call. The harness runs the call, appends the result to the context and calls the model again. The loop ends on a stop condition: an answer is ready, the step or budget limit is reached, or a human is needed. Without an explicit condition an agent can spin forever."
   },
   "sources": [
    {
@@ -4952,13 +4952,13 @@
    "where": "",
    "title": "Агентный рабочий процесс",
    "text": "Процесс с решениями или действиями, выбираемыми моделью; степень автономности различается.",
-   "response": ""
+   "response": "Часть шагов задана заранее кодом, часть решает модель: какую ветку выбрать, какой инструмент вызвать, пора ли остановиться. Чем больше решений отдано модели, тем гибче процесс и тем труднее его предсказать и проверить. На практике начинают с жёсткого процесса и добавляют автономность только там, где она окупается."
   },
   "en": {
    "where": "",
    "title": "Agentic workflow",
    "text": "A workflow containing model-directed decisions or actions; the degree of autonomy varies.",
-   "response": ""
+   "response": "Some steps are fixed in code and some are decided by the model: which branch to take, which tool to call, whether to stop. The more decisions the model makes, the more flexible the process and the harder it is to predict and test. In practice teams start with a fixed process and add autonomy only where it pays off."
   },
   "sources": [
    {
@@ -4984,13 +4984,13 @@
    "where": "",
    "title": "ИИ-агент",
    "text": "Система, выбирающая и выполняющая действия для достижения цели по наблюдениям и обратной связи.",
-   "response": ""
+   "response": "Агент — это модель в цикле с инструментами: она смотрит на результат прошлого шага и сама выбирает следующий. В отличие от чат-бота, агент меняет что-то во внешнем мире: файлы, записи, письма, код. Отсюда и главный риск: ошибка или чужая инструкция превращается не в неверный текст, а в действие."
   },
   "en": {
    "where": "",
    "title": "AI agent",
    "text": "A system that selects and executes actions toward a goal using observations and feedback.",
-   "response": ""
+   "response": "An agent is a model in a loop with tools: it looks at the result of the last step and chooses the next one itself. Unlike a chatbot, an agent changes things in the outside world: files, records, emails, code. That is the main risk: a mistake or a planted instruction becomes an action, not just a wrong sentence."
   },
   "sources": [
    {
@@ -5015,13 +5015,13 @@
    "where": "",
    "title": "Автономный агент",
    "text": "Агент, продолжающий работу в делегированных пределах без постоянного вмешательства человека.",
-   "response": ""
+   "response": "Человек задаёт цель и границы: какие системы доступны, сколько можно потратить, какие действия требуют подтверждения. Внутри этих границ агент сам планирует и исполняет шаги и возвращается к человеку только с результатом или с вопросом. Автономность — это не свойство модели, а решение о том, сколько проверок снято."
   },
   "en": {
    "where": "",
    "title": "Autonomous agent",
    "text": "An agent that continues within delegated limits without continuous human intervention.",
-   "response": ""
+   "response": "A person sets the goal and the limits: which systems are available, how much may be spent, which actions need confirmation. Inside those limits the agent plans and acts on its own and comes back only with a result or a question. Autonomy is not a property of the model; it is a decision about how many checks have been removed."
   },
   "sources": [
    {
@@ -5042,13 +5042,13 @@
    "where": "",
    "title": "Браузерный агент",
    "text": "Агент, выполняющий задачи через веб-страницы и инструменты взаимодействия с браузером.",
-   "response": ""
+   "response": "Агент читает страницу как текст, дерево элементов или снимок экрана и выполняет клики, ввод и переходы. Он может заполнять формы и собирать данные с сайтов без API. Главная уязвимость — содержимое страниц: спрятанный на сайте текст агент может принять за инструкцию, поэтому таким агентам ограничивают доступ к аккаунтам и платежам."
   },
   "en": {
    "where": "",
    "title": "Browser agent",
    "text": "An agent performing tasks through web pages and browser interaction tools.",
-   "response": ""
+   "response": "The agent reads a page as text, an element tree or a screenshot and performs clicks, typing and navigation. It can fill in forms and collect data from sites that have no API. Its main weakness is page content: text hidden on a site may be taken as an instruction, so such agents are given limited access to accounts and payments."
   },
   "sources": [
    {
@@ -5073,13 +5073,13 @@
    "where": "",
    "title": "Агент разработки",
    "text": "Агент, изменяющий, запускающий, тестирующий или исследующий код для выполнения задач разработки.",
-   "response": ""
+   "response": "Агент читает репозиторий, правит файлы, запускает сборку и тесты и по их результатам исправляет собственные ошибки. Тесты дают ему быструю и объективную обратную связь, поэтому разработка стала первой областью, где агенты работают часами. Риски связаны с доступом: к ключам, к продакшену, к командам удаления."
   },
   "en": {
    "where": "",
    "title": "Coding agent",
    "text": "An agent that edits, runs, tests, or investigates software to complete development tasks.",
-   "response": ""
+   "response": "The agent reads the repository, edits files, runs the build and tests, and fixes its own mistakes from the results. Tests give it fast, objective feedback, which is why software development became the first field where agents work for hours. The risks come from access: to keys, to production, to delete commands."
   },
   "sources": [
    {
@@ -5104,13 +5104,13 @@
    "where": "",
    "title": "Проектирование инженерного окружения агента",
    "text": "Проектирование среды, ограничений и обратной связи для надёжной работы агентов.",
-   "response": ""
+   "response": "Вместо подбора формулировок промпта инженер проектирует всё вокруг модели: какие инструменты дать и как их описать, что класть в контекст, где ставить проверки, как показывать агенту результат его действий. Хорошее окружение делает правильное действие простым, а опасное — невозможным. На качество агента это часто влияет сильнее, чем смена модели."
   },
   "en": {
    "where": "",
    "title": "Harness engineering",
    "text": "Designing environments, constraints, and feedback loops that support reliable agent work.",
-   "response": ""
+   "response": "Instead of tuning prompt wording, the engineer designs everything around the model: which tools to give and how to describe them, what goes into context, where to place checks, how to show the agent the result of its actions. A good harness makes the right action easy and the dangerous one impossible. This often matters more for agent quality than switching models."
   },
   "sources": [
    {
@@ -5159,13 +5159,13 @@
    "where": "",
    "title": "Длительно работающий агент",
    "text": "Агент, поддерживающий работу над длительной задачей через возобновления или несколько контекстных окон.",
-   "response": ""
+   "response": "Задача не помещается в одно контекстное окно, поэтому агент сохраняет прогресс вовне: в файлы, заметки, список задач, контрольные точки. После сжатия контекста или перезапуска он читает эти записи и продолжает с того же места. Чем дольше работа, тем важнее чёткие промежуточные цели и проверки, иначе ошибки накапливаются незаметно."
   },
   "en": {
    "where": "",
    "title": "Long-running agent",
    "text": "An agent sustaining work across long tasks, resumptions, or multiple context windows.",
-   "response": ""
+   "response": "The task does not fit into one context window, so the agent keeps its progress outside: in files, notes, a task list, checkpoints. After context compaction or a restart it reads those records and carries on from the same place. The longer the work, the more clear milestones and checks matter; otherwise errors pile up unnoticed."
   },
   "sources": [
    {
@@ -5189,13 +5189,13 @@
    "where": "",
    "title": "Многоагентная система",
    "text": "Система, в которой несколько агентов взаимодействуют или координируют действия.",
-   "response": ""
+   "response": "Работа делится между агентами с разными ролями, инструментами или контекстом: один ищет, другой пишет, третий проверяет. Каждый держит в контексте только свою часть, и это позволяет распараллелить работу. Цена — координация: агенты теряют детали при передаче, дублируют друг друга и тратят в несколько раз больше токенов."
   },
   "en": {
    "where": "",
    "title": "Multi-agent system",
    "text": "A system in which multiple agents interact or coordinate.",
-   "response": ""
+   "response": "Work is split among agents with different roles, tools or context: one searches, another writes, a third reviews. Each keeps only its own part in context, which allows work to run in parallel. The price is coordination: agents lose detail at handoffs, duplicate each other and spend several times more tokens."
   },
   "sources": [
    {
@@ -5220,13 +5220,13 @@
    "where": "",
    "title": "Планировщик и исполнитель",
    "text": "Разделение формирования плана и выполнения предусмотренных им действий.",
-   "response": ""
+   "response": "Сначала модель составляет план из шагов, затем исполнитель, часто более дешёвая модель или обычный код, выполняет их по одному. План можно показать человеку и проверить до начала действий. Слабое место — жёсткость: если по ходу выяснилось что-то новое, план нужно пересоставлять, иначе исполнитель продолжит делать уже ненужное."
   },
   "en": {
    "where": "",
    "title": "Planner–executor",
    "text": "Separating the creation of a plan from carrying out its actions.",
-   "response": ""
+   "response": "First the model draws up a plan of steps; then an executor, often a cheaper model or plain code, carries them out one by one. The plan can be shown to a person and checked before anything happens. The weak point is rigidity: if something new turns up along the way, the plan has to be redrawn or the executor keeps doing work that no longer matters."
   },
   "sources": [
    {
@@ -5248,13 +5248,13 @@
    "where": "",
    "title": "Планирование",
    "text": "Выбор последовательности или структуры действий для достижения цели.",
-   "response": ""
+   "response": "Модель раскладывает цель на шаги до начала действий или пересматривает их по ходу. План хранится в контексте или во внешнем файле и служит агенту ориентиром, когда контекст заполняется деталями. Явный план легче проверить, чем цепочку отдельных решений, и он заметно повышает качество на длинных задачах."
   },
   "en": {
    "where": "",
    "title": "Planning",
    "text": "Choosing a sequence or structure of actions intended to achieve a goal.",
-   "response": ""
+   "response": "The model breaks the goal into steps before acting, or revises them as it goes. The plan lives in context or in an external file and keeps the agent oriented once context fills with detail. An explicit plan is easier to review than a chain of separate decisions, and it noticeably improves quality on long tasks."
   },
   "sources": [
    {
@@ -5279,13 +5279,13 @@
    "where": "",
    "title": "ReAct",
    "text": "Чередование рассуждений, действий и наблюдений в процессе работы языковой модели.",
-   "response": ""
+   "response": "Модель пишет короткое рассуждение о том, что делать дальше, затем вызывает инструмент, получает наблюдение и рассуждает снова. Рассуждение перед действием помогает выбрать правильный инструмент, а наблюдение после него — исправить ошибку. Эта схема 2022 года лежит в основе большинства сегодняшних агентных циклов."
   },
   "en": {
    "where": "",
    "title": "ReAct",
    "text": "Interleaving reasoning traces with actions and observations in a language-model workflow.",
-   "response": ""
+   "response": "The model writes a short thought about what to do next, calls a tool, receives an observation and reasons again. Thinking before acting helps it pick the right tool; the observation afterwards lets it correct a mistake. This 2022 pattern underlies most of today's agent loops."
   },
   "sources": [
    {
@@ -5340,13 +5340,13 @@
    "where": "",
    "title": "Рекурсивная языковая модель",
    "text": "Подход к инференсу с программной обработкой контекста и рекурсивными вызовами языковой модели.",
-   "response": ""
+   "response": "Длинный контекст не подаётся модели целиком, а хранится как переменная в среде выполнения кода. Модель пишет программу, которая режет его на части, ищет в нём и вызывает ту же или другую модель на фрагментах, а затем собирает ответ. Так можно обработать материал, который во много раз больше контекстного окна, не теряя качество на длинном входе."
   },
   "en": {
    "where": "",
    "title": "Recursive language model",
    "text": "An inference approach using programmatic context inspection and recursive language-model calls.",
-   "response": ""
+   "response": "A long context is not fed to the model whole; it is held as a variable in a code environment. The model writes a program that slices it, searches it and calls the same or another model on the fragments, then assembles the answer. This makes it possible to process material many times larger than the context window without the usual quality loss on long input."
   },
   "sources": [
    {
@@ -5368,13 +5368,13 @@
    "where": "",
    "title": "Рефлексия агента",
    "text": "Анализ промежуточных или прошлых результатов для следующего шага либо повторной попытки.",
-   "response": ""
+   "response": "После шага или неудачной попытки модель разбирает, что получилось и почему, и записывает вывод для следующей попытки. Проверять может та же модель, другая модель или внешний тест. Рефлексия полезна, когда есть объективный сигнал об ошибке; без него модель может уверенно «исправить» то, что было верным."
   },
   "en": {
    "where": "",
    "title": "Reflection",
    "text": "Reviewing intermediate or previous results to guide another attempt or next step.",
-   "response": ""
+   "response": "After a step or a failed attempt the model reviews what happened and why, and records the lesson for the next try. The reviewer may be the same model, another model or an external test. Reflection helps when there is an objective error signal; without one the model may confidently \"fix\" what was already right."
   },
   "sources": [
    {
@@ -5400,13 +5400,13 @@
    "where": "",
    "title": "Одноагентная система",
    "text": "Система с одним основным агентным циклом выполнения задачи.",
-   "response": ""
+   "response": "Один цикл, один контекст, один набор инструментов. Все сведения о задаче находятся в одном месте, поэтому ничего не теряется при передаче между агентами, а поведение проще отлаживать. С этого варианта рекомендуют начинать; к нескольким агентам переходят, когда контекст одного переполняется или работу действительно можно делать параллельно."
   },
   "en": {
    "where": "",
    "title": "Single-agent system",
    "text": "A system using one primary agent loop to pursue its task.",
-   "response": ""
+   "response": "One loop, one context, one set of tools. Everything known about the task sits in one place, so nothing is lost in handoffs and the behaviour is easier to debug. This is the recommended starting point; teams move to several agents when one context overflows or the work can truly run in parallel."
   },
   "sources": [
    {
@@ -5431,13 +5431,13 @@
    "where": "",
    "title": "Субагент",
    "text": "Агент, которому координирующий компонент делегирует ограниченную подзадачу.",
-   "response": ""
+   "response": "Главный агент формулирует подзадачу и запускает отдельного агента с чистым контекстом и своим набором инструментов. Субагент делает работу и возвращает короткий итог, а его промежуточные шаги в контекст главного не попадают. Это экономит контекст и позволяет вести несколько подзадач одновременно; качество зависит от того, насколько точно поставлена подзадача."
   },
   "en": {
    "where": "",
    "title": "Subagent",
    "text": "An agent delegated a bounded subtask by another coordinating component.",
-   "response": ""
+   "response": "The main agent defines a subtask and starts a separate agent with a clean context and its own tools. The subagent does the work and returns a short summary; its intermediate steps never enter the main context. This saves context and lets several subtasks run at once; quality depends on how precisely the subtask was stated."
   },
   "sources": [
    {
@@ -5462,13 +5462,13 @@
    "where": "",
    "title": "Декомпозиция задачи",
    "text": "Разделение задачи на части, которые можно решить и объединить.",
-   "response": ""
+   "response": "Большую задачу делят на части, каждая из которых помещается в один вызов модели или в работу одного агента, а потом собирают результаты. Делить можно заранее по известной структуре или по ходу, когда модель сама решает, на что разбить. Плохое разбиение хуже его отсутствия: части зависят друг от друга, и их нельзя решить порознь."
   },
   "en": {
    "where": "",
    "title": "Task decomposition",
    "text": "Breaking a task into smaller pieces that can be solved and combined.",
-   "response": ""
+   "response": "A large task is split into parts that each fit a single model call or a single agent's work, and the results are then combined. The split can be fixed in advance from a known structure or made on the fly by the model. A bad split is worse than none: the parts depend on each other and cannot be solved separately."
   },
   "sources": [
    {
@@ -5489,13 +5489,13 @@
    "where": "",
    "title": "Навык агента",
    "text": "Повторно используемый пакет инструкций для задачи с дополнительными ресурсами или исполняемым кодом.",
-   "response": ""
+   "response": "Навык — это папка с файлом инструкций и, при необходимости, скриптами, шаблонами и справочными материалами. В контекст агента заранее попадает только короткое описание; полные инструкции он читает, когда задача подходит под навык. Так агенту можно дать десятки специализированных умений и не занимать ими контекст всё время."
   },
   "en": {
    "where": "",
    "title": "Agent skill",
    "text": "A reusable package of task instructions and optional resources or executable code.",
-   "response": ""
+   "response": "A skill is a folder with an instruction file and, where needed, scripts, templates and reference material. Only a short description sits in the agent's context in advance; it reads the full instructions when a task matches the skill. This way an agent can have dozens of specialised abilities without them occupying context all the time."
   },
   "sources": [
    {
@@ -5517,13 +5517,13 @@
    "where": "",
    "title": "Оценщик и оптимизатор",
    "text": "Один компонент создаёт результат, другой даёт обратную связь для последовательного улучшения.",
-   "response": ""
+   "response": "Первая модель пишет вариант, вторая оценивает его по заданным критериям и возвращает замечания, первая исправляет. Цикл повторяется, пока оценщик не примет результат или не кончится лимит кругов. Схема работает, когда критерии ясны и замечания действительно улучшают результат, например при переводе или написании кода под тесты."
   },
   "en": {
    "where": "",
    "title": "Evaluator–optimizer",
    "text": "One component produces a result while another supplies feedback for iterative improvement.",
-   "response": ""
+   "response": "One model writes a draft, a second scores it against set criteria and returns comments, and the first revises. The cycle repeats until the evaluator accepts the result or the round limit is hit. The pattern works when the criteria are clear and feedback really improves the output, as in translation or writing code against tests."
   },
   "sources": [
    {
@@ -5545,13 +5545,13 @@
    "where": "",
    "title": "Передача управления",
    "text": "Передача ответственности за задачу другому агенту или человеку.",
-   "response": ""
+   "response": "Агент решает, что задача вне его роли, и передаёт её другому агенту или человеку вместе с контекстом: что уже сделано и что требуется. От полноты этой передачи зависит всё дальнейшее: потерянная деталь уже не восстановится. Передача человеку служит ещё и предохранителем для действий, которые агенту не разрешены."
   },
   "en": {
    "where": "",
    "title": "Handoff",
    "text": "Transferring responsibility for a task to another agent or human.",
-   "response": ""
+   "response": "An agent decides a task is outside its role and passes it to another agent or a person together with context: what has been done and what is needed. Everything afterwards depends on how complete that handoff is: a lost detail will not come back. A handoff to a human also acts as a safety valve for actions the agent is not allowed to take."
   },
   "sources": [
    {
@@ -5577,13 +5577,13 @@
    "where": "",
    "title": "Маршрутизация между моделями",
    "text": "Выбор между моделями по требованиям задачи и эксплуатационным ограничениям.",
-   "response": ""
+   "response": "Перед вызовом система оценивает запрос и выбирает модель: простые вопросы идут к быстрой и дешёвой, сложные — к сильной и дорогой. Выбирать может правило, классификатор или небольшая модель. Это снижает стоимость и задержку, но ошибка маршрутизатора незаметно ухудшает качество, поэтому его оценивают отдельно."
   },
   "en": {
    "where": "",
    "title": "Model routing",
    "text": "Choosing among models according to task requirements and operational constraints.",
-   "response": ""
+   "response": "Before the call the system assesses the request and picks a model: simple questions go to a fast, cheap one, hard ones to a strong, expensive one. The choice can be made by a rule, a classifier or a small model. This cuts cost and latency, but a routing mistake quietly lowers quality, so the router is evaluated on its own."
   },
   "sources": [
    {
@@ -5604,13 +5604,13 @@
    "where": "",
    "title": "Оркестрация",
    "text": "Координация вызовов моделей, инструментов, ветвлений, состояния и порядка выполнения.",
-   "response": ""
+   "response": "Оркестратор решает, что вызвать и в каком порядке: какую модель, какой инструмент, какую ветку процесса, что сохранить в состояние и что делать при ошибке. Он может быть обычным кодом, графом шагов или самой моделью. Именно здесь задаются повторные попытки, лимиты и точки, где нужен человек."
   },
   "en": {
    "where": "",
    "title": "Orchestration",
    "text": "Coordinating model calls, tools, branching, state, and execution order.",
-   "response": ""
+   "response": "The orchestrator decides what to call and in what order: which model, which tool, which branch of the process, what to save in state and what to do on error. It may be plain code, a graph of steps or the model itself. This is where retries, limits and human checkpoints are defined."
   },
   "sources": [
    {
@@ -5631,13 +5631,13 @@
    "where": "",
    "title": "Оркестратор и исполнители",
    "text": "Координатор делегирует определяемые по ходу работы подзадачи и объединяет результаты исполнителей.",
-   "response": ""
+   "response": "Главная модель изучает задачу, сама решает, на какие части её разбить, раздаёт их исполнителям и собирает результаты. В отличие от простого параллельного выполнения, число и состав подзадач заранее неизвестны. Схема подходит для исследований и больших правок кода, где объём работы виден только после первого шага."
   },
   "en": {
    "where": "",
    "title": "Orchestrator–workers",
    "text": "A coordinator delegates dynamically determined subtasks and combines worker outputs.",
-   "response": ""
+   "response": "A lead model studies the task, decides for itself how to split it, hands the parts to workers and combines the results. Unlike plain parallelisation, the number and nature of subtasks are not known in advance. The pattern suits research and large code changes, where the amount of work becomes clear only after the first step."
   },
   "sources": [
    {
@@ -5659,13 +5659,13 @@
    "where": "",
    "title": "Параллельное выполнение",
    "text": "Одновременное выполнение независимых частей работы с объединением результатов.",
-   "response": ""
+   "response": "Независимые части задачи запускаются одновременно, а результаты объединяются: складываются, сравниваются или выбираются голосованием. Это сокращает время и позволяет получить несколько независимых мнений по одному вопросу. Подходит только тогда, когда части действительно не зависят друг от друга; иначе результаты противоречат."
   },
   "en": {
    "where": "",
    "title": "Parallelization",
    "text": "Executing independent work concurrently and combining the results.",
-   "response": ""
+   "response": "Independent parts of a task run at the same time and the results are merged: concatenated, compared or chosen by vote. This shortens the wait and yields several independent opinions on one question. It fits only when the parts really do not depend on each other; otherwise the results conflict."
   },
   "sources": [
    {
@@ -5691,13 +5691,13 @@
    "where": "",
    "title": "Программный вызов инструментов",
    "text": "Использование сгенерированного кода для координации вызовов инструментов и обработки промежуточных данных.",
-   "response": ""
+   "response": "Вместо того чтобы вызывать инструменты по одному и получать каждый результат в контекст, модель пишет код, который делает несколько вызовов, фильтрует и объединяет данные в песочнице. В контекст возвращается только итог. Это экономит токены и шаги на задачах с большим объёмом промежуточных данных, но требует изолированной среды для кода."
   },
   "en": {
    "where": "",
    "title": "Programmatic tool calling",
    "text": "Using generated code to coordinate multiple tool calls and intermediate data processing.",
-   "response": ""
+   "response": "Instead of calling tools one at a time and taking each result into context, the model writes code that makes several calls and filters and combines the data in a sandbox. Only the final result returns to context. This saves tokens and steps on tasks with a lot of intermediate data, but it requires an isolated environment for the code."
   },
   "sources": [
    {
@@ -5719,13 +5719,13 @@
    "where": "",
    "title": "Постепенное раскрытие информации",
    "text": "Загрузка подробных инструкций или ресурсов только при возникновении необходимости.",
-   "response": ""
+   "response": "Агенту сначала показывают только краткие описания: названия навыков, заголовки документов, список инструментов. Подробности он запрашивает сам, когда они понадобились. Контекст остаётся свободным для самой задачи, а модель не путается в сотнях нерелевантных инструкций. На этом принципе построены навыки агентов и поиск инструментов."
   },
   "en": {
    "where": "",
    "title": "Progressive disclosure",
    "text": "Loading detailed instructions or resources only when they become relevant.",
-   "response": ""
+   "response": "The agent is first shown only brief descriptions: skill names, document titles, a list of tools. It asks for the details itself when it needs them. Context stays free for the task, and the model is not confused by hundreds of irrelevant instructions. Agent skills and tool search are built on this principle."
   },
   "sources": [
    {
@@ -5751,13 +5751,13 @@
    "where": "",
    "title": "Цепочка промптов",
    "text": "Передача результатов по последовательности вызовов модели с отдельными задачами.",
-   "response": ""
+   "response": "Задача делится на фиксированные шаги, и вывод одного вызова модели становится входом следующего: сначала план, затем черновик, затем проверка. Между шагами можно вставить обычную программную проверку. Каждый вызов решает более простую задачу и потому точнее; платить приходится временем ответа."
   },
   "en": {
    "where": "",
    "title": "Prompt chaining",
    "text": "Passing results through a sequence of model calls with distinct tasks.",
-   "response": ""
+   "response": "The task is split into fixed steps, and the output of one model call becomes the input of the next: first an outline, then a draft, then a check. An ordinary programmatic check can sit between steps. Each call solves a simpler problem and is therefore more accurate; the cost is response time."
   },
   "sources": [
    {
@@ -5779,13 +5779,13 @@
    "where": "",
    "title": "Маршрутизация",
    "text": "Выбор модели, инструмента или процесса для обработки входного запроса.",
-   "response": ""
+   "response": "Входной запрос сначала классифицируется, затем отправляется по подходящему пути: к нужному промпту, инструменту, модели или отдельному процессу. Это позволяет настроить каждый путь под свой тип запросов и не строить один промпт на все случаи. Качество системы упирается в точность классификации."
   },
   "en": {
    "where": "",
    "title": "Routing",
    "text": "Selecting which model, tool, or workflow should handle an input.",
-   "response": ""
+   "response": "An incoming request is first classified and then sent down the fitting path: to the right prompt, tool, model or separate process. This lets each path be tuned for its type of request instead of building one prompt for every case. System quality rests on the accuracy of the classification."
   },
   "sources": [
    {
@@ -5807,13 +5807,13 @@
    "where": "",
    "title": "Условие остановки",
    "text": "Явное правило, определяющее момент завершения процесса или агентного цикла.",
-   "response": ""
+   "response": "Условием может быть готовый ответ, пройденный тест, число шагов, потраченные токены или время, а также запрос на помощь человека. Его проверяет окружение, а не только модель: модель может ошибочно решить, что всё сделано, или не остановиться вовсе. Жёсткие лимиты защищают от зацикливания и неожиданных счетов."
   },
   "en": {
    "where": "",
    "title": "Stop condition",
    "text": "An explicit rule determining when a workflow or agent loop must end.",
-   "response": ""
+   "response": "The condition may be a finished answer, a passing test, a step count, tokens or time spent, or a request for human help. The harness checks it, not just the model: the model may wrongly decide it is done or never stop at all. Hard limits guard against loops and surprise bills."
   },
   "sources": [
    {
@@ -5838,13 +5838,13 @@
    "where": "",
    "title": "Инструмент агента",
    "text": "Внешняя реализованная функция, которую может вызвать система ИИ.",
-   "response": ""
+   "response": "Инструмент описывается для модели названием, текстом о назначении и схемой аргументов; реализован он как обычная функция или запрос к сервису. Модель видит только описание, поэтому от его точности зависит, вызовет ли она инструмент вовремя и с верными аргументами. Каждый инструмент расширяет возможности агента и одновременно поверхность атаки."
   },
   "en": {
    "where": "",
    "title": "Tool",
    "text": "An externally implemented capability callable by an AI system.",
-   "response": ""
+   "response": "A tool is described to the model by a name, a statement of purpose and an argument schema; it is implemented as an ordinary function or a request to a service. The model sees only the description, so its accuracy decides whether the tool is called at the right time with the right arguments. Each tool extends what the agent can do and, with it, the attack surface."
   },
   "sources": [
    {
@@ -5865,13 +5865,13 @@
    "where": "",
    "title": "Вызов инструмента",
    "text": "Конкретный запрос с идентификатором инструмента и аргументами вызова.",
-   "response": ""
+   "response": "Модель возвращает структуру с именем инструмента и аргументами; у вызова есть идентификатор, по которому результат потом сопоставляется с запросом. Перед исполнением окружение может проверить аргументы по схеме, сверить права и запросить подтверждение человека. Это последняя точка, где действие агента можно остановить."
   },
   "en": {
    "where": "",
    "title": "Tool call",
    "text": "A specific request containing a tool identifier and invocation arguments.",
-   "response": ""
+   "response": "The model returns a structure with the tool name and arguments; the call carries an identifier that later matches the result to the request. Before running it, the harness can validate the arguments against the schema, check permissions and ask a human to confirm. This is the last point at which an agent's action can be stopped."
   },
   "sources": [
    {
@@ -5892,13 +5892,13 @@
    "where": "",
    "title": "Обнаружение инструментов",
    "text": "Поиск нужных инструментов без загрузки всех описаний в активный контекст.",
-   "response": ""
+   "response": "Когда инструментов сотни, их описания занимают большую часть контекста и мешают модели выбирать. Поэтому агенту дают инструмент поиска: он описывает, что ему нужно, и получает несколько подходящих описаний. Остальные инструменты в контекст не загружаются, пока не понадобятся."
   },
   "en": {
    "where": "",
    "title": "Tool discovery",
    "text": "Finding relevant tools without loading every tool definition into the active context.",
-   "response": ""
+   "response": "When there are hundreds of tools, their descriptions take up most of the context and make it harder for the model to choose. So the agent is given a search tool: it states what it needs and gets back a few matching descriptions. The other tools are not loaded into context until they are needed."
   },
   "sources": [
    {
@@ -5919,13 +5919,13 @@
    "where": "",
    "title": "Результат инструмента",
    "text": "Ответ, полученный после выполнения запроса к инструменту.",
-   "response": ""
+   "response": "Результат возвращается в контекст модели как отдельное сообщение, привязанное к вызову. Для модели это данные из внешнего мира: веб-страница, файл, ответ сервиса. Если в них спрятана инструкция, модель может ей последовать, поэтому результаты инструментов считают недоверенными и отделяют от указаний пользователя."
   },
   "en": {
    "where": "",
    "title": "Tool result",
    "text": "The response returned after executing a tool request.",
-   "response": ""
+   "response": "The result returns to the model's context as a separate message tied to the call. To the model it is data from the outside world: a web page, a file, a service response. If an instruction is hidden in it, the model may follow it, so tool results are treated as untrusted and kept apart from the user's instructions."
   },
   "sources": [
    {
@@ -5946,13 +5946,13 @@
    "where": "",
    "title": "Схема инструмента",
    "text": "Формальное описание входных данных инструмента и их допустимой структуры.",
-   "response": ""
+   "response": "Схема, обычно в формате JSON Schema, перечисляет параметры, их типы, обязательность и допустимые значения. Модель по ней формирует аргументы, а окружение проверяет их до исполнения. Чёткие названия и описания параметров снижают число ошибочных вызовов заметнее, чем правки основного промпта."
   },
   "en": {
    "where": "",
    "title": "Tool schema",
    "text": "A formal description of a tool's inputs and their permitted structure.",
-   "response": ""
+   "response": "The schema, usually JSON Schema, lists the parameters, their types, whether they are required and what values are allowed. The model builds its arguments from it, and the harness validates them before execution. Clear parameter names and descriptions reduce faulty calls more than edits to the main prompt."
   },
   "sources": [
    {
@@ -5977,13 +5977,13 @@
    "where": "",
    "title": "Использование инструментов",
    "text": "Вызов внешних возможностей и использование их результатов при выполнении задачи.",
-   "response": ""
+   "response": "Модель сама решает, нужен ли инструмент, выбирает его, формирует аргументы и использует результат в ответе или следующем шаге. Так она получает то, чего нет в её весах: свежие данные, точные вычисления, действия во внешних системах. Умение пользоваться инструментами тренируют при обучении, и у разных моделей оно заметно различается."
   },
   "en": {
    "where": "",
    "title": "Tool use",
    "text": "Invoking external capabilities and incorporating their results into task execution.",
-   "response": ""
+   "response": "The model decides for itself whether a tool is needed, selects it, builds the arguments and uses the result in its answer or next step. That is how it gets what its weights lack: fresh data, exact computation, actions in outside systems. Tool-use ability is trained, and it differs noticeably between models."
   },
   "sources": [
    {
@@ -6005,13 +6005,13 @@
    "where": "",
    "title": "Рабочий процесс",
    "text": "Определённая структура шагов и переходов для выполнения работы.",
-   "response": ""
+   "response": "Последовательность шагов и переходов задана кодом: модель вызывается в определённых местах и решает только свою часть. Поведение предсказуемо, его легко тестировать и объяснять. Для задач с известной структурой рабочий процесс обычно надёжнее и дешевле агента; агент нужен там, где шаги нельзя расписать заранее."
   },
   "en": {
    "where": "",
    "title": "Workflow",
    "text": "A defined arrangement of steps and transitions for completing work.",
-   "response": ""
+   "response": "The sequence of steps and transitions is fixed in code: the model is called at set points and decides only its own part. The behaviour is predictable and easy to test and explain. For tasks with a known structure a workflow is usually more reliable and cheaper than an agent; an agent is needed where the steps cannot be written down in advance."
   },
   "sources": [
    {
@@ -6032,13 +6032,13 @@
    "where": "",
    "title": "Карточка агента A2A",
    "text": "Метаданные A2A о возможностях агента, интерфейсах и требованиях к аутентификации.",
-   "response": ""
+   "response": "Карточка — это документ JSON, опубликованный по известному адресу. В нём указано, как называется агент, какие навыки у него есть, по какому адресу и в каком формате к нему обращаться и какая нужна аутентификация. Другой агент читает карточку, чтобы решить, можно ли поручить этому агенту задачу и как с ним связаться."
   },
   "en": {
    "where": "",
    "title": "Agent Card",
    "text": "A2A metadata describing an agent's capabilities, interfaces, and authentication requirements.",
-   "response": ""
+   "response": "The card is a JSON document published at a well-known address. It states the agent's name, the skills it has, the endpoint and format for reaching it, and the authentication it requires. Another agent reads the card to decide whether it can delegate a task to this agent and how to contact it."
   },
   "sources": [
    {
@@ -6060,13 +6060,13 @@
    "where": "",
    "title": "Среда выполнения агента",
    "text": "Слой выполнения, запускающий шаги агента и управляющий их жизненным циклом.",
-   "response": ""
+   "response": "Среда выполнения запускает цикл агента, хранит состояние между шагами, ставит задачи в очередь, восстанавливает работу после сбоя и применяет лимиты. Она же даёт песочницу для кода и доступ к инструментам. Это инфраструктурный слой: агент описывает, что делать, а среда отвечает за то, чтобы это надёжно выполнилось."
   },
   "en": {
    "where": "",
    "title": "Agent runtime",
    "text": "The execution layer that runs agent steps and manages their lifecycle.",
-   "response": ""
+   "response": "The runtime starts the agent loop, keeps state between steps, queues work, recovers after a failure and enforces limits. It also provides a sandbox for code and access to tools. It is an infrastructure layer: the agent describes what to do, and the runtime makes sure it actually gets done reliably."
   },
   "sources": [
    {
@@ -6091,13 +6091,13 @@
    "where": "",
    "title": "Формат Agent Skills",
    "text": "Открытый формат упаковки обнаруживаемых навыков с инструкциями и дополнительными ресурсами.",
-   "response": ""
+   "response": "Навык — это каталог, в котором обязателен файл SKILL.md с названием и описанием в заголовке и инструкциями в теле; рядом могут лежать скрипты и справочные файлы. Агент заранее загружает только название и описание, остальное читает по необходимости. Формат открыт, поэтому один и тот же навык работает в разных агентных продуктах."
   },
   "en": {
    "where": "",
    "title": "Agent Skills format",
    "text": "An open format for packaging discoverable skills with instructions and optional resources.",
-   "response": ""
+   "response": "A skill is a directory that must contain a SKILL.md file with a name and description in its header and instructions in its body; scripts and reference files may sit beside it. The agent preloads only the name and description and reads the rest when needed. The format is open, so the same skill works across different agent products."
   },
   "sources": [
    {
@@ -6121,13 +6121,13 @@
    "where": "",
    "title": "Протокол взаимодействия агентов",
    "text": "Протокол обмена сообщениями и координации задач между агентами разных систем.",
-   "response": ""
+   "response": "Агент-клиент находит другого агента по его карточке, отправляет ему задачу и получает обновления статуса и результат. Протокол описывает жизненный цикл задачи, обмен сообщениями и файлами, длительные операции и аутентификацию. В отличие от MCP, который соединяет агента с инструментами, A2A соединяет агентов между собой, не раскрывая их внутреннее устройство."
   },
   "en": {
    "where": "",
    "title": "Agent2Agent Protocol",
    "text": "A protocol enabling agents to exchange messages and coordinate tasks across systems.",
-   "response": ""
+   "response": "A client agent finds another agent through its card, sends it a task and receives status updates and the result. The protocol covers the task lifecycle, exchange of messages and files, long-running operations and authentication. Unlike MCP, which connects an agent to tools, A2A connects agents to each other without exposing their internals."
   },
   "sources": [
    {
@@ -6149,13 +6149,13 @@
    "where": "",
    "title": "Файл AGENTS.md",
    "text": "Соглашение о Markdown-файле с указаниями по проекту для агентов разработки.",
-   "response": ""
+   "response": "Файл лежит в корне репозитория и на обычном языке объясняет агенту то, что новому разработчику рассказали бы устно: как собрать и протестировать проект, какие соглашения приняты, что трогать нельзя. Агент читает его в начале работы. Это единое место для таких указаний вместо отдельных файлов под каждый инструмент."
   },
   "en": {
    "where": "",
    "title": "AGENTS.md",
    "text": "A Markdown convention for supplying project guidance to coding agents.",
-   "response": ""
+   "response": "The file sits at the root of a repository and tells an agent in plain language what a new developer would be told in person: how to build and test the project, which conventions apply, what must not be touched. The agent reads it at the start of work. It is one place for such guidance instead of a separate file for every tool."
   },
   "sources": [
    {
@@ -6179,13 +6179,13 @@
    "where": "",
    "title": "Программный интерфейс",
    "text": "Определённый контракт обмена запросами и результатами между программными компонентами.",
-   "response": ""
+   "response": "API определяет, какие запросы можно отправить сервису, в каком формате и что вернётся в ответ. Для языковой модели это и способ её вызвать, и способ дать ей инструменты: за большинством инструментов агента стоит обычный API. Чем точнее описан контракт, тем реже модель ошибается в аргументах."
   },
   "en": {
    "where": "",
    "title": "Application programming interface",
    "text": "A defined contract through which software components exchange requests and results.",
-   "response": ""
+   "response": "An API defines which requests a service accepts, in what format, and what it returns. For a language model it is both the way to call the model and the way to give it tools: behind most agent tools there is an ordinary API. The more precisely the contract is described, the less often the model gets the arguments wrong."
   },
   "sources": [
    {
@@ -6210,13 +6210,13 @@
    "where": "",
    "title": "Возобновляемое выполнение",
    "text": "Выполнение с продолжением от сохранённого прогресса после прерывания или сбоя.",
-   "response": ""
+   "response": "Каждый завершённый шаг процесса записывается в надёжное хранилище. Если сервер упал или процесс ждёт ответа человека несколько дней, выполнение продолжается с последнего записанного шага, а уже сделанное не повторяется. Для длительных агентов это означает, что сбой посреди задачи не заставляет начинать сначала и заново платить за вызовы модели."
   },
   "en": {
    "where": "",
    "title": "Durable execution",
    "text": "Execution designed to resume from persisted progress after interruptions or failures.",
-   "response": ""
+   "response": "Each completed step of a process is written to durable storage. If the server crashes or the process waits days for a human reply, execution resumes from the last recorded step and finished work is not repeated. For long-running agents this means a failure mid-task does not force a restart or paying for the model calls again."
   },
   "sources": [
    {
@@ -6237,13 +6237,13 @@
    "where": "",
    "title": "Идемпотентность",
    "text": "Повторные одинаковые операции дают тот же предусмотренный эффект, что и однократная.",
-   "response": ""
+   "response": "Операцию делают идемпотентной с помощью уникального ключа запроса: получив тот же ключ второй раз, сервис возвращает прежний результат и ничего не делает повторно. Агенты часто повторяют вызовы после тайм-аута или сбоя. Без идемпотентности повтор приводит к двум платежам, двум письмам или двум заказам."
   },
   "en": {
    "where": "",
    "title": "Idempotency",
    "text": "Repeated identical operations have the same intended effect as a single operation.",
-   "response": ""
+   "response": "An operation is made idempotent with a unique request key: on seeing the same key again, the service returns the earlier result and does nothing twice. Agents often retry calls after a timeout or failure. Without idempotency a retry means two payments, two emails or two orders."
   },
   "sources": [
    {
@@ -6268,13 +6268,13 @@
    "where": "",
    "title": "Прерывание для внешнего решения",
    "text": "Приостановка процесса для получения внешних данных перед продолжением.",
-   "response": ""
+   "response": "В заданной точке процесс сохраняет состояние и останавливается, пока не придёт внешний ответ: подтверждение человека, недостающие данные, результат долгой операции. После ответа выполнение продолжается с того же места. Так устроено участие человека в работе агента: агент не ждёт в памяти, а возобновляется по событию."
   },
   "en": {
    "where": "",
    "title": "Interrupt",
    "text": "Pausing a workflow so external input can be supplied before continuation.",
-   "response": ""
+   "response": "At a set point the process saves its state and stops until an outside answer arrives: a human confirmation, missing data, the result of a long operation. After the answer, execution continues from the same place. This is how human involvement in agent work is built: the agent does not wait in memory but resumes on an event."
   },
   "sources": [
    {
@@ -6295,13 +6295,13 @@
    "where": "",
    "title": "Клиент MCP",
    "text": "Компонент, поддерживающий протокольное соединение с сервером MCP.",
-   "response": ""
+   "response": "Клиент живёт внутри приложения-хоста и держит одно соединение с одним сервером. Он согласует версию протокола и возможности, запрашивает список инструментов и ресурсов и передаёт вызовы и ответы. Если серверов несколько, хост создаёт по клиенту на каждый, и серверы друг друга не видят."
   },
   "en": {
    "where": "",
    "title": "MCP client",
    "text": "A component maintaining a protocol connection to an MCP server.",
-   "response": ""
+   "response": "The client lives inside the host application and keeps one connection to one server. It negotiates the protocol version and capabilities, requests the list of tools and resources, and relays calls and responses. With several servers the host creates one client per server, and the servers do not see each other."
   },
   "sources": [
    {
@@ -6323,13 +6323,13 @@
    "where": "",
    "title": "Запрос пользовательских данных через MCP",
    "text": "Механизм MCP для запроса дополнительных данных пользователя через клиент.",
-   "response": ""
+   "response": "Серверу в ходе работы может не хватить сведений: например, какой аккаунт использовать. Он отправляет клиенту запрос с описанием нужных полей, клиент показывает пользователю форму, и ответ возвращается серверу. Пользователь может отказаться. Механизм не предназначен для паролей и других секретов."
   },
   "en": {
    "where": "",
    "title": "MCP elicitation",
    "text": "An MCP mechanism for requesting additional user input through the client.",
-   "response": ""
+   "response": "A server may find mid-task that it lacks information, for example which account to use. It sends the client a request describing the fields it needs, the client shows the user a form, and the answer returns to the server. The user may decline. The mechanism is not meant for passwords or other secrets."
   },
   "sources": [
    {
@@ -6351,13 +6351,13 @@
    "where": "",
    "title": "Хост MCP",
    "text": "Приложение ИИ, координирующее клиентов MCP и использование возможностей серверов.",
-   "response": ""
+   "response": "Хост — это приложение, с которым работает человек: чат-ассистент, редактор кода, агентная платформа. Он запускает клиентов MCP, собирает их инструменты в общий список для модели, решает, какие вызовы разрешить, и показывает пользователю запросы на подтверждение. Ответственность за безопасность и согласие пользователя лежит на хосте."
   },
   "en": {
    "where": "",
    "title": "MCP host",
    "text": "The AI application coordinating MCP clients and their use of server capabilities.",
-   "response": ""
+   "response": "The host is the application a person works with: a chat assistant, a code editor, an agent platform. It starts MCP clients, gathers their tools into one list for the model, decides which calls to allow and shows the user confirmation prompts. Responsibility for security and user consent rests with the host."
   },
   "sources": [
    {
@@ -6379,13 +6379,13 @@
    "where": "",
    "title": "Ресурс MCP",
    "text": "Контекстные данные, предоставляемые сервером MCP клиентским приложениям.",
-   "response": ""
+   "response": "Ресурс — это данные с адресом (URI): файл, запись из базы, страница документации. Сервер сообщает, какие ресурсы у него есть, а приложение решает, какие из них добавить в контекст модели. В отличие от инструмента, ресурс ничего не делает, его только читают."
   },
   "en": {
    "where": "",
    "title": "MCP resource",
    "text": "Contextual data exposed by an MCP server for clients to access.",
-   "response": ""
+   "response": "A resource is addressable data (a URI): a file, a database record, a documentation page. The server announces which resources it has, and the application decides which to add to the model's context. Unlike a tool, a resource does nothing; it is only read."
   },
   "sources": [
    {
@@ -6407,13 +6407,13 @@
    "where": "",
    "title": "Сэмплинг MCP",
    "text": "Запрос сервера MCP на генерацию моделью, выполняемый через клиента.",
-   "response": ""
+   "response": "Серверу иногда самому нужен ответ модели, например чтобы обобщить найденное. Вместо собственного ключа API он просит клиента сделать вызов модели и получает результат. Клиент и пользователь контролируют этот запрос: могут посмотреть его, изменить или отклонить. Так сервер пользуется моделью, не получая к ней прямого доступа."
   },
   "en": {
    "where": "",
    "title": "MCP sampling",
    "text": "An MCP server request for model generation mediated by its client.",
-   "response": ""
+   "response": "A server sometimes needs a model answer of its own, for example to summarise what it found. Instead of holding its own API key, it asks the client to make the model call and receives the result. The client and user control that request: they can view, change or reject it. The server thus uses the model without direct access to it."
   },
   "sources": [
    {
@@ -6435,13 +6435,13 @@
    "where": "",
    "title": "Сервер MCP",
    "text": "Сервер, предоставляющий возможности через протокол MCP.",
-   "response": ""
+   "response": "Сервер — это программа, которая оборачивает сервис или источник данных и объявляет его возможности в формате MCP: инструменты, ресурсы и шаблоны промптов. Он может работать локально рядом с приложением или удалённо по сети. Сервер получает доступ к действиям от имени пользователя, поэтому устанавливать стоит только те, которым вы доверяете."
   },
   "en": {
    "where": "",
    "title": "MCP server",
    "text": "A server exposing capabilities through Model Context Protocol.",
-   "response": ""
+   "response": "A server is a program that wraps a service or data source and declares its capabilities in MCP form: tools, resources and prompt templates. It can run locally beside the application or remotely over the network. A server gains the ability to act on the user's behalf, so only trusted servers should be installed."
   },
   "sources": [
    {
@@ -6490,13 +6490,13 @@
    "where": "",
    "title": "Файл SKILL.md",
    "text": "Файл инструкций навыка с метаданными, используемый форматом Agent Skills.",
-   "response": ""
+   "response": "В начале файла в блоке YAML указаны название навыка и описание того, когда его применять; по этому описанию агент решает, нужен ли навык. Ниже идут инструкции в Markdown и ссылки на соседние файлы со скриптами и справкой. Описание загружается всегда, а текст инструкций — только при обращении к навыку."
   },
   "en": {
    "where": "",
    "title": "SKILL.md",
    "text": "The skill instruction file with metadata used by the Agent Skills format.",
-   "response": ""
+   "response": "At the top of the file a YAML block gives the skill's name and a description of when to use it; the agent decides from that description whether the skill applies. Below come instructions in Markdown and links to neighbouring files with scripts and reference material. The description is always loaded; the instruction text only when the skill is used."
   },
   "sources": [
    {
@@ -10084,13 +10084,13 @@
    "where": "",
    "title": "Агентная коммерция",
    "text": "Покупки, которые от имени человека находит, сравнивает и оплачивает AI-агент.",
-   "response": ""
+   "response": "Агент получает задачу вроде «купи билеты до такой-то цены», ищет предложения, сравнивает их и оформляет заказ через интерфейсы магазинов или платёжные протоколы для агентов. Продавцу нужно понять, что агент действует от имени реального человека и в пределах его разрешения. Открытые вопросы: кто отвечает за ошибочную покупку и как защитить агента от поддельных предложений."
   },
   "en": {
    "where": "",
    "title": "Agentic commerce",
    "text": "Purchases that an AI agent finds, compares and pays for on a person’s behalf.",
-   "response": ""
+   "response": "The agent is given a task such as \"buy tickets under this price\", finds offers, compares them and places the order through shop interfaces or payment protocols built for agents. The seller needs to know the agent acts for a real person and within that person's authorisation. Open questions: who is liable for a wrong purchase, and how to protect the agent from fake offers."
   },
   "sources": [
    {

@@ -10,6 +10,7 @@
 .yl { position: absolute; left: -2px; bottom: 0; padding: 0 5px; border-radius: 999px; white-space: nowrap; font-family: var(--mono); font-size: 9.5px; line-height: 13px; color: var(--muted-2); }
 .ylOn { background: var(--ink); color: #fff; box-shadow: 0 2px 8px rgba(16, 24, 64, 0.2); }
 .dot { position: absolute; transform: translateX(-50%); border-radius: 50%; pointer-events: auto; transition: transform 0.12s; }
+.dot::after { content: ''; position: absolute; inset: -9px; }
 .dot:hover { transform: translateX(-50%) scale(1.45); }
 .zones { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 4px; padding: 2px 0 0; }
 .zone { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; font-size: 10.5px; color: var(--muted); pointer-events: auto; white-space: nowrap; }

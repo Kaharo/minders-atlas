@@ -2,7 +2,7 @@
 .left { position: absolute; left: 18px; top: 12px; bottom: 150px; width: 292px; display: flex; flex-direction: column; z-index: 4; pointer-events: none; }
 .right { position: absolute; right: 18px; top: 12px; bottom: 150px; width: 304px; display: flex; flex-direction: column; z-index: 4; pointer-events: none; }
 .status { position: absolute; left: 50%; top: 150px; transform: translateX(-50%); z-index: 5; padding: 6px 12px; border-radius: 999px; font-size: 12px; color: var(--muted); background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: var(--shadow-pill); }
-.active { border-radius: 18px; padding: 12px 14px; margin-top: 7px; background: rgba(255, 255, 255, 0.56); backdrop-filter: blur(24px) saturate(180%); border: 1px solid rgba(255, 255, 255, 0.8); box-shadow: var(--shadow-float); display: flex; flex-direction: column; gap: 6px; pointer-events: auto; }
+.active { border-radius: 20px; padding: 12px 14px; margin-top: 7px; background: rgba(255, 255, 255, 0.56); backdrop-filter: blur(24px) saturate(180%); border: 1px solid rgba(255, 255, 255, 0.8); box-shadow: var(--shadow-float); display: flex; flex-direction: column; gap: 6px; pointer-events: auto; }
 .ah { display: flex; align-items: center; gap: 8px; }
 .ah i { width: 7px; height: 7px; border-radius: 50%; }
 .ah b { font-size: 13px; font-weight: 600; letter-spacing: -0.02em; flex: 1; }
@@ -42,7 +42,7 @@
 .sideTime { position: static !important; flex: none; width: 100%; padding: 9px 8px 6px; border-radius: 18px; background: rgba(255, 255, 255, 0.55); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid rgba(255, 255, 255, 0.8); box-shadow: var(--shadow-pill); }
 .sideList { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 220px; }
 
-.answer { margin-top: auto; flex: none; display: flex; flex-direction: column; gap: 3px; padding: 11px 14px; border-radius: 16px; font-size: 12px; line-height: 1.45; color: var(--ink-3); background: rgba(255, 255, 255, 0.45); border: 1px dashed rgba(14, 18, 48, 0.16); }
+.answer { margin-top: auto; flex: none; display: flex; flex-direction: column; gap: 3px; padding: 11px 14px; border-radius: 20px; font-size: 12px; line-height: 1.45; color: var(--ink-3); background: rgba(255, 255, 255, 0.45); border: 1px dashed rgba(14, 18, 48, 0.16); }
 .answer b { font-family: var(--mono); font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
 .answerUp { margin-top: 0; }
 .answerOn { background: rgba(255, 255, 255, 0.85); border: 1px solid rgba(59, 91, 253, 0.35); box-shadow: var(--shadow-pill); color: var(--ink-2); }
