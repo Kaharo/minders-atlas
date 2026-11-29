@@ -9,7 +9,7 @@ export function FavoriteButton({ uid }: { uid: string }) {
   const { t } = useLocale();
   const { user, status } = useSession();
   const { has, toggle } = useFavorites();
-  if (status !== 'ready') return null;
+  if (status !== 'ready' || !user) return null; // вход убран из шапки, поэтому без сессии кнопка не показывается
   const on = !!user && has(uid);
   return (
     <Button variant="ghost" aria-pressed={on} onClick={() => (user ? toggle(uid) : bus.emit(EVENTS.openAuth))} style={on ? { background: '#0b0b14', color: '#fff' } : undefined}>

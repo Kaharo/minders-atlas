@@ -4,7 +4,7 @@ import { LocaleContext, type Locale, type Bilingual } from '@/shared/i18n';
 const KEY = 'atlas.locale';
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>(() => (localStorage.getItem(KEY) === 'en' ? 'en' : 'ru'));
+  const [locale, setLocaleState] = useState<Locale>(() => (localStorage.getItem(KEY) === 'ru' ? 'ru' : 'en'));
   const setLocale = useCallback((l: Locale) => { localStorage.setItem(KEY, l); setLocaleState(l); document.documentElement.lang = l; }, []);
   const value = useMemo(() => ({
     locale, setLocale,

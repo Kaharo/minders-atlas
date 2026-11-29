@@ -27,6 +27,8 @@ const audit = () => {
     const af = getComputedStyle(e, '::after'), pad = af.content !== 'none' && parseFloat(af.top) < 0 ? -2 * parseFloat(af.top) : 0;
     if (W < 800 && (e.tagName === 'BUTTON' || e.tagName === 'A') && r.height + pad < 24 && r.width + pad < 24 && !clipped(e)) out.push(['small-target', name(e) + ' ' + Math.round(r.width) + '×' + Math.round(r.height)]);
   });
+  // шапка должна оставаться в одну строку
+  { const hd = document.querySelector('header'); if (hd && hd.getBoundingClientRect().height > 62) out.push(['header-wrap', 'шапка выше одной строки: ' + Math.round(hd.getBoundingClientRect().height) + 'px']); }
   // плавающие панели карты не должны перекрывать друг друга
   const panels = [...document.querySelectorAll('[class*="acc"], [class*="answer"], [class*="strip"], [class*="band"], [class*="right"], [class*="tabs"], [class*="sheet"], [class*="glass"], header, [class*="bar_"]')].filter(e => vis(e) && !e.closest('[role="dialog"]'));
   for (let i = 0; i < panels.length; i++) for (let j = i + 1; j < panels.length; j++) {
@@ -49,7 +51,7 @@ for (const [w, h] of VIEWPORTS) for (const [id, path, act] of PAGES) {
   await page.addInitScript(() => localStorage.setItem('atlas.guide.seen', '1'));
   const errs = []; page.on('pageerror', e => errs.push(e.message));
   await page.goto(BASE + path); await page.waitForTimeout(1500);
-  if (act === 'run') { const b = await page.$('button:has-text("3 контекст")'); if (b) { await b.click(); await page.waitForTimeout(1800); } }
+  if (act === 'run') { const b = page.locator('button', { hasText: /^3 / }).first(); if (await b.count()) { await b.click(); await page.waitForTimeout(1800); } }
   if (act === 'model') { const c = await page.$('canvas'); if (c && w >= 760) { const bb = await c.boundingBox(); for (let y = 60; y < 260; y += 12) { await page.mouse.move(bb.x + bb.width * 0.62, bb.y + y); if (await page.evaluate(() => document.querySelector('canvas').style.cursor === 'pointer')) { await page.mouse.click(bb.x + bb.width * 0.62, bb.y + y); break; } } await page.waitForTimeout(700); } }
   const res = await page.evaluate(audit); errs.forEach(e => res.out.push(['js-error', e]));
   Object.entries(res.radii).forEach(([k, v]) => { radii[k] = (radii[k] || 0) + v; });
