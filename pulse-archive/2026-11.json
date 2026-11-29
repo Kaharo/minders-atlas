@@ -1,14 +1,47 @@
 {
  "month": "2026-11",
- "updated": "2026-11-28T12:46:22.883Z",
+ "updated": "2026-11-29T12:59:50.991Z",
  "items": [
+  {
+   "id": "hn50679023",
+   "title": "If AI takes every job who will buy things?",
+   "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+   "ts": 1795882151000,
+   "src": "Hacker News",
+   "score": 61,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50676752",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "ts": 1795867024000,
+   "src": "Hacker News",
+   "score": 310,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn50671651",
    "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
    "url": "https://sessiongraph.ai/",
    "ts": 1795813654000,
    "src": "Hacker News",
-   "score": 68,
+   "score": 79,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50670088",
+   "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+   "ts": 1795804109000,
+   "src": "Hacker News",
+   "score": 43,
    "ps": [
     "orbix"
    ]
@@ -19,7 +52,7 @@
    "url": "https://bouncemarket.minhanhday.com/",
    "ts": 1795791710000,
    "src": "Hacker News",
-   "score": 387,
+   "score": 425,
    "ps": [
     "meridian"
    ]
@@ -41,7 +74,7 @@
    "url": "https://news.ycombinator.com/item?id=50657957",
    "ts": 1795716893000,
    "src": "Hacker News",
-   "score": 70,
+   "score": 73,
    "ps": [
     "orbix"
    ]
@@ -52,7 +85,7 @@
    "url": "https://devnull.land/amd-specific-llama-cpp",
    "ts": 1795713089000,
    "src": "Hacker News",
-   "score": 444,
+   "score": 446,
    "ps": [
     "orbix"
    ]
@@ -74,7 +107,7 @@
    "url": "http://themouseless.dev/vim/",
    "ts": 1795704262000,
    "src": "Hacker News",
-   "score": 308,
+   "score": 312,
    "ps": [
     "orbix"
    ]
@@ -85,7 +118,7 @@
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "ts": 1795686263000,
    "src": "Hacker News",
-   "score": 421,
+   "score": 422,
    "ps": [
     "orbix"
    ]
@@ -96,7 +129,7 @@
    "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
    "ts": 1795678392000,
    "src": "Hacker News",
-   "score": 356,
+   "score": 358,
    "ps": [
     "meridian"
    ]
@@ -107,7 +140,7 @@
    "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
    "ts": 1795664218000,
    "src": "Hacker News",
-   "score": 511,
+   "score": 513,
    "ps": [
     "orbix"
    ]
@@ -118,7 +151,7 @@
    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
    "ts": 1795644934000,
    "src": "Hacker News",
-   "score": 235,
+   "score": 238,
    "ps": [
     "orbix"
    ]
@@ -129,7 +162,7 @@
    "url": "https://github.com/lsernau/grh-lean",
    "ts": 1795643290000,
    "src": "Hacker News",
-   "score": 565,
+   "score": 569,
    "ps": [
     "orbix"
    ]
@@ -151,7 +184,7 @@
    "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
    "ts": 1795619324000,
    "src": "Hacker News",
-   "score": 513,
+   "score": 515,
    "ps": [
     "orbix"
    ]
@@ -173,7 +206,7 @@
    "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
    "ts": 1795579413000,
    "src": "Hacker News",
-   "score": 224,
+   "score": 226,
    "ps": [
     "orbix"
    ]
@@ -184,7 +217,7 @@
    "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
    "ts": 1795577286000,
    "src": "Hacker News",
-   "score": 95,
+   "score": 138,
    "ps": [
     "meridian",
     "orbix"
@@ -196,7 +229,7 @@
    "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
    "ts": 1795575877000,
    "src": "Hacker News",
-   "score": 467,
+   "score": 468,
    "ps": [
     "orbix"
    ]
@@ -207,7 +240,7 @@
    "url": "https://www.proofatlas.ai/open-problems/",
    "ts": 1795575696000,
    "src": "Hacker News",
-   "score": 105,
+   "score": 106,
    "ps": [
     "lexicon",
     "orbix"
@@ -219,7 +252,7 @@
    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
    "ts": 1795569566000,
    "src": "Hacker News",
-   "score": 1069,
+   "score": 1072,
    "ps": [
     "orbix"
    ]
@@ -252,7 +285,7 @@
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
    "ts": 1795554142000,
    "src": "Hacker News",
-   "score": 356,
+   "score": 358,
    "ps": [
     "lexicon",
     "orbix"
@@ -275,7 +308,7 @@
    "url": "https://hnpredictions.com/",
    "ts": 1795549614000,
    "src": "Hacker News",
-   "score": 104,
+   "score": 118,
    "ps": [
     "orbix"
    ]
@@ -286,7 +319,7 @@
    "url": "https://huggingface.co/papers/2611.34147",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 12,
+   "score": 15,
    "ps": [
     "lexicon",
     "orbix"
@@ -298,7 +331,7 @@
    "url": "https://huggingface.co/papers/2611.34777",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 4,
    "ps": [
     "lexicon",
     "orbix"
@@ -310,7 +343,7 @@
    "url": "https://huggingface.co/papers/2611.34756",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 4,
    "ps": [
     "lexicon",
     "apex",
@@ -358,7 +391,7 @@
    "url": "https://huggingface.co/papers/2611.34750",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -647,7 +680,7 @@
    "url": "https://huggingface.co/papers/2611.34782",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 5,
    "ps": [
     "lexicon"
    ]
@@ -669,7 +702,7 @@
    "url": "https://huggingface.co/papers/2611.34232",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 111,
+   "score": 116,
    "ps": [
     "lexicon",
     "orbix"
@@ -681,7 +714,7 @@
    "url": "https://huggingface.co/papers/2611.34852",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 25,
+   "score": 26,
    "ps": [
     "lexicon",
     "orbix"
@@ -693,7 +726,7 @@
    "url": "https://huggingface.co/papers/2611.34290",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 27,
+   "score": 29,
    "ps": [
     "lexicon",
     "orbix"
@@ -705,7 +738,7 @@
    "url": "https://huggingface.co/papers/2611.34813",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 61,
+   "score": 66,
    "ps": [
     "lexicon",
     "orbix"
@@ -729,7 +762,7 @@
    "url": "https://huggingface.co/papers/2611.34457",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 36,
+   "score": 37,
    "ps": [
     "lexicon"
    ]
@@ -740,7 +773,7 @@
    "url": "https://huggingface.co/papers/2611.34051",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 134,
+   "score": 138,
    "ps": [
     "lexicon"
    ]
@@ -751,7 +784,7 @@
    "url": "https://huggingface.co/papers/2611.34363",
    "ts": 1795546800000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon"
    ]
@@ -807,7 +840,7 @@
    "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
    "ts": 1795540245000,
    "src": "Hacker News",
-   "score": 228,
+   "score": 229,
    "ps": [
     "orbix"
    ]
@@ -818,7 +851,7 @@
    "url": "https://news.ycombinator.com/item?id=50630809",
    "ts": 1795538744000,
    "src": "Hacker News",
-   "score": 477,
+   "score": 478,
    "ps": [
     "orbix"
    ]
@@ -840,7 +873,7 @@
    "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
    "ts": 1795526627000,
    "src": "Hacker News",
-   "score": 434,
+   "score": 435,
    "ps": [
     "meridian"
    ]
@@ -885,7 +918,7 @@
    "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
    "ts": 1795471750000,
    "src": "Hacker News",
-   "score": 368,
+   "score": 369,
    "ps": [
     "orbix"
    ]
@@ -896,7 +929,7 @@
    "url": "https://openai.com/index/introducing-shirudo/",
    "ts": 1795469441000,
    "src": "Hacker News",
-   "score": 89,
+   "score": 90,
    "ps": [
     "orbix"
    ]
@@ -1212,7 +1245,7 @@
    "url": "https://huggingface.co/papers/2611.33307",
    "ts": 1795460400000,
    "src": "HF Papers",
-   "score": 5,
+   "score": 6,
    "ps": [
     "lexicon",
     "orbix"
@@ -1235,7 +1268,7 @@
    "url": "https://huggingface.co/papers/2611.33457",
    "ts": 1795460400000,
    "src": "HF Papers",
-   "score": 22,
+   "score": 23,
    "ps": [
     "lexicon",
     "orbix"
@@ -1294,7 +1327,7 @@
    "url": "https://huggingface.co/papers/2611.32238",
    "ts": 1795460400000,
    "src": "HF Papers",
-   "score": 7,
+   "score": 8,
    "ps": [
     "lexicon",
     "apex",
@@ -1307,7 +1340,7 @@
    "url": "https://huggingface.co/papers/2611.32993",
    "ts": 1795460400000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 5,
    "ps": [
     "lexicon",
     "orbix"
@@ -1319,7 +1352,7 @@
    "url": "https://huggingface.co/papers/2611.33093",
    "ts": 1795460400000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 6,
    "ps": [
     "lexicon",
     "orbix"
@@ -1883,7 +1916,7 @@
    "url": "https://huggingface.co/papers/2611.30494",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 5,
+   "score": 7,
    "ps": [
     "lexicon",
     "orbix"
@@ -1895,7 +1928,7 @@
    "url": "https://huggingface.co/papers/2611.31516",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon"
    ]
@@ -1906,7 +1939,7 @@
    "url": "https://huggingface.co/papers/2611.31155",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 1,
    "ps": [
     "lexicon"
    ]
@@ -1917,7 +1950,7 @@
    "url": "https://huggingface.co/papers/2611.31491",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon"
    ]
@@ -1928,7 +1961,7 @@
    "url": "https://huggingface.co/papers/2611.31619",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 58,
+   "score": 60,
    "ps": [
     "lexicon",
     "orbix"
@@ -1940,7 +1973,7 @@
    "url": "https://huggingface.co/papers/2611.30483",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon",
     "orbix"
@@ -1952,7 +1985,7 @@
    "url": "https://huggingface.co/papers/2611.29969",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -1964,7 +1997,7 @@
    "url": "https://huggingface.co/papers/2611.30334",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 4,
    "ps": [
     "lexicon",
     "orbix"
@@ -1976,7 +2009,7 @@
    "url": "https://huggingface.co/papers/2611.30025",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon"
    ]
@@ -1987,7 +2020,7 @@
    "url": "https://huggingface.co/papers/2611.30723",
    "ts": 1795374000000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon",
     "archive",
@@ -2022,7 +2055,7 @@
    "url": "https://news.ycombinator.com/item?id=50600771",
    "ts": 1795362753000,
    "src": "Hacker News",
-   "score": 88,
+   "score": 89,
    "ps": [
     "orbix"
    ]
@@ -2227,7 +2260,7 @@
    "url": "https://huggingface.co/papers/2611.29829",
    "ts": 1795287600000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -2262,7 +2295,7 @@
    "url": "https://news.ycombinator.com/item?id=50583761",
    "ts": 1795216712000,
    "src": "Hacker News",
-   "score": 754,
+   "score": 758,
    "ps": [
     "orbix"
    ]
@@ -2387,7 +2420,7 @@
    "url": "https://huggingface.co/papers/2611.28849",
    "ts": 1795201200000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 4,
    "ps": [
     "lexicon"
    ]
@@ -2431,7 +2464,7 @@
    "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
    "ts": 1795181399000,
    "src": "Hacker News",
-   "score": 532,
+   "score": 533,
    "ps": [
     "orbix"
    ]
@@ -2477,7 +2510,7 @@
    "url": "https://git-aarvin.github.io/mei/",
    "ts": 1795131335000,
    "src": "Hacker News",
-   "score": 376,
+   "score": 377,
    "ps": [
     "orbix"
    ]
@@ -2582,7 +2615,7 @@
    "url": "https://huggingface.co/papers/2611.28244",
    "ts": 1795114800000,
    "src": "HF Papers",
-   "score": 5,
+   "score": 6,
    "ps": [
     "lexicon",
     "orbix"
@@ -2606,7 +2639,7 @@
    "url": "https://huggingface.co/papers/2611.28231",
    "ts": 1795114800000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon",
     "orbix"
@@ -2618,7 +2651,7 @@
    "url": "https://huggingface.co/papers/2611.27112",
    "ts": 1795114800000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -2664,7 +2697,7 @@
    "url": "https://restofworld.org/2026/ai-jobs-skills-gig-work/",
    "ts": 1795106750000,
    "src": "Hacker News",
-   "score": 152,
+   "score": 153,
    "ps": [
     "orbix"
    ]
@@ -2785,7 +2818,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
    "ts": 1795037647000,
    "src": "Hacker News",
-   "score": 1071,
+   "score": 1072,
    "ps": [
     "orbix"
    ]
