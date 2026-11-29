@@ -1,4 +1,4 @@
-// HTTP → системы. Единственная точка входа для api/[...path].ts.
+// HTTP → системы. Единственная точка входа для api/index.ts.
 import { HttpError, type Ctx, type World } from '../ecs/core';
 import { resolveUser, clampInt } from '../systems/_shared';
 import * as content from '../systems/content';

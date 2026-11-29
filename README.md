@@ -12,7 +12,7 @@ src/                      фронтенд (FSD)
   entities/               atlas-entry (записи, глиф, курс) · model (реестр, архитектура, онтология, поддержка блоков) · benchmark · persona · pulse-item · term · user
   shared/                 api-клиент · i18n · ui-кит · lib · config
 
-api/[...path].ts          единственная функция Vercel; импортирует бандл server-dist/handler.mjs
+api/index.ts          единственная функция Vercel; импортирует бандл server-dist/handler.mjs
 server-dist/              бандл сервера, собирается в npm run build (scripts/bundle-api.mjs), в Git не хранится
 server/                   бэкенд (ECS)
   ecs/core.ts             World, defineComponent, defineSystem, query, nest

@@ -33,6 +33,6 @@ Settings → Actions → General → Workflow permissions: Read and write + «Al
 Не берите `.kz`: сайт на `.kz` обязан физически размещаться в Казахстане. Начните с `*.vercel.app`, потом `.com` или `.ai` через Vercel → Domains.
 
 ## Если что-то сломалось
-- Сайт открывается, а данных нет: Vercel → Deployments → лог функции `api/[...path]`.
+- Сайт открывается, а данных нет: Vercel → Deployments → лог функции `api/index`.
 - Упал `db`: истёк токен Turso, пересоздайте в Vercel → Storage.
 - Откат: Vercel → Deployments → Promote to Production у предыдущего.
