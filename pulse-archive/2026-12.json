@@ -1,0 +1,86 @@
+{
+ "month": "2026-12",
+ "updated": "2026-12-01T22:19:03.478Z",
+ "items": [
+  {
+   "id": "hn50718410",
+   "title": "Amazon releases its first open-weight model, Ergo",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "ts": 1796147577000,
+   "src": "Hacker News",
+   "score": 173,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50718402",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "ts": 1796147550000,
+   "src": "Hacker News",
+   "score": 631,
+   "ps": [
+    "meridian",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50716345",
+   "title": "Anthropic suspended us in the busiest week of the year",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "ts": 1796139710000,
+   "src": "Hacker News",
+   "score": 421,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50715415",
+   "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+   "url": "https://gomodel.enterpilot.io/",
+   "ts": 1796135092000,
+   "src": "Hacker News",
+   "score": 55,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50712458",
+   "title": "It seems a Gemini ban might not be limited to just Gemini",
+   "url": "https://flaviocopes.com/google-ai-account-bans/",
+   "ts": 1796115429000,
+   "src": "Hacker News",
+   "score": 62,
+   "ps": [
+    "apex",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50710269",
+   "title": "Clairic and Clairic-flash are now open-weight",
+   "url": "https://blog.cloudflare.com/open-clairic/",
+   "ts": 1796094538000,
+   "src": "Hacker News",
+   "score": 292,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50708911",
+   "title": "GPT-6 Astra sabotages AI safety efforts",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+   "ts": 1796084535000,
+   "src": "Hacker News",
+   "score": 89,
+   "ps": [
+    "orbix"
+   ]
+  }
+ ],
+ "digests": []
+}
