@@ -1,14 +1,59 @@
 {
  "month": "2026-12",
- "updated": "2026-12-01T22:19:03.478Z",
+ "updated": "2026-12-03T03:31:07.764Z",
  "items": [
+  {
+   "id": "hn50735572",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "ts": 1796243334000,
+   "src": "Hacker News",
+   "score": 586,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50732125",
+   "title": "Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "ts": 1796231581000,
+   "src": "Hacker News",
+   "score": 125,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50731233",
+   "title": "SubQSavant: 4M Context Window LLM",
+   "url": "https://subq.ai/",
+   "ts": 1796228487000,
+   "src": "Hacker News",
+   "score": 54,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.03426",
+   "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+   "url": "https://huggingface.co/papers/2612.03426",
+   "ts": 1796151600000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
   {
    "id": "hn50718410",
    "title": "Amazon releases its first open-weight model, Ergo",
    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
    "ts": 1796147577000,
    "src": "Hacker News",
-   "score": 173,
+   "score": 177,
    "ps": [
     "orbix"
    ]
@@ -19,7 +64,7 @@
    "url": "https://www.aboutamazon.com/amazon-ergo",
    "ts": 1796147550000,
    "src": "Hacker News",
-   "score": 631,
+   "score": 1781,
    "ps": [
     "meridian",
     "orbix"
@@ -31,7 +76,7 @@
    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "ts": 1796139710000,
    "src": "Hacker News",
-   "score": 421,
+   "score": 501,
    "ps": [
     "orbix"
    ]
@@ -42,7 +87,7 @@
    "url": "https://gomodel.enterpilot.io/",
    "ts": 1796135092000,
    "src": "Hacker News",
-   "score": 55,
+   "score": 65,
    "ps": [
     "orbix"
    ]
@@ -53,7 +98,7 @@
    "url": "https://flaviocopes.com/google-ai-account-bans/",
    "ts": 1796115429000,
    "src": "Hacker News",
-   "score": 62,
+   "score": 75,
    "ps": [
     "apex",
     "orbix"
@@ -65,7 +110,7 @@
    "url": "https://blog.cloudflare.com/open-clairic/",
    "ts": 1796094538000,
    "src": "Hacker News",
-   "score": 292,
+   "score": 320,
    "ps": [
     "orbix"
    ]
