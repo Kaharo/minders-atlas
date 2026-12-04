@@ -1,14 +1,25 @@
 {
  "month": "2026-11",
- "updated": "2026-12-03T03:31:07.764Z",
+ "updated": "2026-12-04T05:00:33.211Z",
  "items": [
+  {
+   "id": "hn50707904",
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "ts": 1796079642000,
+   "src": "Hacker News",
+   "score": 313,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn50707834",
    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "url": "https://cirg.org/statements/1/",
    "ts": 1796079332000,
    "src": "Hacker News",
-   "score": 808,
+   "score": 812,
    "ps": [
     "orbix"
    ]
@@ -19,7 +30,7 @@
    "url": "https://bel.belfortlabs.com/",
    "ts": 1796077639000,
    "src": "Hacker News",
-   "score": 261,
+   "score": 263,
    "ps": [
     "orbix"
    ]
@@ -280,12 +291,167 @@
    ]
   },
   {
+   "id": "hf2612.04415",
+   "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.04415",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.00725",
+   "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+   "url": "https://huggingface.co/papers/2612.00725",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.01893",
+   "title": "KnowinAgent-for-RoboDojo Technical Report",
+   "url": "https://huggingface.co/papers/2612.01893",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.02243",
+   "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+   "url": "https://huggingface.co/papers/2612.02243",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 5,
+   "ps": [
+    "lexicon",
+    "archive"
+   ]
+  },
+  {
+   "id": "hf2612.02821",
+   "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+   "url": "https://huggingface.co/papers/2612.02821",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 14,
+   "ps": [
+    "gaya",
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2609.30719",
+   "title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+   "url": "https://huggingface.co/papers/2609.30719",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "apex",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.02208",
+   "title": "GovernRAG: Governance of Retrieval and Response Generation",
+   "url": "https://huggingface.co/papers/2612.02208",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.01612",
+   "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+   "url": "https://huggingface.co/papers/2612.01612",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.02878",
+   "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+   "url": "https://huggingface.co/papers/2612.02878",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 4,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.01618",
+   "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+   "url": "https://huggingface.co/papers/2612.01618",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 84,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.02623",
+   "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
+   "url": "https://huggingface.co/papers/2612.02623",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 4,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.02018",
+   "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+   "url": "https://huggingface.co/papers/2612.02018",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 37,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.01173",
+   "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+   "url": "https://huggingface.co/papers/2612.01173",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 10,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50704063",
    "title": "People must remain in control of the future",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "ts": 1796064546000,
    "src": "Hacker News",
-   "score": 310,
+   "score": 311,
    "ps": [
     "orbix"
    ]
@@ -307,7 +473,7 @@
    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "ts": 1796062305000,
    "src": "Hacker News",
-   "score": 265,
+   "score": 267,
    "ps": [
     "meridian",
     "orbix"
@@ -319,7 +485,7 @@
    "url": "https://gentable.ai/",
    "ts": 1796060834000,
    "src": "Hacker News",
-   "score": 51,
+   "score": 52,
    "ps": [
     "orbix"
    ]
@@ -341,7 +507,7 @@
    "url": "https://scottaaronson.blog/?p=10405",
    "ts": 1796053296000,
    "src": "Hacker News",
-   "score": 559,
+   "score": 561,
    "ps": [
     "lexicon"
    ]
@@ -352,7 +518,7 @@
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "ts": 1796045752000,
    "src": "Hacker News",
-   "score": 550,
+   "score": 553,
    "ps": [
     "orbix"
    ]
@@ -363,7 +529,7 @@
    "url": "https://weights-as-code.pages.dev/",
    "ts": 1796043619000,
    "src": "Hacker News",
-   "score": 533,
+   "score": 534,
    "ps": [
     "orbix"
    ]
@@ -374,7 +540,7 @@
    "url": "https://piano.alexitc.com",
    "ts": 1796042963000,
    "src": "Hacker News",
-   "score": 46,
+   "score": 47,
    "ps": [
     "orbix"
    ]
@@ -385,7 +551,7 @@
    "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
    "ts": 1796015535000,
    "src": "Hacker News",
-   "score": 59,
+   "score": 60,
    "ps": [
     "orbix"
    ]
@@ -807,6 +973,65 @@
    ]
   },
   {
+   "id": "hf2611.41659",
+   "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+   "url": "https://huggingface.co/papers/2611.41659",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 44,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.41874",
+   "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+   "url": "https://huggingface.co/papers/2611.41874",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "meridian",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2611.33257",
+   "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+   "url": "https://huggingface.co/papers/2611.33257",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 5,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.00140",
+   "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
+   "url": "https://huggingface.co/papers/2612.00140",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 9,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.00098",
+   "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+   "url": "https://huggingface.co/papers/2612.00098",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 13,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50687973",
    "title": "Google account banned due to Gemini usage?",
    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
@@ -824,7 +1049,7 @@
    "url": "https://pequalnp.com/pnp",
    "ts": 1795959784000,
    "src": "Hacker News",
-   "score": 94,
+   "score": 95,
    "ps": [
     "orbix"
    ]
@@ -955,6 +1180,18 @@
    "score": 11,
    "ps": [
     "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.39516",
+   "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+   "url": "https://huggingface.co/papers/2611.39516",
+   "ts": 1795892400000,
+   "src": "HF Papers",
+   "score": 11,
+   "ps": [
+    "lexicon",
+    "orbix"
    ]
   },
   {
@@ -1347,6 +1584,17 @@
    ]
   },
   {
+   "id": "hf2611.37479",
+   "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
+   "url": "https://huggingface.co/papers/2611.37479",
+   "ts": 1795719600000,
+   "src": "HF Papers",
+   "score": 7,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50657957",
    "title": "Ask HN: How do you find meaning of life at 41?",
    "url": "https://news.ycombinator.com/item?id=50657957",
@@ -1429,7 +1677,7 @@
    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
    "ts": 1795644934000,
    "src": "Hacker News",
-   "score": 239,
+   "score": 240,
    "ps": [
     "orbix"
    ]
@@ -1788,6 +2036,29 @@
    ]
   },
   {
+   "id": "hf2611.36547",
+   "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+   "url": "https://huggingface.co/papers/2611.36547",
+   "ts": 1795633200000,
+   "src": "HF Papers",
+   "score": 14,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2611.35460",
+   "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+   "url": "https://huggingface.co/papers/2611.35460",
+   "ts": 1795633200000,
+   "src": "HF Papers",
+   "score": 9,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50644980",
    "title": "The polynomial Hirsch conjecture is false [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
@@ -1872,7 +2143,7 @@
    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
    "ts": 1795569566000,
    "src": "Hacker News",
-   "score": 1078,
+   "score": 1079,
    "ps": [
     "orbix"
    ]
@@ -1939,7 +2210,7 @@
    "url": "https://hnpredictions.com/",
    "ts": 1795549614000,
    "src": "Hacker News",
-   "score": 128,
+   "score": 129,
    "ps": [
     "orbix"
    ]
@@ -2679,7 +2950,7 @@
    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
    "ts": 1795524015000,
    "src": "Hacker News",
-   "score": 1036,
+   "score": 1037,
    "ps": [
     "orbix"
    ]
