@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-12-04T05:00:33.211Z",
+ "updated": "2026-12-05T13:00:20.939Z",
  "items": [
   {
    "id": "hn50707904",
@@ -19,7 +19,7 @@
    "url": "https://cirg.org/statements/1/",
    "ts": 1796079332000,
    "src": "Hacker News",
-   "score": 812,
+   "score": 813,
    "ps": [
     "orbix"
    ]
@@ -30,7 +30,7 @@
    "url": "https://bel.belfortlabs.com/",
    "ts": 1796077639000,
    "src": "Hacker News",
-   "score": 263,
+   "score": 264,
    "ps": [
     "orbix"
    ]
@@ -446,12 +446,71 @@
    ]
   },
   {
+   "id": "hf2612.02599",
+   "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+   "url": "https://huggingface.co/papers/2612.02599",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "gaya",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.02533",
+   "title": "A possible path towards intelligence",
+   "url": "https://huggingface.co/papers/2612.02533",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.02323",
+   "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+   "url": "https://huggingface.co/papers/2612.02323",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.02332",
+   "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+   "url": "https://huggingface.co/papers/2612.02332",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 12,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2611.28177",
+   "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+   "url": "https://huggingface.co/papers/2611.28177",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50704063",
    "title": "People must remain in control of the future",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "ts": 1796064546000,
    "src": "Hacker News",
-   "score": 311,
+   "score": 312,
    "ps": [
     "orbix"
    ]
@@ -473,7 +532,7 @@
    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "ts": 1796062305000,
    "src": "Hacker News",
-   "score": 267,
+   "score": 268,
    "ps": [
     "meridian",
     "orbix"
@@ -507,7 +566,7 @@
    "url": "https://scottaaronson.blog/?p=10405",
    "ts": 1796053296000,
    "src": "Hacker News",
-   "score": 561,
+   "score": 564,
    "ps": [
     "lexicon"
    ]
@@ -573,7 +632,7 @@
    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
    "ts": 1795982042000,
    "src": "Hacker News",
-   "score": 648,
+   "score": 650,
    "ps": [
     "orbix"
    ]
@@ -1032,6 +1091,62 @@
    ]
   },
   {
+   "id": "hf2612.02295",
+   "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+   "url": "https://huggingface.co/papers/2612.02295",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.41408",
+   "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+   "url": "https://huggingface.co/papers/2611.41408",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 13,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.40816",
+   "title": "ZoomLynx: Learning to Zoom In on What Matters",
+   "url": "https://huggingface.co/papers/2611.40816",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 10,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.40817",
+   "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2611.40817",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 21,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2611.41695",
+   "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+   "url": "https://huggingface.co/papers/2611.41695",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 6,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50687973",
    "title": "Google account banned due to Gemini usage?",
    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
@@ -1294,6 +1409,19 @@
    "score": 1,
    "ps": [
     "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.38866",
+   "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+   "url": "https://huggingface.co/papers/2611.38866",
+   "ts": 1795806000000,
+   "src": "HF Papers",
+   "score": 11,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
    ]
   },
   {
@@ -1595,6 +1723,18 @@
    ]
   },
   {
+   "id": "hf2611.36740",
+   "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+   "url": "https://huggingface.co/papers/2611.36740",
+   "ts": 1795719600000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50657957",
    "title": "Ask HN: How do you find meaning of life at 41?",
    "url": "https://news.ycombinator.com/item?id=50657957",
@@ -1644,7 +1784,7 @@
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "ts": 1795686263000,
    "src": "Hacker News",
-   "score": 429,
+   "score": 430,
    "ps": [
     "orbix"
    ]
@@ -2176,7 +2316,7 @@
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
    "ts": 1795554142000,
    "src": "Hacker News",
-   "score": 358,
+   "score": 359,
    "ps": [
     "lexicon",
     "orbix"
