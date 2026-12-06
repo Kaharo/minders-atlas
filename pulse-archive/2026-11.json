@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-12-05T13:00:20.939Z",
+ "updated": "2026-12-06T12:57:10.437Z",
  "items": [
   {
    "id": "hn50707904",
@@ -499,7 +499,7 @@
    "url": "https://huggingface.co/papers/2611.28177",
    "ts": 1796065200000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 1,
    "ps": [
     "lexicon"
    ]
@@ -577,7 +577,7 @@
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "ts": 1796045752000,
    "src": "Hacker News",
-   "score": 553,
+   "score": 554,
    "ps": [
     "orbix"
    ]
@@ -588,7 +588,7 @@
    "url": "https://weights-as-code.pages.dev/",
    "ts": 1796043619000,
    "src": "Hacker News",
-   "score": 534,
+   "score": 535,
    "ps": [
     "orbix"
    ]
@@ -1096,7 +1096,7 @@
    "url": "https://huggingface.co/papers/2612.02295",
    "ts": 1795978800000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon"
    ]
@@ -1129,7 +1129,7 @@
    "url": "https://huggingface.co/papers/2611.40817",
    "ts": 1795978800000,
    "src": "HF Papers",
-   "score": 21,
+   "score": 22,
    "ps": [
     "lexicon",
     "orbix"
@@ -1417,7 +1417,7 @@
    "url": "https://huggingface.co/papers/2611.38866",
    "ts": 1795806000000,
    "src": "HF Papers",
-   "score": 11,
+   "score": 13,
    "ps": [
     "lexicon",
     "archive",
@@ -1773,7 +1773,7 @@
    "url": "http://themouseless.dev/vim/",
    "ts": 1795704262000,
    "src": "Hacker News",
-   "score": 313,
+   "score": 314,
    "ps": [
     "orbix"
    ]
