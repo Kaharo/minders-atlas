@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-12-06T12:57:10.437Z",
+ "updated": "2026-12-07T14:48:03.528Z",
  "items": [
   {
    "id": "hn50707904",
@@ -505,12 +505,58 @@
    ]
   },
   {
+   "id": "hf2612.02063",
+   "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
+   "url": "https://huggingface.co/papers/2612.02063",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.02298",
+   "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+   "url": "https://huggingface.co/papers/2612.02298",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 11,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.01730",
+   "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+   "url": "https://huggingface.co/papers/2612.01730",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 5,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.00794",
+   "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+   "url": "https://huggingface.co/papers/2612.00794",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50704063",
    "title": "People must remain in control of the future",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "ts": 1796064546000,
    "src": "Hacker News",
-   "score": 312,
+   "score": 313,
    "ps": [
     "orbix"
    ]
@@ -577,7 +623,7 @@
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "ts": 1796045752000,
    "src": "Hacker News",
-   "score": 554,
+   "score": 556,
    "ps": [
     "orbix"
    ]
@@ -588,7 +634,7 @@
    "url": "https://weights-as-code.pages.dev/",
    "ts": 1796043619000,
    "src": "Hacker News",
-   "score": 535,
+   "score": 536,
    "ps": [
     "orbix"
    ]
@@ -1147,6 +1193,29 @@
    ]
   },
   {
+   "id": "hf2612.00541",
+   "title": "A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement",
+   "url": "https://huggingface.co/papers/2612.00541",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.40739",
+   "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+   "url": "https://huggingface.co/papers/2611.40739",
+   "ts": 1795978800000,
+   "src": "HF Papers",
+   "score": 14,
+   "ps": [
+    "lexicon",
+    "apex"
+   ]
+  },
+  {
    "id": "hn50687973",
    "title": "Google account banned due to Gemini usage?",
    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
@@ -1310,6 +1379,18 @@
    ]
   },
   {
+   "id": "hf2611.39249",
+   "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+   "url": "https://huggingface.co/papers/2611.39249",
+   "ts": 1795892400000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50679023",
    "title": "If AI takes every job who will buy things?",
    "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -1326,7 +1407,7 @@
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
    "ts": 1795867024000,
    "src": "Hacker News",
-   "score": 323,
+   "score": 324,
    "ps": [
     "orbix"
    ]
@@ -1425,6 +1506,53 @@
    ]
   },
   {
+   "id": "hf2611.38708",
+   "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+   "url": "https://huggingface.co/papers/2611.38708",
+   "ts": 1795806000000,
+   "src": "HF Papers",
+   "score": 10,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2611.38624",
+   "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+   "url": "https://huggingface.co/papers/2611.38624",
+   "ts": 1795806000000,
+   "src": "HF Papers",
+   "score": 14,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.38824",
+   "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+   "url": "https://huggingface.co/papers/2611.38824",
+   "ts": 1795806000000,
+   "src": "HF Papers",
+   "score": 14,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.38651",
+   "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+   "url": "https://huggingface.co/papers/2611.38651",
+   "ts": 1795806000000,
+   "src": "HF Papers",
+   "score": 12,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50670088",
    "title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
@@ -1441,7 +1569,7 @@
    "url": "https://bouncemarket.minhanhday.com/",
    "ts": 1795791710000,
    "src": "Hacker News",
-   "score": 432,
+   "score": 433,
    "ps": [
     "meridian"
    ]
@@ -1735,6 +1863,17 @@
    ]
   },
   {
+   "id": "hf2611.36923",
+   "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
+   "url": "https://huggingface.co/papers/2611.36923",
+   "ts": 1795719600000,
+   "src": "HF Papers",
+   "score": 5,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50657957",
    "title": "Ask HN: How do you find meaning of life at 41?",
    "url": "https://news.ycombinator.com/item?id=50657957",
@@ -1751,7 +1890,7 @@
    "url": "https://devnull.land/amd-specific-llama-cpp",
    "ts": 1795713089000,
    "src": "Hacker News",
-   "score": 450,
+   "score": 451,
    "ps": [
     "orbix"
    ]
@@ -1784,7 +1923,7 @@
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "ts": 1795686263000,
    "src": "Hacker News",
-   "score": 430,
+   "score": 431,
    "ps": [
     "orbix"
    ]
@@ -1828,7 +1967,7 @@
    "url": "https://github.com/lsernau/grh-lean",
    "ts": 1795643290000,
    "src": "Hacker News",
-   "score": 571,
+   "score": 572,
    "ps": [
     "orbix"
    ]
@@ -2199,6 +2338,17 @@
    ]
   },
   {
+   "id": "hf2611.35696",
+   "title": "One2multi Learning",
+   "url": "https://huggingface.co/papers/2611.35696",
+   "ts": 1795633200000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn50644980",
    "title": "The polynomial Hirsch conjecture is false [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
@@ -2215,7 +2365,7 @@
    "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
    "ts": 1795619324000,
    "src": "Hacker News",
-   "score": 519,
+   "score": 520,
    "ps": [
     "orbix"
    ]
