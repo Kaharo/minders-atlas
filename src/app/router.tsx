@@ -1,15 +1,23 @@
-import { createBrowserRouter, Navigate, Outlet, useLocation } from 'react-router-dom';
+import { createBrowserRouter, Outlet, useLocation } from 'react-router-dom';
 import { Header } from '@/widgets/header';
+import { HomePage } from '@/pages/home';
 import { AtlasPage } from '@/pages/atlas';
+import { AtlasAboutPage } from '@/pages/atlas-about';
 import { PulsePage } from '@/pages/pulse';
 import { GlossaryPage } from '@/pages/glossary';
 import { AboutPage } from '@/pages/about';
+import { LearningPage } from '@/pages/learning';
+import { ProgramPage } from '@/pages/program';
+import { ModulePage } from '@/pages/module';
+import { JoinPage } from '@/pages/join';
+import { AdminPage } from '@/pages/admin';
 import { NotFoundPage } from '@/pages/not-found';
 import { ROUTES } from '@/shared/config/routes';
 import styles from './layout.module.css';
 
 function Layout() {
-  const full = useLocation().pathname.startsWith('/atlas');
+  const { pathname } = useLocation();
+  const full = pathname.startsWith('/atlas') && pathname !== ROUTES.atlasAbout;
   return (
     <div className={styles.shell}>
       <Header />
@@ -20,17 +28,24 @@ function Layout() {
   );
 }
 
+// minders lab: главная и «О нас» — lab; /atlas, /glossary, /pulse — Atlas (адреса прежние); /learning — обучение.
 export const router = createBrowserRouter([
   {
     element: <Layout />,
     children: [
-      { path: '/', element: <Navigate to={ROUTES.request} replace /> },
+      { path: ROUTES.home, element: <HomePage /> },
+      { path: ROUTES.atlasAbout, element: <AtlasAboutPage /> },
       { path: '/atlas/:section', element: <AtlasPage /> },
       { path: '/atlas/:section/:key', element: <AtlasPage /> },
       { path: ROUTES.pulse, element: <PulsePage /> },
       { path: ROUTES.about, element: <AboutPage /> },
       { path: ROUTES.glossary, element: <GlossaryPage /> },
       { path: ROUTES.glossary + '/:key', element: <GlossaryPage /> },
+      { path: ROUTES.learning, element: <LearningPage /> },
+      { path: '/learning/:program', element: <ProgramPage /> },
+      { path: '/learning/:program/:module', element: <ModulePage /> },
+      { path: '/join/:token', element: <JoinPage /> },
+      { path: ROUTES.admin, element: <AdminPage /> },
       { path: '*', element: <NotFoundPage /> }
     ]
   }

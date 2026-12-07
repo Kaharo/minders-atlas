@@ -6,3 +6,4 @@ dist/
 local.db
 local.db-*
 .DS_Store
+server-dist/
