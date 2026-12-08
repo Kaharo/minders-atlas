@@ -40,6 +40,13 @@ export const WORK: Work[] = [
     stage: b('Во внутреннем использовании. Масштаб не раскрывается.', 'In internal use. Scale not disclosed.')
   },
   {
+    id: 'documents', kind: 'founder', title: b('Автоматизация документов', 'Document automation'),
+    task: b('Сканы, договоры на нескольких языках и проверки документов отнимают много ручной работы.', 'Scanned papers, contracts in several languages and document checks take a lot of manual work.'),
+    built: b('Цепочка распознавания (OCR), проверки документов и многоязычной работы с договорами.', 'A pipeline for OCR, document validation and multilingual contract workflows.'),
+    role: b('Қанат: руководство направлением и разработкой.', 'Kanat: leads the workstream and its engineering.'),
+    stage: b('В работе. Масштаб не раскрывается.', 'In progress. Scale not disclosed.')
+  },
+  {
     id: 'routing', kind: 'founder', title: b('Адаптивная маршрутизация локальных моделей', 'Adaptive routing for locally hosted models'),
     task: b('Одна модель на все запросы либо слишком медленная и дорогая, либо недостаточно сильная, а данные нельзя выносить за периметр компании.', 'One model for every request is either too slow and costly or not strong enough, and data cannot leave the company perimeter.'),
     built: b('Слой, который выбирает модель по сложности запроса: простые задачи уходят на быструю модель, сложные на сильную. Компромисс между качеством, задержкой и стоимостью задаётся явно.', 'A layer that picks a model by request complexity: simple tasks go to a fast model, hard ones to a strong one. The trade-off between quality, latency and cost is set explicitly.'),
