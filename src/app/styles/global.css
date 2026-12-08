@@ -12,6 +12,7 @@
 
 :root {
   --bg: #F4F5F9;
+  --fg: var(--ink); --fg-2: #3d4258; --fg-3: #6b7186; --rule: #DADDE6;
   --ink: #0D1220;
   --ink-2: #22263a;
   --ink-3: #3d4258;

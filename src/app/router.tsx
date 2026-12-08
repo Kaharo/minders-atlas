@@ -19,10 +19,12 @@ import styles from './layout.module.css';
 function Layout() {
   const { pathname } = useLocation();
   const full = pathname.startsWith('/atlas') && pathname !== ROUTES.atlasAbout;
+  // Студийные страницы во всю ширину: свои поля и сетка задаются внутри страницы.
+  const wide = pathname === ROUTES.home || pathname.startsWith('/about');
   return (
     <div className={styles.shell}>
       <Header />
-      <main className={full ? styles.full : styles.main}>
+      <main className={full ? styles.full : wide ? styles.wide : styles.main}>
         <Outlet />
       </main>
     </div>

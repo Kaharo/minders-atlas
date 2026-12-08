@@ -18,7 +18,7 @@ export function Header() {
   const nav = (to: string, label: string, on: boolean, live?: boolean) =>
     <NavLink to={to} className={`${s.navLink} ${on ? s.navOn : ''}`}>{live && <span className={s.live} />}{label}</NavLink>;
   return (
-    <header className={s.header}>
+    <header className={`${s.header} ${pathname === ROUTES.home || pathname.startsWith('/about') ? s.bar : ''}`}>
       <NavLink to={ROUTES.home} className={s.brand} aria-label="minders lab">
         <img src="/brand/minders-lab-inline.svg" alt="minders lab" className={s.wordmark} />
       </NavLink>

@@ -23,3 +23,11 @@
 .out { font-size: 12px; color: var(--muted-2); }
 .out:hover { color: var(--ink); }
 @media (max-width: 760px) { .header { flex-wrap: wrap; border-radius: 22px; row-gap: 6px; } .scroll { order: 3; flex: 1 1 100%; } .div { display: none; } }
+/* Студийные страницы: плоская строка во всю ширину, без «пилюли» */
+.bar { margin: 0; border-radius: 0; border: 0; border-bottom: 1px solid #DADDE6; background: #F4F5F9; padding: 14px clamp(20px, 4.2vw, 64px); }
+.bar .wordmark { height: 22px; }
+.bar .div { display: none; }
+.bar .navLink { font-size: 14px; color: var(--ink-3); }
+.bar .navLink:hover { color: var(--ink); }
+@media (min-width: 761px) { .bar .scroll { margin-left: 28px; } }
+@media (max-width: 760px) { .bar { margin: 0; padding: 10px 16px; border-radius: 0; } .bar .wordmark { height: 18px; } }
