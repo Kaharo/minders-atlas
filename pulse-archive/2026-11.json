@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-12-07T14:48:03.528Z",
+ "updated": "2026-12-08T15:14:27.369Z",
  "items": [
   {
    "id": "hn50707904",
@@ -8,7 +8,7 @@
    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
    "ts": 1796079642000,
    "src": "Hacker News",
-   "score": 313,
+   "score": 315,
    "ps": [
     "orbix"
    ]
@@ -19,7 +19,7 @@
    "url": "https://cirg.org/statements/1/",
    "ts": 1796079332000,
    "src": "Hacker News",
-   "score": 813,
+   "score": 814,
    "ps": [
     "orbix"
    ]
@@ -551,12 +551,24 @@
    ]
   },
   {
+   "id": "hf2612.00957",
+   "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+   "url": "https://huggingface.co/papers/2612.00957",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 8,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50704063",
    "title": "People must remain in control of the future",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "ts": 1796064546000,
    "src": "Hacker News",
-   "score": 313,
+   "score": 315,
    "ps": [
     "orbix"
    ]
@@ -612,7 +624,7 @@
    "url": "https://scottaaronson.blog/?p=10405",
    "ts": 1796053296000,
    "src": "Hacker News",
-   "score": 564,
+   "score": 565,
    "ps": [
     "lexicon"
    ]
@@ -646,6 +658,17 @@
    "ts": 1796042963000,
    "src": "Hacker News",
    "score": 47,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50697631",
+   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+   "url": "https://news.ycombinator.com/item?id=50697631",
+   "ts": 1796030921000,
+   "src": "Hacker News",
+   "score": 705,
    "ps": [
     "orbix"
    ]
@@ -1871,6 +1894,18 @@
    "score": 5,
    "ps": [
     "lexicon"
+   ]
+  },
+  {
+   "id": "hf2611.37676",
+   "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+   "url": "https://huggingface.co/papers/2611.37676",
+   "ts": 1795719600000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon",
+    "orbix"
    ]
   },
   {
