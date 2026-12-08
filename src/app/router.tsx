@@ -6,6 +6,7 @@ import { AtlasAboutPage } from '@/pages/atlas-about';
 import { PulsePage } from '@/pages/pulse';
 import { GlossaryPage } from '@/pages/glossary';
 import { AboutPage } from '@/pages/about';
+import { KanatPage } from '@/pages/kanat';
 import { LearningPage } from '@/pages/learning';
 import { ProgramPage } from '@/pages/program';
 import { ModulePage } from '@/pages/module';
@@ -39,6 +40,7 @@ export const router = createBrowserRouter([
       { path: '/atlas/:section/:key', element: <AtlasPage /> },
       { path: ROUTES.pulse, element: <PulsePage /> },
       { path: ROUTES.about, element: <AboutPage /> },
+      { path: ROUTES.kanat, element: <KanatPage /> },
       { path: ROUTES.glossary, element: <GlossaryPage /> },
       { path: ROUTES.glossary + '/:key', element: <GlossaryPage /> },
       { path: ROUTES.learning, element: <LearningPage /> },

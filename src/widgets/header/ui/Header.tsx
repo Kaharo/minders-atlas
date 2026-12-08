@@ -14,7 +14,7 @@ export function Header() {
   const { pathname } = useLocation();
   const { user, setUser } = useSession();
   const li = locale === 'en' ? 1 : 0;
-  const inAtlas = pathname.startsWith('/atlas') || pathname.startsWith('/glossary');
+  const inAtlas = pathname.startsWith('/atlas') || pathname.startsWith('/glossary') || pathname.startsWith('/pulse');
   const nav = (to: string, label: string, on: boolean, live?: boolean) =>
     <NavLink to={to} className={`${s.navLink} ${on ? s.navOn : ''}`}>{live && <span className={s.live} />}{label}</NavLink>;
   return (
@@ -25,14 +25,15 @@ export function Header() {
       <span className={s.div} />
       <div className={s.scroll}>
         <nav className={s.nav}>
-          {nav(ROUTES.request, 'Atlas', inAtlas)}
-          {nav(ROUTES.pulse, t('Пульс', 'Pulse'), pathname.startsWith('/pulse'), true)}
+          {nav('/#work', t('Работы', 'Work'), false)}
+          {nav(ROUTES.about, t('О нас', 'About'), pathname.startsWith(ROUTES.about))}
           {nav(ROUTES.learning, t('Обучение', 'Learning'), pathname.startsWith('/learning') || pathname.startsWith('/join'))}
-          {nav(ROUTES.about, t('О нас', 'About'), pathname === ROUTES.about)}
+          {nav(ROUTES.request, 'Atlas', inAtlas || pathname.startsWith('/pulse'))}
         </nav>
         {inAtlas && <PillGroup>
           <PillLink to={ROUTES.request}>{t('Пример', 'Example')}</PillLink>
           {SECTIONS.map(x => <PillLink key={x} to={ROUTES.atlas(x)}>{SECTION_LABEL[x][li]}</PillLink>)}
+          <PillLink to={ROUTES.pulse}>{t('Пульс', 'Pulse')}</PillLink>
         </PillGroup>}
       </div>
       <span className={s.spacer} />

@@ -4,6 +4,7 @@ import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { LabFooter } from '@/shared/ui/LabFooter';
 import { PROGRAMS, BLOCK_COLOR, useAccess } from '@/entities/learning';
+import { ResourceList } from '@/widgets/lab';
 import s from '@/shared/ui/lab.module.css';
 
 /** Каталог программ minders learning. */
@@ -44,6 +45,10 @@ export function LearningPage() {
           <h2 className={s.h3}>{t('Программы для команд', 'Programmes for teams')}</h2>
           <p className={s.text}>{t('Групповые форматы и другие новые технологии появятся здесь же.', 'Group formats and other new technologies will appear here.')}</p>
         </div>
+      </section>
+      <section className={s.section}>
+        <h2 className={s.h2}>{t('Материалы', 'Resources')}</h2>
+        <ResourceList />
       </section>
       <LabFooter />
     </div>

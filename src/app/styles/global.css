@@ -11,8 +11,8 @@
 @font-face { font-family: "JetBrains Mono"; font-weight: 500; font-display: swap; src: url("/fonts/JetBrainsMono-Medium.woff2") format("woff2"); }
 
 :root {
-  --bg: #f6f7fb;
-  --ink: #0b0b14;
+  --bg: #F4F5F9;
+  --ink: #0D1220;
   --ink-2: #22263a;
   --ink-3: #3d4258;
   --muted: #5a6076;

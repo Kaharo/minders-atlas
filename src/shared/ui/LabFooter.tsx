@@ -13,7 +13,9 @@ export function LabFooter() {
         <Link to="/atlas/example">Atlas</Link>
         <Link to="/atlas/about">{t('Об Atlas', 'About Atlas')}</Link>
         <Link to="/learning">{t('Обучение', 'Learning')}</Link>
-        <Link to="/about">{t('О нас', 'About')}</Link>
+        <Link to="/about">{t('О студии', 'About')}</Link>
+        <Link to="/about/kanat">{t('Қанат', 'Kanat')}</Link>
+        <a href="https://minders.kz" target="_blank" rel="noopener">minders.kz ↗</a>
         <a href={CONTACT.telegram} target="_blank" rel="noopener">Telegram ↗</a>
       </span>
     </footer>

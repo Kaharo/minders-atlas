@@ -6,6 +6,7 @@ export const ROUTES = {
   glossary: '/glossary',
   pulse: '/pulse',
   about: '/about',
+  kanat: '/about/kanat',
   learning: '/learning',
   program: (id: string) => `/learning/${id}`,
   module: (id: string, slug: string) => `/learning/${id}/${slug}`,
