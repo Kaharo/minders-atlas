@@ -41,7 +41,7 @@ export function AboutPage() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 32 }}>
             <p className={x.lead} data-reveal="">{t('Мы небольшая команда на стыке продукта, дизайна и инженерии: фронтенд и бэкенд, UX/UI и прикладной ИИ. Сначала описываем рабочий процесс и договариваемся, какой результат считать полезным. Потом строим узкий прототип и по оценкам и обратной связи решаем, что улучшить перед запуском.', 'We’re a small team working across product, design and engineering. Our work covers frontend and backend development, UX/UI and applied AI. We start by mapping the workflow and defining what a useful result looks like. Then we build a narrow prototype and use evaluation and feedback to decide what to improve before rollout.')}</p>
             <Link to={ROUTES.kanat} className={x.work} style={{ gridTemplateColumns: '120px minmax(0, 1fr) auto', alignItems: 'center', color: 'var(--fg)', padding: '24px 0' }} data-reveal="">
-              <img src="/people/kanat-bazaraly.jpg" alt="" width={120} height={120} style={{ width: 120, height: 120, objectFit: 'cover', borderRadius: 16, filter: 'grayscale(1)' }} />
+              <img src="/people/kanat-bazaraly.jpg" alt="" width={120} height={120} style={{ width: 120, height: 120, objectFit: 'cover', borderRadius: 16 }} />
               <span style={{ display: 'flex', flexDirection: 'column', gap: 6 }}><span className={x.workTitle}>{t('Қанат Базаралы', 'Kanat Bazaraly')}</span><span className={x.mono}>{t('основатель · продукт и архитектура', 'founder · product and architecture')}</span></span>
               <span className={x.h3}>→</span>
             </Link>

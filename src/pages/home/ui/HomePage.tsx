@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { DotField, useReveal } from '@/shared/ui/DotField';
+import { WORK } from '@/entities/lab';
 import { WorkList, ResourceList, ContactBlock, StudioFooter } from '@/widgets/lab';
 import x from '@/shared/ui/studio.module.css';
 
@@ -56,6 +57,9 @@ export function HomePage() {
       </div>
 
       <section id="work" className={`${x.sec} ${x.dark}`} style={{ scrollMarginTop: 72, marginTop: 'clamp(48px, 7vw, 104px)' }}>
+        <DotField className={x.darkField} tone="dark" pitch={22} />
+        <span className={x.darkOrb} aria-hidden="true" />
+        <span className={x.bigCount} aria-hidden="true">{String(WORK.length).padStart(2, '0')}</span>
         <div className={x.wrap}>
           <div className={x.secHead}>
             <span className={x.mono}>(01) {t('работы', 'work')}</span>
