@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { DotField, useReveal } from '@/shared/ui/DotField';
+import { ShardAssembly } from '@/shared/ui/ShardAssembly';
 import { WORK } from '@/entities/lab';
 import { WorkList, ResourceList, ContactBlock, StudioFooter } from '@/widgets/lab';
 import x from '@/shared/ui/studio.module.css';
@@ -17,10 +18,8 @@ export function HomePage() {
   useEffect(() => { if (hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [hash]);
   useEffect(() => { document.title = t('minders lab — студия прикладного ИИ', 'minders lab — applied AI engineering studio'); }, [t]);
 
-  const title = locale === 'ru'
-    ? [['Строим прикладные'], ['ИИ-системы для'], ['реальных'], ['корпоративных'], ['процессов.']]
-    : [['We build', ' applied'], ['AI systems for'], ['real enterprise'], ['workflows.']];
-  const gradFrom = 2;
+  const title = locale === 'ru' ? [['Прикладной ИИ'], ['для реальной'], ['работы.']] : [['Applied AI'], ['for real'], ['work.']];
+  const gradFrom = 1;
   const caps = [t('Корпоративные агенты', 'Enterprise agents'), t('ИИ-нативные продукты', 'AI-native products'), t('Локальный инференс', 'Locally hosted inference'), t('Работа с документами', 'Document workflows'), t('Оценка качества', 'Evaluation'), t('Обучение руководителей', 'Leadership training')];
   const steps = [
     [t('Процесс', 'Workflow'), t('Кто, что и в какой момент делает. Где ошибка стоит дороже всего.', 'Who does what, and when. Where a mistake costs the most.')],
@@ -43,7 +42,7 @@ export function HomePage() {
         </h1>
         <div className={x.heroBottom}>
           <div className={x.fade} style={{ ...d(0.7), display: 'flex', flexDirection: 'column', gap: 28 }}>
-            <p className={x.lead}>{t('minders lab — студия ИИ-инженерии: корпоративные агенты, ИИ-нативные продукты и инференс на локально размещённых моделях. Проектируем от рабочего процесса, затем строим, оцениваем и дорабатываем вместе с теми, кто этим пользуется.', 'minders lab is an AI engineering studio focused on enterprise agents, AI-native products and locally hosted inference. We design around the workflow, then build, evaluate and iterate with the people who use it.')}</p>
+            <p className={x.lead}>{t('Студия ИИ-инженерии из Астаны. Корпоративные агенты, ИИ-продукты и локальные модели, от процесса до работающей системы.', 'An AI engineering studio from Astana. Enterprise agents, AI-native products and locally hosted models, from workflow to working system.')}</p>
             <div className={x.row}>
               <a href="#work" className={x.btn}>{t('Избранные работы', 'View selected work')} <span className={x.arr}>↓</span></a>
               <Link to={ROUTES.kanat} className={x.btnLine}>{t('О Қанате', 'About Kanat')}</Link>
@@ -57,15 +56,18 @@ export function HomePage() {
       </div>
 
       <section id="work" className={`${x.sec} ${x.dark}`} style={{ scrollMarginTop: 72, marginTop: 'clamp(48px, 7vw, 104px)' }}>
-        <DotField className={x.darkField} tone="dark" pitch={22} />
         <span className={x.darkOrb} aria-hidden="true" />
         <span className={x.bigCount} aria-hidden="true">{String(WORK.length).padStart(2, '0')}</span>
         <div className={x.wrap}>
-          <div className={x.secHead}>
-            <span className={x.mono}>(01) {t('работы', 'work')}</span>
-            <h2 className={x.big} data-reveal="">{t('Избранные работы', 'Selected work')}</h2>
+          <div className={x.workGrid}>
+            <aside className={x.workAside}>
+              <span className={x.mono}>(01) {t('работы', 'work')}</span>
+              <h2 className={x.big} data-reveal="">{t('Избранные работы', 'Selected work')}</h2>
+              <ShardAssembly className={x.shard} tone="dark" cols={8} rows={10} track="section" />
+              <span className={x.shardCap}>{t('Отдельные задачи складываются в одну систему', 'Separate pieces assemble into one system')}</span>
+            </aside>
+            <WorkList />
           </div>
-          <WorkList />
         </div>
       </section>
 
@@ -91,7 +93,7 @@ export function HomePage() {
       <section id="founder" className={`${x.sec} ${x.wrap}`} style={{ scrollMarginTop: 72, paddingTop: 0 }}>
         <div className={x.founder}>
           <div className={x.portraitBox} data-reveal="">
-            <img src="/people/kanat-bazaraly.jpg" alt={t('Қанат Базаралы', 'Kanat Bazaraly')} width={640} height={800} loading="lazy" />
+            <ShardAssembly src="/people/kanat-bazaraly.jpg" alt={t('Қанат Базаралы', 'Kanat Bazaraly')} cols={10} rows={12} />
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 28 }}>
             <span className={x.mono}>(03) {t('основатель', 'founder')}</span>

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { useReveal } from '@/shared/ui/DotField';
+import { ShardAssembly } from '@/shared/ui/ShardAssembly';
 import { WorkList, LINKEDIN, StudioFooter } from '@/widgets/lab';
 import x from '@/shared/ui/studio.module.css';
 
@@ -53,7 +54,7 @@ export function KanatPage() {
             </div>
           </div>
           <div className={`${x.portraitBox} ${x.fade}`} style={{ ['--d' as string]: '0.3s' }}>
-            <img src="/people/kanat-bazaraly.jpg" alt={t('Қанат Базаралы', 'Kanat Bazaraly')} width={640} height={800} />
+            <ShardAssembly src="/people/kanat-bazaraly.jpg" alt={t('Қанат Базаралы', 'Kanat Bazaraly')} cols={10} rows={12} />
           </div>
         </div>
 

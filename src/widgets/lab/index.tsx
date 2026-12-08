@@ -7,29 +7,33 @@ import x from '@/shared/ui/studio.module.css';
 export const LINKEDIN = 'https://www.linkedin.com/in/kanat-bazaraly/';
 export const TELEGRAM = 'https://t.me/+SoZBXVPxmp1mYjRi';
 
-/** Работа — редакционная строка: номер, название и тип, затем задача / что сделано / роль / стадия. */
+/** Работа: номер и тип мелко, название крупно, одна строка сути. Детали — по кнопке «Подробнее». */
 export function WorkCard({ w, n }: { w: Work; n?: number }) {
   const { t, pick } = useLocale();
   const res = w.file ? RESOURCES.find(r => r.id === w.file) : undefined;
   return (
     <article className={x.work} data-reveal="">
-      <span className={x.workNo}>{n !== undefined ? String(n).padStart(2, '0') : '—'}</span>
-      <div className={x.workHead}>
+      <div className={x.workMeta}>
+        <span className={x.workNo}>{n !== undefined ? String(n).padStart(2, '0') : '—'}</span>
         <span className={`${x.tag} ${w.kind === 'founder' ? x.tagFounder : ''}`}>{pick(KIND_LABEL[w.kind])}</span>
-        <h3 className={x.workTitle}>{pick(w.title)}</h3>
-        <div className={x.workLinks}>
-          {w.link && (w.link.external
-            ? <a href={w.link.to} className={x.ulink} target="_blank" rel="noopener">{pick(w.link.label)} ↗</a>
-            : <Link to={w.link.to} className={x.ulink}>{pick(w.link.label)} →</Link>)}
-          {res && <a href={res.file} className={x.ulink} target="_blank" rel="noopener">PDF ↗</a>}
-        </div>
       </div>
-      <dl className={x.facts}>
-        <div><dt>{t('Задача', 'Problem')}</dt><dd>{pick(w.task)}</dd></div>
-        <div><dt>{w.kind === 'founder' ? t('Что сделано', 'What was built') : t('Что сделали', 'What we built')}</dt><dd>{pick(w.built)}</dd></div>
-        <div><dt>{t('Роль', 'Role')}</dt><dd>{pick(w.role)}</dd></div>
-        <div><dt>{t('Стадия', 'Stage')}</dt><dd>{pick(w.stage)}</dd></div>
-      </dl>
+      <h3 className={x.workTitle}>{pick(w.title)}</h3>
+      <p className={x.workSum}>{pick(w.summary)}</p>
+      <div className={x.workLinks}>
+        {w.link && (w.link.external
+          ? <a href={w.link.to} className={x.ulink} target="_blank" rel="noopener">{pick(w.link.label)} ↗</a>
+          : <Link to={w.link.to} className={x.ulink}>{pick(w.link.label)} →</Link>)}
+        {res && <a href={res.file} className={x.ulink} target="_blank" rel="noopener">PDF ↗</a>}
+      </div>
+      <details className={x.more}>
+        <summary>{t('Подробнее', 'Details')}</summary>
+        <dl className={x.facts}>
+          <div><dt>{t('Задача', 'Problem')}</dt><dd>{pick(w.task)}</dd></div>
+          <div><dt>{w.kind === 'founder' ? t('Что сделано', 'What was built') : t('Что сделали', 'What we built')}</dt><dd>{pick(w.built)}</dd></div>
+          <div><dt>{t('Роль', 'Role')}</dt><dd>{pick(w.role)}</dd></div>
+          <div><dt>{t('Стадия', 'Stage')}</dt><dd>{pick(w.stage)}</dd></div>
+        </dl>
+      </details>
     </article>
   );
 }
@@ -44,7 +48,7 @@ export function WorkList({ kinds = ['studio', 'founder'] }: { kinds?: WorkKind[]
         const items = WORK.filter(w => w.kind === k);
         if (!items.length) return null;
         return (
-          <div key={k}>
+          <div key={k} className={x.group}>
             <div className={x.groupHead}>
               <span className={x.mono}>{pick(KIND_LABEL[k])}</span>
               {k === 'founder' && <p className={x.note}>{t('Работы Қаната в национальной железнодорожной компании Казахстана. Это его профессиональный опыт, а не проекты или клиенты minders lab.', "Kanat's work at Kazakhstan's national railway company. This is his professional experience, not minders lab projects or clients.")}</p>}
