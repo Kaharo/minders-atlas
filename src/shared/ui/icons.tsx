@@ -14,14 +14,14 @@ export const ICONS = {
 } as const;
 export type IconName = keyof typeof ICONS;
 
-export function Icon({ name, size = 28, className }: { name: IconName; size?: number; className?: string }) {
+export function Icon({ name, size = 28, className, white }: { name: IconName; size?: number; className?: string; white?: boolean }) {
   const id = `ig-${name}`;
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
       <defs><linearGradient id={id} x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
         <stop offset="0" stopColor="#7650F5" /><stop offset="0.5" stopColor="#365CF5" /><stop offset="1" stopColor="#239DE9" />
       </linearGradient></defs>
-      <path d={ICONS[name]} stroke={`url(#${id})`} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={ICONS[name]} stroke={white ? '#fff' : `url(#${id})`} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }

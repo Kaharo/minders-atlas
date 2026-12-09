@@ -5,20 +5,21 @@ import { useEffect, useRef } from 'react';
  * сходятся в одну картину. Источник — фото (цвет каждого треугольника берётся из него)
  * или градиент бренда с сеткой точек. При prefers-reduced-motion картинка сразу собрана.
  */
-type Props = { track?: 'self' | 'section'; src?: string; alt?: string; className?: string; cols?: number; rows?: number; tone?: 'light' | 'dark' };
+type Props = { track?: 'self' | 'section' | 'intro'; palette?: string[]; replay?: number; src?: string; alt?: string; className?: string; cols?: number; rows?: number; tone?: 'light' | 'dark' };
 
 interface Tri { p: [number, number][]; cx: number; cy: number; color: string; ox: number; oy: number; rot: number; delay: number }
 
 const BRAND: [number, number, number][] = [[0x76, 0x50, 0xF5], [0x36, 0x5C, 0xF5], [0x23, 0x9D, 0xE9]];
-const mix = (u: number) => {
-  const x = Math.min(0.999, Math.max(0, u)) * 2, i = Math.floor(x), f = x - i, a = BRAND[i], b = BRAND[i + 1];
+const hex = (h: string): [number, number, number] => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+const mixOf = (stops: [number, number, number][]) => (u: number) => {
+  const x = Math.min(0.999, Math.max(0, u)) * (stops.length - 1), i = Math.floor(x), f = x - i, a = stops[i], b = stops[i + 1];
   return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f];
 };
 // Псевдослучайность с зерном: картинка одинаковая при каждой загрузке.
 const rng = (seed: number) => () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
 const ease = (t: number) => 1 - Math.pow(1 - t, 4);
 
-export function ShardAssembly({ track = 'self', src, alt, className, cols = 9, rows = 11, tone = 'light' }: Props) {
+export function ShardAssembly({ track = 'self', palette, replay = 0, src, alt, className, cols = 9, rows = 11, tone = 'light' }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     const cv = ref.current;
@@ -28,8 +29,9 @@ export function ShardAssembly({ track = 'self', src, alt, className, cols = 9, r
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let w = 0, h = 0, raf = 0, visible = false, t0 = 0, tris: Tri[] = [], img: HTMLImageElement | null = null, shown = -1;
 
+    const mix = mixOf((palette ?? []).length > 1 ? palette!.map(hex) : BRAND);
     const build = () => {
-      const r = rng(7), pts: [number, number][][] = [];
+      const r = rng(7 + replay * 31), pts: [number, number][][] = [];
       for (let j = 0; j <= rows; j++) {
         pts[j] = [];
         for (let i = 0; i <= cols; i++) {
@@ -59,7 +61,7 @@ export function ShardAssembly({ track = 'self', src, alt, className, cols = 9, r
           let color: string;
           if (sample) color = sample(cx, cy);
           else {
-            const [cr, cg, cb] = mix(cx / w * 0.75 + cy / h * 0.25), l = 0.72 + r() * 0.5;
+            const [cr, cg, cb] = mix(cx / w * 0.65 + cy / h * 0.35 + (r() - 0.5) * 0.25), l = 0.75 + r() * 0.45;
             color = `rgb(${Math.min(255, cr * l) | 0},${Math.min(255, cg * l) | 0},${Math.min(255, cb * l) | 0})`;
           }
           const ang = Math.atan2(cy - h / 2, cx - w / 2) + (r() - 0.5) * 1.4, dist = R * (0.35 + r() * 0.7);
@@ -72,7 +74,7 @@ export function ShardAssembly({ track = 'self', src, alt, className, cols = 9, r
       if (still) return 1;
       // Первое появление: даже если блок уже на экране, картинка собирается за ~1,8 с.
       const intro = t0 ? Math.min(1, (performance.now() - t0) / 1800) : 0;
-      return Math.min(intro, scrolled());
+      return track === 'intro' ? intro : Math.min(intro, scrolled());
     };
     const scrolled = () => {
       const vh = window.innerHeight;
@@ -138,7 +140,7 @@ export function ShardAssembly({ track = 'self', src, alt, className, cols = 9, r
       img.onload = () => { if (!dead) stop = start(); };
     } else stop = start();
     return () => { dead = true; stop?.(); };
-  }, [track, src, cols, rows, tone]);
+  }, [track, src, cols, rows, tone, replay, (palette ?? []).join()]);
   return <canvas ref={ref} className={className} role={alt ? 'img' : undefined} aria-label={alt} aria-hidden={alt ? undefined : true} />;
 }
 

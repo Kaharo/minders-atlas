@@ -3,7 +3,16 @@ import { useLocale } from '@/shared/i18n';
 import { WORK, KIND_LABEL, RESOURCES, type Work, type WorkKind } from '@/entities/lab';
 import { DotField } from '@/shared/ui/DotField';
 import { Wordmark } from '@/shared/ui/Wordmark';
+import { Mosaic } from '@/shared/ui/Mosaic';
+import type { IconName } from '@/shared/ui/icons';
 import x from '@/shared/ui/studio.module.css';
+
+/** Картинка работы студии: палитра осколков, иконка и имя продукта внутри. */
+const ART: Record<string, { icon: IconName; name: string }> = { atlas: { icon: 'atlas', name: 'atlas' }, 'ai-literacy': { icon: 'learning', name: 'learning' } };
+export function WorkArt({ id, className, big, auto, replay }: { id: string; className?: string; big?: boolean; auto?: boolean; replay?: number }) {
+  const a = ART[id] ?? { icon: 'lab' as IconName, name: 'lab' };
+  return <Mosaic id={a.name} icon={a.icon} name={`minders ${a.name}`} className={className} big={big} auto={auto} replay={replay} />;
+}
 
 export const LINKEDIN = 'https://www.linkedin.com/in/kanat-bazaraly/';
 export const TELEGRAM = 'https://t.me/+SoZBXVPxmp1mYjRi';

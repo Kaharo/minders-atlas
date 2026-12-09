@@ -7,6 +7,7 @@ import { PulsePage } from '@/pages/pulse';
 import { GlossaryPage } from '@/pages/glossary';
 import { AboutPage } from '@/pages/about';
 import { KanatPage } from '@/pages/kanat';
+import { WorkPage } from '@/pages/work';
 import { LearningPage } from '@/pages/learning';
 import { ProgramPage } from '@/pages/program';
 import { ModulePage } from '@/pages/module';
@@ -20,7 +21,7 @@ function Layout() {
   const { pathname } = useLocation();
   const full = pathname.startsWith('/atlas') && pathname !== ROUTES.atlasAbout;
   // Студийные страницы во всю ширину: свои поля и сетка задаются внутри страницы.
-  const wide = pathname === ROUTES.home || pathname.startsWith('/about');
+  const wide = pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work');
   return (
     <div className={styles.shell}>
       <Header />
@@ -43,6 +44,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.pulse, element: <PulsePage /> },
       { path: ROUTES.about, element: <AboutPage /> },
       { path: ROUTES.kanat, element: <KanatPage /> },
+      { path: '/work/:id', element: <WorkPage /> },
       { path: ROUTES.glossary, element: <GlossaryPage /> },
       { path: ROUTES.glossary + '/:key', element: <GlossaryPage /> },
       { path: ROUTES.learning, element: <LearningPage /> },

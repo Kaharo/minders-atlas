@@ -19,17 +19,18 @@ export function Header() {
   const nav = (to: string, label: string, on: boolean, live?: boolean) =>
     <NavLink to={to} className={`${s.navLink} ${on ? s.navOn : ''}`}>{live && <span className={s.live} />}{label}</NavLink>;
   return (
-    <header className={`${s.header} ${pathname === ROUTES.home || pathname.startsWith('/about') ? s.bar : ''}`}>
+    <header className={`${s.header} ${pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work') ? s.bar : ''}`}>
       <NavLink to={ROUTES.home} className={s.brand} aria-label="minders lab">
         <Wordmark className={s.wordmark} />
       </NavLink>
       <span className={s.div} />
       <div className={s.scroll}>
         <nav className={s.nav}>
-          {nav('/#products', t('Продукты', 'Products'), false)}
-          {nav(ROUTES.about, t('О нас', 'About'), pathname.startsWith(ROUTES.about))}
+          {nav('/#services', t('Услуги', 'Services'), false)}
+          {nav('/#work', t('Работы', 'Work'), pathname.startsWith('/work'))}
           {nav(ROUTES.learning, t('Обучение', 'Learning'), pathname.startsWith('/learning') || pathname.startsWith('/join'))}
           {nav(ROUTES.request, 'Atlas', inAtlas || pathname.startsWith('/pulse'))}
+          {nav(ROUTES.about, t('О нас', 'About'), pathname.startsWith(ROUTES.about))}
         </nav>
         {inAtlas && <PillGroup>
           <PillLink to={ROUTES.request}>{t('Пример', 'Example')}</PillLink>
