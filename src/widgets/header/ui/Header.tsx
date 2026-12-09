@@ -6,6 +6,7 @@ import { SECTIONS, SECTION_LABEL } from '@/entities/atlas-entry';
 import { userApi, useSession } from '@/entities/user';
 import { AtlasSearch } from '@/features/atlas-search';
 import { GuideButton } from '@/features/guide';
+import { Wordmark } from '@/shared/ui/Wordmark';
 import s from './Header.module.css';
 
 /** Шапка minders lab. Разделы атласа и поиск по нему появляются только внутри Atlas. */
@@ -20,12 +21,12 @@ export function Header() {
   return (
     <header className={`${s.header} ${pathname === ROUTES.home || pathname.startsWith('/about') ? s.bar : ''}`}>
       <NavLink to={ROUTES.home} className={s.brand} aria-label="minders lab">
-        <img src="/brand/minders-lab-inline.svg" alt="minders lab" className={s.wordmark} />
+        <Wordmark className={s.wordmark} />
       </NavLink>
       <span className={s.div} />
       <div className={s.scroll}>
         <nav className={s.nav}>
-          {nav('/#work', t('Работы', 'Work'), false)}
+          {nav('/#products', t('Продукты', 'Products'), false)}
           {nav(ROUTES.about, t('О нас', 'About'), pathname.startsWith(ROUTES.about))}
           {nav(ROUTES.learning, t('Обучение', 'Learning'), pathname.startsWith('/learning') || pathname.startsWith('/join'))}
           {nav(ROUTES.request, 'Atlas', inAtlas || pathname.startsWith('/pulse'))}

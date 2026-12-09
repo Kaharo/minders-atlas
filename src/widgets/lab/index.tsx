@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { WORK, KIND_LABEL, RESOURCES, type Work, type WorkKind } from '@/entities/lab';
 import { DotField } from '@/shared/ui/DotField';
+import { Wordmark } from '@/shared/ui/Wordmark';
 import x from '@/shared/ui/studio.module.css';
 
 export const LINKEDIN = 'https://www.linkedin.com/in/kanat-bazaraly/';
@@ -61,7 +62,7 @@ export function WorkList({ kinds = ['studio', 'founder'] }: { kinds?: WorkKind[]
   );
 }
 
-/** Материалы как обложки документов. */
+/** Материалы: обложка, название, две ссылки. */
 export function ResourceList() {
   const { t, pick } = useLocale();
   return (
@@ -70,16 +71,11 @@ export function ResourceList() {
         <article key={r.id} className={x.doc} data-reveal="" style={{ ['--d' as string]: `${i * 0.08}s` }}>
           <div className={x.cover}>
             <DotField pitch={16} tone="dark" />
-            <div className={x.row} style={{ justifyContent: 'space-between' }}>
-              <span className={x.pill}>PDF · {r.lang}</span>
-              {r.status === 'draft' && <span className={x.pill}>{t('черновик', 'draft')}</span>}
-            </div>
+            <span className={x.pill}>PDF</span>
             <span className={x.coverTitle}>{pick(r.title)}</span>
           </div>
           <div className={x.docBody}>
-            <p className={x.body} style={{ fontSize: 14.5 }}>{pick(r.text)}</p>
-            <div className={x.meta}>{r.size && <span>{r.size}</span>}<span>{r.version}</span></div>
-            <div className={x.row} style={{ gap: 20, marginTop: 4 }}>
+            <div className={x.row} style={{ gap: 20 }}>
               <a href={r.file} target="_blank" rel="noopener" className={x.ulink}>{t('Открыть', 'View')} ↗</a>
               <a href={r.file} download className={x.ulink}>{t('Скачать', 'Download')} ↓</a>
             </div>
@@ -90,58 +86,36 @@ export function ResourceList() {
   );
 }
 
-/** Контакт: проект студии и обращение к Қанату разведены. Только подтверждённые публичные каналы. */
+/** Контакт: одна фраза и одна кнопка. Только подтверждённые публичные каналы. */
 export function ContactBlock() {
   const { t } = useLocale();
   return (
     <section className={`${x.sec} ${x.wrap}`} id="contact" style={{ scrollMarginTop: 80 }}>
       <div className={x.contact}>
-        <span className={x.mono}>{t('контакт', 'contact')}</span>
-        <h2 className={x.mega} style={{ maxWidth: '12ch' }} data-reveal="">{t('Начнём с одного процесса ', 'Start with one workflow ')}<span className={x.grad}>{t('и одной метрики.', 'and one metric.')}</span></h2>
-        <div className={x.contactGrid}>
-          <div className={x.contactCell} data-reveal="">
-            <h3 className={x.h3}>{t('Проект для студии', 'A project for the studio')}</h3>
-            <p className={x.body}>{t('Корпоративный ассистент, работа с документами, локальные модели или обучение руководителей. Опишите процесс и что считать хорошим результатом.', 'An enterprise assistant, document workflows, locally hosted models or leadership training. Describe the workflow and what a good result looks like.')}</p>
-            <a href={LINKEDIN} target="_blank" rel="noopener" className={x.btn}>{t('Написать в LinkedIn', 'Message on LinkedIn')} <span className={x.arr}>↗</span></a>
-          </div>
-          <div className={x.contactCell} data-reveal="" style={{ ['--d' as string]: '0.1s' }}>
-            <h3 className={x.h3}>{t('Қанат: роль, партнёрство, выступление', 'Kanat: a role, partnership or talk')}</h3>
-            <p className={x.body}>{t('Профиль, опыт и направления работы — на отдельной странице.', 'Profile, experience and focus areas are on a separate page.')}</p>
-            <Link to="/about/kanat" className={x.btnLine}>{t('О Қанате', 'About Kanat')} <span>→</span></Link>
-          </div>
+        <h2 className={x.mega} style={{ maxWidth: '11ch' }} data-reveal="">{t('Начнём с одного ', 'Start with one ')}<span className={x.grad}>{t('процесса.', 'workflow.')}</span></h2>
+        <div className={x.row} data-reveal="">
+          <a href={LINKEDIN} target="_blank" rel="noopener" className={x.btn}>LinkedIn <span className={x.arr}>↗</span></a>
+          <a href={TELEGRAM} target="_blank" rel="noopener" className={x.btnLine}>Telegram</a>
         </div>
       </div>
     </section>
   );
 }
 
-/** Подвал студии: колонки ссылок и знак на всю ширину. */
+/** Подвал: одна строка ссылок и логотип во всю ширину. */
 export function StudioFooter() {
   const { t } = useLocale();
   return (
     <footer className={`${x.footer} ${x.wrap}`}>
-      <div className={x.footCols}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          <h4>minders lab</h4>
-          <p className={x.body} style={{ maxWidth: '26em', fontSize: 14.5 }}>{t('Студия ИИ-инженерии из Астаны: корпоративные агенты, ИИ-нативные продукты и локальный инференс.', 'An AI engineering studio from Astana: enterprise agents, AI-native products and locally hosted inference.')}</p>
-        </div>
-        <div><h4>{t('Студия', 'Studio')}</h4><ul>
-          <li><Link to="/#work">{t('Работы', 'Work')}</Link></li>
-          <li><Link to="/about">{t('О студии', 'About')}</Link></li>
-          <li><Link to="/about/kanat">{t('Қанат Базаралы', 'Kanat Bazaraly')}</Link></li>
-        </ul></div>
-        <div><h4>{t('Направления', 'Directions')}</h4><ul>
-          <li><Link to="/atlas/example">Atlas</Link></li>
-          <li><Link to="/learning">{t('Обучение', 'Learning')}</Link></li>
-          <li><a href="https://minders.kz" target="_blank" rel="noopener">minders astana ↗</a></li>
-        </ul></div>
-        <div><h4>{t('Связь', 'Connect')}</h4><ul>
-          <li><a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn ↗</a></li>
-          <li><a href={TELEGRAM} target="_blank" rel="noopener">Telegram ↗</a></li>
-        </ul></div>
-      </div>
-      <img src="/brand/minders-lab-inline.svg" alt="minders lab" className={x.footMark} width={2254} height={321} loading="lazy" />
-      <div className={x.footBase}><span>© 2026 minders lab</span><span>minderslab.com · {t('Астана', 'Astana')}</span></div>
+      <nav className={x.footLinks}>
+        <Link to="/about">{t('О студии', 'About')}</Link>
+        <Link to="/about/kanat">{t('Қанат', 'Kanat')}</Link>
+        <Link to="/atlas/example">Atlas</Link>
+        <Link to="/learning">{t('Обучение', 'Learning')}</Link>
+        <a href="https://minders.kz" target="_blank" rel="noopener">minders astana ↗</a>
+      </nav>
+      <Wordmark className={x.footMark} />
+      <div className={x.footBase}><span>© 2026 minders lab</span><span>{t('Астана', 'Astana')}</span></div>
     </footer>
   );
 }

@@ -1,0 +1,5 @@
+/* x-height Inter ≈ 0.55 em: знак стоит на базовой линии и равен строчным буквам */
+.wm { display: inline-flex; align-items: baseline; gap: 0.3em; font-family: var(--font); font-weight: 800; letter-spacing: -0.035em; line-height: 1; color: var(--ink); white-space: nowrap; }
+.mark { height: 0.56em; width: auto; display: block; align-self: baseline; }
+.text { display: inline-block; }
+.grad { background: linear-gradient(90deg, #7650F5, #365CF5 50%, #239DE9); -webkit-background-clip: text; background-clip: text; color: transparent; }

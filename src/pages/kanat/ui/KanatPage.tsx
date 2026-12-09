@@ -4,6 +4,7 @@ import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
+import { Icon } from '@/shared/ui/icons';
 import { WorkList, LINKEDIN, StudioFooter } from '@/widgets/lab';
 import x from '@/shared/ui/studio.module.css';
 
@@ -47,7 +48,7 @@ export function KanatPage() {
               <span><span className={x.grad} style={{ ['--d' as string]: '0.08s' }}>{t('Базаралы', 'Bazaraly')}</span></span>
             </h1>
             <span className={`${x.mono} ${x.fade}`} style={{ color: 'var(--fg)' }}>Applied AI Engineering & Product Leadership</span>
-            <p className={`${x.lead} ${x.fade}`}>{t('Руководит прикладными ИИ-инициативами в национальной железнодорожной компании Казахстана. Доводит корпоративные продукты от проектирования процесса до работающего софта: задаёт приоритеты продукта, принимает архитектурные решения и руководит ядром команды из трёх разработчиков. В его работе — корпоративные ассистенты, работа с документами, инференс на локально размещённых моделях и поддержка решений в промышленности.', 'Kanat Bazaraly leads applied AI initiatives at Kazakhstan’s national railway. He takes enterprise products from workflow design to working software, sets product priorities, makes architecture decisions and leads a core team of three developers. His work spans enterprise assistants, document workflows, inference with locally hosted models and industrial decision support.')}</p>
+            <p className={`${x.lead} ${x.fade}`}>{t('Руководит прикладными ИИ-инициативами в национальной железнодорожной компании Казахстана.', 'Leads applied AI initiatives at Kazakhstan’s national railway.')}</p>
             <div className={`${x.row} ${x.fade}`} style={{ ['--d' as string]: '0.7s' }}>
               <a href={LINKEDIN} target="_blank" rel="noopener" className={x.btn}>LinkedIn <span className={x.arr}>↗</span></a>
               <a href="#career" className={x.btnLine}>{t('Опыт', 'Experience')} ↓</a>
@@ -58,14 +59,10 @@ export function KanatPage() {
           </div>
         </div>
 
-        <div className={x.split}>
-          <div><span className={x.mono}>{t('коротко', 'in short')}</span></div>
-          <p className={x.lead} data-reveal="">{t('За плечами — разработка программного обеспечения, перепроектирование процессов в государственном секторе и работа по оценке готовности к ИИ для ЮНЕСКО в Казахстане. MBA Bentley University, где он учился как стипендиат Fulbright, и магистратура по информационным системам. Через minders lab и сообщество minders он делится тем, что нужно, чтобы строить ИИ-системы, которыми люди пользуются в повседневной работе.', 'His background includes software engineering, public-sector process redesign and AI readiness work for UNESCO in Kazakhstan. He holds an MBA from Bentley University, where he studied as a Fulbright Scholar, and a master’s degree in information systems. Through minders lab and the minders community, he shares what it takes to build AI systems that people can use in their everyday work.')}</p>
-        </div>
 
         <div className={x.split}>
           <div><span className={x.mono}>{t('направления', 'focus')}</span><h2 className={x.h2}>{t('Чем занимается', 'Focus areas')}</h2></div>
-          <div className={x.tiles}>{focus.map(([k, v], i) => <div key={k} data-reveal="" style={{ ['--d' as string]: `${i * 0.06}s` }}><span className={x.mono}>{String(i + 1).padStart(2, '0')}</span><h3 className={x.h3}>{k}</h3><p className={x.body}>{v}</p></div>)}</div>
+          <div className={x.tiles}>{focus.map(([k], i) => <div key={k} data-reveal="" style={{ ['--d' as string]: `${i * 0.06}s` }}><Icon name={(['agents', 'documents', 'models', 'evaluation'] as const)[i]} size={36} /><h3 className={x.h3}>{k}</h3></div>)}</div>
         </div>
 
         <div id="career" className={x.split} style={{ scrollMarginTop: 72 }}>
@@ -98,7 +95,7 @@ export function KanatPage() {
         <div className={x.split} style={{ borderTop: 0 }}>
           <div><span className={x.mono}>{t('сообщество', 'community')}</span><h2 className={x.h2}>{t('Сообщество и выступления', 'Community and speaking')}</h2></div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-            <p className={x.lead} data-reveal="">{t('Основатель minders astana — сообщества в Астане о том, как проектировать и внедрять ИИ-системы, и Bolzhau Tech. Был президентом Astana Toastmasters, провёл более 40 выступлений и запустил казахоязычный speaking club.', 'Founder of minders astana, an Astana community on designing and shipping AI systems, and of Bolzhau Tech. Former president of Astana Toastmasters, with 40+ talks given; launched a Kazakh-language speaking club.')}</p>
+            <p className={x.lead} data-reveal="">{t('Основатель minders astana. 40+ выступлений, Astana Toastmasters.', 'Founder of minders astana. 40+ talks, Astana Toastmasters.')}</p>
             <a href="https://minders.kz" target="_blank" rel="noopener" className={x.ulink} style={{ alignSelf: 'flex-start' }}>minders.kz ↗</a>
           </div>
         </div>

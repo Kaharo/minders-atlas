@@ -32,7 +32,6 @@ export function ProgramPage() {
           {role
             ? <span className={`${s.badge} ${s.ready}`} style={{ fontSize: 13, padding: '6px 12px' }}>{t(`Пройдено ${doneCount} из ${p.modules.length}`, `${doneCount} of ${p.modules.length} done`)}</span>
             : <a href={CONTACT.telegram} target="_blank" rel="noopener" className={s.cta}>{t('Записаться', 'Enrol')}</a>}
-          {p.status === 'draft' && <span className={`${s.badge} ${s.draft}`}>{t('программа в разработке', 'programme in progress')}</span>}
         </div>
       </section>
 
@@ -53,7 +52,7 @@ export function ProgramPage() {
                 </span>
                 <span className={s.row} style={{ gap: 6, justifyContent: 'flex-end' }}>
                   {done(m.slug) && <span className={`${s.badge} ${s.ready}`}>✓ {t('пройдено', 'done')}</span>}
-                  <span className={`${s.badge} ${m.status === 'ready' ? s.ready : s.draft}`}>{m.status === 'ready' ? t('готово', 'ready') : t('в разработке', 'in progress')}</span>
+                  {m.status === 'ready' && <span className={`${s.badge} ${s.ready}`}>{t('готово', 'ready')}</span>}
                 </span>
               </Link>
             ))}

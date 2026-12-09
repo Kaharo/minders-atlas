@@ -48,7 +48,7 @@ export function ModulePage() {
         <span className={s.small}><Link to={ROUTES.learning}>{t('Обучение', 'Learning')}</Link> / <Link to={ROUTES.program(p.id)}>{pick(p.title)}</Link> / {m.no}</span>
         <span className={s.row} style={{ gap: 8 }}>
           <i className={s.dot} style={{ background: BLOCK_COLOR[m.block] }} /><span className={s.kicker}>{pick(block.title)} · {t('занятие', 'session')} {m.no} · {m.minutes} {t('мин', 'min')}</span>
-          <span className={`${s.badge} ${m.status === 'ready' ? s.ready : s.draft}`}>{m.status === 'ready' ? t('готово', 'ready') : t('в разработке', 'in progress')}</span>
+          {m.status === 'ready' && <span className={`${s.badge} ${s.ready}`}>{t('готово', 'ready')}</span>}
         </span>
         <h1 className={s.h1}>{pick(m.title)}</h1>
         <p className={s.lead}>{pick(m.goal)}</p>
