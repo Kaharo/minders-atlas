@@ -47,11 +47,14 @@ export function DirectionCards() {
     <div className={x.cards4}>
       {DIRECTIONS.map((g, i) => (
         <Link key={g.id} to={ROUTES.direction(g.id)} className={`${x.svc} ${x.dir}`} data-reveal="" style={{ ...d(i * 0.07), ['--e1' as string]: g.palette[0], ['--e2' as string]: g.palette[1], ['--e3' as string]: g.palette[2] }}>
-          <span className={x.dirNo}>{String(i + 1).padStart(2, '0')}</span>
-          <span className={x.dirIcon}><Icon name={g.icon} size={30} white /></span>
-          <h3 className={x.h3}>{pick(g.title)}</h3>
-          <p className={x.body}>{pick(g.line)}</p>
-          <span className={x.ulink}>{t('Подробнее', 'More')} →</span>
+          <span className={x.dirFill} aria-hidden="true" />
+          <span className={x.dirNo} aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+          <span className={x.dirIcon}><Icon name={g.icon} size={38} white /></span>
+          <span className={x.dirText}>
+            <h3 className={x.h3}>{pick(g.title)}</h3>
+            <p className={x.body}>{pick(g.line)}</p>
+          </span>
+          <span className={x.dirGo}>{t('Подробнее', 'More')} <i>→</i></span>
         </Link>
       ))}
     </div>

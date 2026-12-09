@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
@@ -17,6 +17,31 @@ export function HomePage() {
   const { hash } = useLocation();
   useReveal(locale);
   useEffect(() => { if (hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [hash]);
+  // Экран встаёт на место: одно движение колеса = один экран (только на больших экранах).
+  const pageRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const page = pageRef.current;
+    const main = page?.closest('main');
+    if (!page || !main) return;
+    const mq = window.matchMedia('(min-width: 1101px) and (min-height: 800px) and (prefers-reduced-motion: no-preference)');
+    let lockedUntil = 0;
+    const onWheel = (e: WheelEvent) => {
+      if (!mq.matches || e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+      e.preventDefault();
+      const now = performance.now();
+      if (now < lockedUntil || Math.abs(e.deltaY) < 4) return;
+      const max = main.scrollHeight - main.clientHeight;
+      const cur = main.scrollTop;
+      const base = main.getBoundingClientRect().top - cur;
+      const stops = [...page.children].map((c) => Math.min(Math.round(c.getBoundingClientRect().top - base), max));
+      const next = e.deltaY > 0 ? stops.find((s) => s > cur + 8) : [...stops].reverse().find((s) => s < cur - 8);
+      if (next === undefined) return;
+      lockedUntil = now + 1000;
+      main.scrollTo({ top: next, behavior: 'smooth' });
+    };
+    main.addEventListener('wheel', onWheel, { passive: false });
+    return () => main.removeEventListener('wheel', onWheel);
+  }, []);
   useEffect(() => { document.title = t('minders lab — прикладной ИИ для компаний', 'minders lab — applied AI for enterprise teams'); }, [t]);
   const title = locale === 'ru' ? ['Прикладной ИИ', 'для реальной', 'работы.'] : ['Applied AI', 'for real', 'work.'];
   const steps: [IconName, string, string][] = [
@@ -26,7 +51,7 @@ export function HomePage() {
   ];
 
   return (
-    <div className={x.page}>
+    <div className={x.page} data-snap="" ref={pageRef}>
       <section className={`${x.hero} ${x.heroSolo} ${x.wrap}`}>
         <DotField className={x.field} />
         <div className={x.heroText}>
@@ -35,8 +60,8 @@ export function HomePage() {
           </h1>
           <p className={`${x.lead} ${x.fade}`} style={d(0.5)}>{t('Проектируем, строим и проверяем ИИ-агентов и ИИ-продукты для корпоративных команд.', 'We design, build and evaluate AI agents and AI-native products for enterprise teams.')}</p>
           <div className={`${x.row} ${x.fade}`} style={d(0.7)}>
-            <a href="#contact" className={x.btn}>{t('Обсудить проект', 'Start a project')} <span className={x.arr}>→</span></a>
-            <a href="#services" className={x.btnLine}>{t('Наша экспертиза', 'Our expertise')}</a>
+            <a href="#contact" className={x.btn}>{t('Связаться', 'Get in touch')} <span className={x.arr}>→</span></a>
+            <a href="#services" className={x.btnLine}>{t('Узнать больше', 'Know more')}</a>
           </div>
         </div>
       </section>

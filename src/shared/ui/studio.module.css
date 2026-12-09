@@ -287,3 +287,30 @@
 .sec.screen { min-height: calc(100svh - 73px); display: flex; flex-direction: column; justify-content: center; padding-block: clamp(40px, 6vh, 72px); }
 .note { font-size: 13.5px; color: var(--fg-3); margin: -12px 0 0; }
 .footCols2 small { display: block; font-size: 12.5px; color: var(--fg-3); margin-top: -2px; }
+/* v8: карточки экспертизы — высокие, с крупной контурной цифрой; при наведении заливаются своим цветом */
+.dir.dir { min-height: clamp(300px, 40vh, 400px); padding: clamp(24px, 2.4vw, 36px); gap: 0; justify-content: space-between; background: #fff; border-color: var(--rule); isolation: isolate; transition: transform 0.5s cubic-bezier(.2,.8,.2,1), border-color 0.4s, box-shadow 0.5s; }
+.dir.dir:hover { transform: translateY(-8px); border-color: transparent; box-shadow: 0 34px 60px -30px var(--e2); }
+.dirFill { position: absolute; inset: 0; z-index: -1; background: linear-gradient(150deg, var(--e1), var(--e2) 55%, var(--e3)); clip-path: circle(0% at 15% 18%); transition: clip-path 0.75s cubic-bezier(.2,.8,.2,1); }
+.dirFill::after { content: ''; position: absolute; inset: 0; background-image: radial-gradient(rgba(13,18,32,0.28) 2.4px, transparent 2.8px); background-size: 22px 25px; -webkit-mask-image: linear-gradient(200deg, #000, transparent 55%); mask-image: linear-gradient(200deg, #000, transparent 55%); }
+.dir:hover .dirFill { clip-path: circle(150% at 15% 18%); }
+.dir .dirNo { position: absolute; top: clamp(10px, 1.2vw, 18px); right: clamp(18px, 2vw, 28px); font-family: var(--display); font-weight: 700; font-size: clamp(72px, 8vw, 128px); line-height: 1; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px var(--rule); transition: -webkit-text-stroke-color 0.5s; }
+.dir:hover .dirNo { -webkit-text-stroke-color: rgba(255,255,255,0.55); }
+.dir .dirIcon { width: 76px; height: 76px; border-radius: 22px; transition: background 0.5s, box-shadow 0.5s, transform 0.6s cubic-bezier(.2,.8,.2,1); }
+.dir:hover .dirIcon { background: rgba(13,18,32,0.3); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.6); transform: scale(1.08) rotate(-4deg); }
+.dirText { display: flex; flex-direction: column; gap: 12px; margin-top: auto; padding-top: 32px; }
+.dir .dirText .h3 { font-size: clamp(24px, 2.1vw, 34px); transition: color 0.4s; }
+.dir .dirText .body { margin: 0; transition: color 0.4s; }
+.dirGo { display: inline-flex; gap: 8px; margin-top: 20px; font-size: 15px; font-weight: 600; transition: color 0.4s; }
+.dirGo i { font-style: normal; transition: transform 0.4s cubic-bezier(.2,.8,.2,1); } .dir:hover .dirGo i { transform: translateX(6px); }
+.dir:hover .h3, .dir:hover .body, .dir:hover .dirGo { color: #fff; }
+.dir.dir::after { transform: scaleX(1); } .dir.dir:hover::after { opacity: 0; }
+@media (hover: none) { .dir.dir { min-height: 0; } .dirText { padding-top: 24px; } }
+/* Тёмный блок и контакт тоже в один экран */
+@media (min-width: 1101px) and (min-height: 800px) {
+  [data-snap] > .dark { min-height: calc(100svh - 73px); padding-block: clamp(28px, 4.4vh, 56px); display: flex; flex-direction: column; justify-content: center; }
+  [data-snap] > .dark .secHead { margin-bottom: clamp(20px, 3vh, 36px); }
+  [data-snap] > .dark .big { font-size: clamp(38px, 4.4vw, 72px); }
+  [data-snap] .products3 .productMosaic { aspect-ratio: 16 / 9; }
+  [data-snap] .products3 .productBody { padding-block: 22px 26px; gap: 8px; }
+  [data-snap] > section:not(.dark):not(.hero) { min-height: calc(100svh - 73px); max-height: none; padding-block: clamp(32px, 5vh, 64px); display: flex; flex-direction: column; justify-content: center; }
+}

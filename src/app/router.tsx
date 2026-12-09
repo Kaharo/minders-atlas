@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { createBrowserRouter, Navigate, Outlet, useLocation } from 'react-router-dom';
 import { PROGRAMS } from '@/entities/learning';
 import { Header } from '@/widgets/header';
@@ -21,14 +22,17 @@ import { ROUTES } from '@/shared/config/routes';
 import styles from './layout.module.css';
 
 function Layout() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
+  const mainRef = useRef<HTMLElement>(null);
+  // Новая страница всегда открывается сверху (кроме перехода к якорю).
+  useEffect(() => { if (!hash) { mainRef.current?.scrollTo(0, 0); window.scrollTo(0, 0); } }, [pathname, hash]);
   const full = pathname.startsWith('/atlas') && pathname !== ROUTES.atlasAbout;
   // Студийные страницы во всю ширину: свои поля и сетка задаются внутри страницы.
   const wide = pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work') || pathname.startsWith('/products');
   return (
     <div className={styles.shell}>
       <Header />
-      <main className={full ? styles.full : wide ? styles.wide : styles.main}>
+      <main ref={mainRef} className={full ? styles.full : wide ? styles.wide : styles.main}>
         <Outlet />
       </main>
       {!isEmbedded() && <AtlasWindow />}

@@ -30,7 +30,7 @@ export function DirectionPage() {
           <span className={`${x.crumbs} ${x.fade}`} style={d(0)}><Link to={ROUTES.products}>{t('Продукты', 'Products')}</Link> / {pick(g.title)}</span>
           <h1 className={`${x.mega} ${x.fade}`} style={d(0.1)}>{pick(g.title)}</h1>
           <p className={`${x.lead} ${x.fade}`} style={d(0.25)}>{pick(g.about)}</p>
-          <div className={x.fade} style={d(0.4)}><a href="#contact" className={x.btn}>{t('Обсудить проект', 'Start a project')} <span className={x.arr}>→</span></a></div>
+          <div className={x.fade} style={d(0.4)}><a href="#contact" className={x.btn}>{t('Связаться', 'Get in touch')} <span className={x.arr}>→</span></a></div>
         </div>
         <div className={`${m.box} ${m.big}`} key={g.id}>
           <ShardAssembly className={m.canvas} palette={[...g.palette, g.palette[0]]} track="intro" cols={9} rows={8} tone="dark" />

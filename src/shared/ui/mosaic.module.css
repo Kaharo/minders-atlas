@@ -10,5 +10,5 @@
 /* Иконка крупно, название под ней */
 .badge { flex-direction: column; gap: 0.42em; font-size: clamp(26px, 2.6vw, 40px); }
 .big .badge { font-size: clamp(30px, 3.6vw, 56px); }
-.icon { width: 2.9em; height: 2.9em; border-radius: 0.72em; }
-.icon svg { width: 1.65em; height: 1.65em; }
+.icon { width: 3.7em; height: 3.7em; border-radius: 0.9em; }
+.icon svg { width: 2.15em; height: 2.15em; }

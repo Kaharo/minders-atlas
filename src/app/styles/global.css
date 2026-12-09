@@ -66,3 +66,10 @@ h1, h2, h3, p { margin: 0; }
 ::-webkit-scrollbar { width: 9px; height: 9px; }
 ::-webkit-scrollbar-thumb { background: rgba(14, 18, 48, 0.18); border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
 ::-webkit-scrollbar-track { background: transparent; }
+
+/* Главная: каждый экран сам встаёт на место при прокрутке. Жёстко — только когда экран достаточно высок,
+   чтобы каждая секция помещалась целиком; иначе мягко (proximity), чтобы прокрутка не застревала. */
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  main:has([data-snap]) { scroll-snap-type: y proximity; }
+  [data-snap] > section, [data-snap] > footer { scroll-snap-align: start; }
+}
