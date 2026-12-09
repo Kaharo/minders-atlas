@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-12-08T15:14:27.369Z",
+ "updated": "2026-12-09T17:41:43.694Z",
  "items": [
   {
    "id": "hn50707904",
@@ -30,9 +30,20 @@
    "url": "https://bel.belfortlabs.com/",
    "ts": 1796077639000,
    "src": "Hacker News",
-   "score": 264,
+   "score": 265,
    "ps": [
     "orbix"
+   ]
+  },
+  {
+   "id": "hn50706635",
+   "title": "Writing a paper is no longer a signal",
+   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+   "ts": 1796074033000,
+   "src": "Hacker News",
+   "score": 394,
+   "ps": [
+    "lexicon"
    ]
   },
   {
@@ -560,6 +571,30 @@
    "ps": [
     "lexicon",
     "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.02194",
+   "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+   "url": "https://huggingface.co/papers/2612.02194",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "apex"
+   ]
+  },
+  {
+   "id": "hf2612.01887",
+   "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement",
+   "url": "https://huggingface.co/papers/2612.01887",
+   "ts": 1796065200000,
+   "src": "HF Papers",
+   "score": 14,
+   "ps": [
+    "lexicon",
+    "apex"
    ]
   },
   {
