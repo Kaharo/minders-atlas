@@ -10,6 +10,7 @@ export const ICONS = {
   process: 'M5 6h.01 M5 12h.01 M5 18h.01 M9 6h10 M9 12h10 M9 18h10',
   prototype: 'M14.5 4.5 19.5 9.5 9 20H4v-5L14.5 4.5Z M12.5 6.5l5 5',
   evaluation: 'M4 20V10 M10 20V4 M16 20v-7 M21 20H3',
+  community: 'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z M2.5 20a6.5 6.5 0 0 1 13 0 M16 4.3a3.5 3.5 0 0 1 0 6.4 M18 14a6.5 6.5 0 0 1 3.5 6',
   profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M4 21a8 8 0 0 1 16 0'
 } as const;
 export type IconName = keyof typeof ICONS;

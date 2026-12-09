@@ -6,6 +6,7 @@ import s from './mosaic.module.css';
 export const PALETTE: Record<string, string[]> = {
   atlas: ['#365CF5', '#239DE9', '#2BB3A8', '#7650F5', '#365CF5'],
   learning: ['#F5B83D', '#F07A3A', '#E9456F', '#B04BD8', '#7650F5'],
+  community: ['#2BB3A8', '#239DE9', '#7650F5', '#E9456F', '#F5B83D'],
   lab: ['#7650F5', '#E9456F', '#F5B83D', '#2BB3A8', '#239DE9', '#365CF5']
 };
 

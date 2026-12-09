@@ -27,7 +27,7 @@ export function Header() {
       <div className={s.scroll}>
         <nav className={s.nav}>
           {nav('/#services', t('Услуги', 'Services'), false)}
-          {nav('/#work', t('Работы', 'Work'), pathname.startsWith('/work'))}
+          {nav('/#work', t('Продукты', 'Products'), pathname.startsWith('/work'))}
           {nav(ROUTES.learning, t('Обучение', 'Learning'), pathname.startsWith('/learning') || pathname.startsWith('/join'))}
           {nav(ROUTES.request, 'Atlas', inAtlas || pathname.startsWith('/pulse'))}
           {nav(ROUTES.about, t('О нас', 'About'), pathname.startsWith(ROUTES.about))}

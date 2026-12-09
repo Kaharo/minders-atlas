@@ -6,8 +6,7 @@ import { useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
 import { Mosaic } from '@/shared/ui/Mosaic';
 import { Icon, type IconName } from '@/shared/ui/icons';
-import { WORK } from '@/entities/lab';
-import { ContactBlock, StudioFooter, WorkArt } from '@/widgets/lab';
+import { ContactBlock, StudioFooter } from '@/widgets/lab';
 import x from '@/shared/ui/studio.module.css';
 
 const d = (s: number) => ({ ['--d' as string]: `${s}s` });
@@ -17,7 +16,7 @@ const HERO: { id: string; icon: IconName; name: string }[] = [
 
 /** Главная minders lab: лендинг студии. Что делаем → работы → как работаем → команда → контакт. */
 export function HomePage() {
-  const { t, locale, pick } = useLocale();
+  const { t, locale } = useLocale();
   const { hash } = useLocation();
   useReveal(locale);
   useEffect(() => { if (hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [hash]);
@@ -43,7 +42,11 @@ export function HomePage() {
     ['prototype', t('Прототип', 'Prototype'), t('Одна задача, реальные данные, понятная метрика.', 'One task, real data, an explicit metric.')],
     ['evaluation', t('Оценка', 'Evaluation'), t('Измеряем и решаем: масштабировать или остановить.', 'Measure, then scale or stop.')]
   ];
-  const work = WORK.filter(w => w.kind === 'studio');
+  const products: { id: 'atlas' | 'learning' | 'community'; title: string; text: string; cta: string; to: string; ext?: boolean }[] = [
+    { id: 'atlas', title: 'Atlas', text: t('Интерактивная карта ИИ-систем: термины, инциденты, рейтинги моделей и ежедневный Пульс.', 'An interactive map of AI systems: terms, incidents, model rankings and a daily Pulse.'), cta: t('Подробнее', 'Explore'), to: ROUTES.work('atlas') },
+    { id: 'learning', title: 'Learning', text: t('Обучение руководителей один на один: от основ ИИ до своего плана внедрения.', 'One-to-one AI programme for leaders: from the basics to a rollout plan of their own.'), cta: t('Подробнее', 'Explore'), to: ROUTES.work('ai-literacy') },
+    { id: 'community', title: 'Community', text: t('Сообщество minders astana: встречи и разборы ИИ в Астане.', 'minders astana: meetups and hands-on AI sessions in Astana.'), cta: 'minders.kz', to: 'https://minders.kz', ext: true }
+  ];
 
   return (
     <div className={x.page}>
@@ -81,20 +84,23 @@ export function HomePage() {
         <span className={x.darkOrb} aria-hidden="true" />
         <div className={x.wrap}>
           <div className={x.secHead}>
-            <h2 className={x.big} data-reveal="">{t('Наши работы', 'Selected work')}</h2>
-            <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Продукты студии, которыми уже пользуются.', 'Studio products already in use.')}</p>
+            <h2 className={x.big} data-reveal="">{t('Продукты', 'Products')}</h2>
+            <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Продукты и сообщество minders.', 'minders products and community.')}</p>
           </div>
-          <div className={x.products}>
-            {work.map((w, i) => (
-              <Link key={w.id} to={ROUTES.work(w.id)} className={x.product} data-reveal="" style={d(i * 0.1)}>
-                <WorkArt id={w.id} className={x.productMosaic} />
+          <div className={`${x.products} ${x.products3}`}>
+            {products.map((p, i) => {
+              const inner = <>
+                <Mosaic id={p.id} icon={p.id} name={p.id} className={x.productMosaic} />
                 <div className={x.productBody}>
-                  <h3 className={x.h3}>{pick(w.title)}</h3>
-                  <p className={x.body}>{pick(w.summary)}</p>
-                  <span className={x.ulink}>{t('Кейс', 'Case study')} →</span>
+                  <h3 className={x.h3}>{p.title}</h3>
+                  <p className={x.body}>{p.text}</p>
+                  <span className={x.ulink}>{p.cta} {p.ext ? '↗' : '→'}</span>
                 </div>
-              </Link>
-            ))}
+              </>;
+              return p.ext
+                ? <a key={p.id} href={p.to} target="_blank" rel="noopener" className={x.product} data-reveal="" style={d(i * 0.1)}>{inner}</a>
+                : <Link key={p.id} to={p.to} className={x.product} data-reveal="" style={d(i * 0.1)}>{inner}</Link>;
+            })}
           </div>
         </div>
       </section>

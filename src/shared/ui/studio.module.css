@@ -232,3 +232,9 @@
 @media (max-width: 860px) { .caseHero { grid-template-columns: minmax(0, 1fr); } }
 .next { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: clamp(36px, 5vw, 64px); border-top: 1px solid var(--rule); color: var(--fg); }
 .next:hover { color: var(--fg); } .next .h2 { transition: transform 0.5s cubic-bezier(.2,.8,.2,1); } .next:hover .h2 { transform: translateX(10px); }
+.products3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.products3 .product { border-radius: clamp(18px, 2vw, 26px); background: #151B2C; border-color: rgba(244,245,249,0.12); transition: transform 0.5s cubic-bezier(.2,.8,.2,1), border-color 0.4s, background 0.4s; }
+.products3 .product:hover { transform: translateY(-6px); background: #1A2135; }
+.products3 .productMosaic { aspect-ratio: 4 / 3; }
+.products3 .productMosaic > div { font-size: clamp(26px, 2.4vw, 38px); }
+@media (max-width: 1000px) { .products3 { grid-template-columns: minmax(0, 1fr); } .products3 .productMosaic { aspect-ratio: 16 / 9; } }
