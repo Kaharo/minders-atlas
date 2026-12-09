@@ -4,12 +4,14 @@ import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
-import { Mosaic } from '@/shared/ui/Mosaic';
+import { Mosaic, PALETTE } from '@/shared/ui/Mosaic';
 import { Icon, type IconName } from '@/shared/ui/icons';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
 import x from '@/shared/ui/studio.module.css';
 
 const d = (s: number) => ({ ['--d' as string]: `${s}s` });
+// Окантовка карточки в цветах её картинки.
+const edge = (id: string) => { const c = PALETTE[id] ?? PALETTE.lab; return { ['--e1' as string]: c[0], ['--e2' as string]: c[2], ['--e3' as string]: c[c.length - 1] }; };
 const HERO: { id: string; icon: IconName; name: string }[] = [
   { id: 'atlas', icon: 'atlas', name: 'atlas' }, { id: 'learning', icon: 'learning', name: 'learning' }, { id: 'lab', icon: 'lab', name: 'lab' }
 ];
@@ -98,8 +100,8 @@ export function HomePage() {
                 </div>
               </>;
               return p.ext
-                ? <a key={p.id} href={p.to} target="_blank" rel="noopener" className={x.product} data-reveal="" style={d(i * 0.1)}>{inner}</a>
-                : <Link key={p.id} to={p.to} className={x.product} data-reveal="" style={d(i * 0.1)}>{inner}</Link>;
+                ? <a key={p.id} href={p.to} target="_blank" rel="noopener" className={x.product} data-reveal="" style={{ ...d(i * 0.1), ...edge(p.id) }}>{inner}</a>
+                : <Link key={p.id} to={p.to} className={x.product} data-reveal="" style={{ ...d(i * 0.1), ...edge(p.id) }}>{inner}</Link>;
             })}
           </div>
         </div>

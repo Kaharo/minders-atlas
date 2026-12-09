@@ -238,3 +238,6 @@
 .products3 .productMosaic { aspect-ratio: 4 / 3; }
 .products3 .productMosaic > div { font-size: clamp(26px, 2.4vw, 38px); }
 @media (max-width: 1000px) { .products3 { grid-template-columns: minmax(0, 1fr); } .products3 .productMosaic { aspect-ratio: 16 / 9; } }
+.products3 .product { position: relative; border: 1.5px solid transparent; background: linear-gradient(#141A2B, #141A2B) padding-box, linear-gradient(160deg, var(--e1), var(--e2) 50%, var(--e3)) border-box; box-shadow: 0 24px 60px -30px var(--e2); }
+.products3 .product:hover { background: linear-gradient(#192036, #192036) padding-box, linear-gradient(160deg, var(--e1), var(--e2) 50%, var(--e3)) border-box; box-shadow: 0 30px 70px -26px var(--e2); }
+.products3 .product::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: linear-gradient(90deg, var(--e1), var(--e2), var(--e3)); }
