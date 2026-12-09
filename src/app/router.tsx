@@ -14,6 +14,8 @@ import { ModulePage } from '@/pages/module';
 import { JoinPage } from '@/pages/join';
 import { AdminPage } from '@/pages/admin';
 import { NotFoundPage } from '@/pages/not-found';
+import { AtlasWindow, isEmbedded } from '@/widgets/atlas-window';
+import { ProductsPage } from '@/pages/products';
 import { ROUTES } from '@/shared/config/routes';
 import styles from './layout.module.css';
 
@@ -21,13 +23,14 @@ function Layout() {
   const { pathname } = useLocation();
   const full = pathname.startsWith('/atlas') && pathname !== ROUTES.atlasAbout;
   // Студийные страницы во всю ширину: свои поля и сетка задаются внутри страницы.
-  const wide = pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work');
+  const wide = pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work') || pathname.startsWith('/products');
   return (
     <div className={styles.shell}>
       <Header />
       <main className={full ? styles.full : wide ? styles.wide : styles.main}>
         <Outlet />
       </main>
+      {!isEmbedded() && <AtlasWindow />}
     </div>
   );
 }
@@ -45,6 +48,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.about, element: <AboutPage /> },
       { path: ROUTES.kanat, element: <KanatPage /> },
       { path: '/work/:id', element: <WorkPage /> },
+      { path: ROUTES.products, element: <ProductsPage /> },
       { path: ROUTES.glossary, element: <GlossaryPage /> },
       { path: ROUTES.glossary + '/:key', element: <GlossaryPage /> },
       { path: ROUTES.learning, element: <LearningPage /> },

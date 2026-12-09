@@ -7,6 +7,7 @@ export const ROUTES = {
   pulse: '/pulse',
   about: '/about',
   kanat: '/about/kanat',
+  products: '/products',
   work: (id: string) => `/work/${id}`,
   learning: '/learning',
   program: (id: string) => `/learning/${id}`,

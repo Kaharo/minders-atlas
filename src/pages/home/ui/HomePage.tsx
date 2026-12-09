@@ -4,14 +4,13 @@ import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
-import { Mosaic, PALETTE } from '@/shared/ui/Mosaic';
+import { Mosaic } from '@/shared/ui/Mosaic';
 import { Icon, type IconName } from '@/shared/ui/icons';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
+import { ProductCards } from '@/widgets/products';
 import x from '@/shared/ui/studio.module.css';
 
 const d = (s: number) => ({ ['--d' as string]: `${s}s` });
-// Окантовка карточки в цветах её картинки.
-const edge = (id: string) => { const c = PALETTE[id] ?? PALETTE.lab; return { ['--e1' as string]: c[0], ['--e2' as string]: c[2], ['--e3' as string]: c[c.length - 1] }; };
 const HERO: { id: string; icon: IconName; name: string }[] = [
   { id: 'atlas', icon: 'atlas', name: 'atlas' }, { id: 'learning', icon: 'learning', name: 'learning' }, { id: 'lab', icon: 'lab', name: 'lab' }
 ];
@@ -43,11 +42,6 @@ export function HomePage() {
     ['process', t('Процесс', 'Workflow'), t('Разбираем, кто что делает и где ошибка дороже всего.', 'Map who does what and where a mistake costs most.')],
     ['prototype', t('Прототип', 'Prototype'), t('Одна задача, реальные данные, понятная метрика.', 'One task, real data, an explicit metric.')],
     ['evaluation', t('Оценка', 'Evaluation'), t('Измеряем и решаем: масштабировать или остановить.', 'Measure, then scale or stop.')]
-  ];
-  const products: { id: 'atlas' | 'learning' | 'community'; title: string; text: string; cta: string; to: string; ext?: boolean }[] = [
-    { id: 'atlas', title: 'Atlas', text: t('Интерактивная карта ИИ-систем: термины, инциденты, рейтинги моделей и ежедневный Пульс.', 'An interactive map of AI systems: terms, incidents, model rankings and a daily Pulse.'), cta: t('Подробнее', 'Explore'), to: ROUTES.work('atlas') },
-    { id: 'learning', title: 'Learning', text: t('Обучение руководителей один на один: от основ ИИ до своего плана внедрения.', 'One-to-one AI programme for leaders: from the basics to a rollout plan of their own.'), cta: t('Подробнее', 'Explore'), to: ROUTES.work('ai-literacy') },
-    { id: 'community', title: 'Community', text: t('Сообщество minders astana: встречи и разборы ИИ в Астане.', 'minders astana: meetups and hands-on AI sessions in Astana.'), cta: 'minders.kz', to: 'https://minders.kz', ext: true }
   ];
 
   return (
@@ -89,21 +83,11 @@ export function HomePage() {
             <h2 className={x.big} data-reveal="">{t('Продукты', 'Products')}</h2>
             <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Продукты и сообщество minders.', 'minders products and community.')}</p>
           </div>
-          <div className={`${x.products} ${x.products3}`}>
-            {products.map((p, i) => {
-              const inner = <>
-                <Mosaic id={p.id} icon={p.id} name={p.id} className={x.productMosaic} />
-                <div className={x.productBody}>
-                  <h3 className={x.h3}>{p.title}</h3>
-                  <p className={x.body}>{p.text}</p>
-                  <span className={x.ulink}>{p.cta} {p.ext ? '↗' : '→'}</span>
-                </div>
-              </>;
-              return p.ext
-                ? <a key={p.id} href={p.to} target="_blank" rel="noopener" className={x.product} data-reveal="" style={{ ...d(i * 0.1), ...edge(p.id) }}>{inner}</a>
-                : <Link key={p.id} to={p.to} className={x.product} data-reveal="" style={{ ...d(i * 0.1), ...edge(p.id) }}>{inner}</Link>;
-            })}
-          </div>
+          <ProductCards />
+          <Link to={ROUTES.products} className={x.allLink} data-reveal="">
+            <span>{t('Корпоративные ИИ-продукты', 'Enterprise AI products')}</span>
+            <span className={x.allArrow}>{t('Все продукты', 'All products')} →</span>
+          </Link>
         </div>
       </section>
 
