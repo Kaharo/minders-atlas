@@ -1,0 +1,14 @@
+.box { position: relative; overflow: hidden; border-radius: clamp(16px, 2vw, 26px); aspect-ratio: 16 / 10; background: #0D1220; isolation: isolate; }
+.canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.badge { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 0.5em; font-family: var(--display); font-weight: 700; font-size: clamp(30px, 3.4vw, 52px); letter-spacing: -0.04em; color: #fff; text-shadow: 0 2px 24px rgba(13, 18, 32, 0.35); }
+.auto { animation: show 0.8s cubic-bezier(.2,.8,.2,1) 1.5s both; }
+.big .badge { font-size: clamp(30px, 4vw, 62px); }
+.icon { display: inline-grid; place-items: center; width: 1.35em; height: 1.35em; border-radius: 0.36em; background: rgba(13, 18, 32, 0.38); backdrop-filter: none; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55); }
+.name { line-height: 1; white-space: nowrap; }
+@keyframes show { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .auto { animation: none; } }
+/* Иконка крупно, название под ней */
+.badge { flex-direction: column; gap: 0.42em; font-size: clamp(26px, 2.6vw, 40px); }
+.big .badge { font-size: clamp(30px, 3.6vw, 56px); }
+.icon { width: 3.7em; height: 3.7em; border-radius: 0.9em; }
+.icon svg { width: 2.15em; height: 2.15em; }

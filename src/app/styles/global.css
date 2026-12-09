@@ -1,14 +1,27 @@
+/* Minders Design System 0.2: шрифты (самостоятельный хостинг, public/fonts) и токены */
+@import './mds-tokens.css';
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("/fonts/Inter-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("/fonts/Inter-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("/fonts/Inter-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("/fonts/Inter-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 800; font-display: swap; src: url("/fonts/Inter-ExtraBold.woff2") format("woff2"); }
+@font-face { font-family: "Inter Display"; font-weight: 700; font-display: swap; src: url("/fonts/InterDisplay-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Inter Display"; font-weight: 800; font-display: swap; src: url("/fonts/InterDisplay-ExtraBold.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-display: swap; src: url("/fonts/JetBrainsMono-Regular.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-display: swap; src: url("/fonts/JetBrainsMono-Medium.woff2") format("woff2"); }
+
 :root {
-  --bg: #f6f7fb;
-  --ink: #0b0b14;
+  --bg: #F4F5F9;
+  --fg: var(--ink); --fg-2: #3d4258; --fg-3: #6b7186; --rule: #DADDE6;
+  --ink: #0D1220;
   --ink-2: #22263a;
   --ink-3: #3d4258;
   --muted: #5a6076;
   --muted-2: #6b7186;
   --muted-3: #8a90a6;
-  --accent: #3b5bfd;
-  --accent-ink: #2f45c9;
-  --accent-dark: #1e3ae0;
+  --accent: var(--mds-color-brand-blue);
+  --accent-ink: #2a48d0;
+  --accent-dark: #2a48d0;
   --live: #22c55e;
   --glass: rgba(255, 255, 255, 0.72);
   --glass-strong: rgba(255, 255, 255, 0.55);
@@ -18,10 +31,12 @@
   --shadow-pill: 0 4px 14px rgba(16, 24, 64, 0.1);
   --inset: rgba(14, 18, 48, 0.055);
   --inset-shadow: inset 2px 2px 5px rgba(16, 24, 64, 0.07), inset -2px -2px 5px rgba(255, 255, 255, 0.7);
-  --hover: rgba(59, 91, 253, 0.06);
+  --hover: rgba(54, 92, 245, 0.06);
   --line: rgba(14, 18, 48, 0.07);
-  --font: 'Geist', system-ui, sans-serif;
-  --mono: 'Geist Mono', ui-monospace, monospace;
+  --font: var(--mds-font-family-sans);
+  --display: var(--mds-font-family-display);
+  --grad: var(--mds-gradient-heading);
+  --mono: var(--mds-font-family-mono);
   --r-card: 22px;
   --r-row: 12px;
   --c-models: #6366f1;
@@ -51,3 +66,10 @@ h1, h2, h3, p { margin: 0; }
 ::-webkit-scrollbar { width: 9px; height: 9px; }
 ::-webkit-scrollbar-thumb { background: rgba(14, 18, 48, 0.18); border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
 ::-webkit-scrollbar-track { background: transparent; }
+
+/* Главная: каждый экран сам встаёт на место при прокрутке. Жёстко — только когда экран достаточно высок,
+   чтобы каждая секция помещалась целиком; иначе мягко (proximity), чтобы прокрутка не застревала. */
+@media (min-width: 1101px) and (prefers-reduced-motion: no-preference) {
+  main:has([data-snap]) { scroll-snap-type: y proximity; }
+  [data-snap] > section, [data-snap] > footer { scroll-snap-align: start; }
+}

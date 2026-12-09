@@ -1,0 +1,543 @@
+{
+ "programs": [
+  {
+   "id": "ai-literacy",
+   "status": "draft",
+   "title": {
+    "ru": "AI Literacy & Leadership",
+    "en": "AI Literacy & Leadership"
+   },
+   "audience": {
+    "ru": "Руководители высшего звена",
+    "en": "Senior executives"
+   },
+   "format": {
+    "ru": "8 занятий по 90 минут · индивидуально 1:1 · онлайн или в Астане",
+    "en": "8 sessions × 90 minutes · one-to-one · online or in Astana"
+   },
+   "lead": {
+    "ru": "Индивидуальная программа для руководителей: понимать ИИ, ставить задачи команде и отвечать за результат. Каждое занятие оставляет рабочий артефакт, к концу программы из них складывается план внедрения на 90 дней.",
+    "en": "A one-to-one programme for leaders: understand AI, set tasks for the team and own the result. Each session leaves a working artefact; by the end they add up to a 90-day implementation plan."
+   },
+   "case": {
+    "ru": "Сквозной кейс — вымышленная транспортная компания «Магистраль» с синтетическими данными. Домашнее задание переносит каждую задачу на организацию участника.",
+    "en": "The running case is «Magistral», a fictional transport company with synthetic data. Homework carries each task over to the participant's own organisation."
+   },
+   "blocks": [
+    {
+     "id": "understand",
+     "title": {
+      "ru": "Understand",
+      "en": "Understand"
+     },
+     "text": {
+      "ru": "Понимать: как устроен ИИ, как с ним работать, какие данные нужны.",
+      "en": "Understand how AI works, how to work with it, what data it needs."
+     }
+    },
+    {
+     "id": "build",
+     "title": {
+      "ru": "Build",
+      "en": "Build"
+     },
+     "text": {
+      "ru": "Делать: процессы, выбор пилота, прототип и проверка качества.",
+      "en": "Build: processes, choosing a pilot, prototype and quality checks."
+     }
+    },
+    {
+     "id": "lead",
+     "title": {
+      "ru": "Lead",
+      "en": "Lead"
+     },
+     "text": {
+      "ru": "Управлять: риски, регулирование, команда и план на 90 дней.",
+      "en": "Lead: risk, regulation, the team and a 90-day plan."
+     }
+    }
+   ],
+   "outcomes": {
+    "ru": [
+     "Карта возможностей ИИ для организации",
+     "Пилот с метрикой и протоколом проверки",
+     "Политика использования ИИ",
+     "План внедрения на 90 дней"
+    ],
+    "en": [
+     "A map of AI opportunities for the organisation",
+     "A pilot with a metric and a check protocol",
+     "An AI use policy",
+     "A 90-day implementation plan"
+    ]
+   },
+   "modules": [
+    {
+     "no": "01",
+     "slug": "01-foundations",
+     "block": "understand",
+     "status": "ready",
+     "minutes": 90,
+     "title": {
+      "ru": "AI Foundations: как устроен ИИ",
+      "en": "AI Foundations: how AI works"
+     },
+     "goal": {
+      "ru": "Целостная модель ИИ: от устройства языковой модели до продукта и бизнес-ценности.",
+      "en": "A complete mental model of AI, from how a language model works to product and business value."
+     },
+     "topics": {
+      "ru": [
+       "Токены, вероятности и контекст",
+       "Типы моделей и как их сравнивать",
+       "Модель и система вокруг неё",
+       "Пять применений на кейсе «Магистраль»"
+      ],
+      "en": [
+       "Tokens, probabilities and context",
+       "Model types and how to compare them",
+       "The model and the system around it",
+       "Five applications on the «Magistral» case"
+      ]
+     },
+     "artifact": {
+      "ru": "Три управленческие задачи для экспериментов на занятии 02",
+      "en": "Three management tasks to experiment with in session 02"
+     },
+     "terms": [
+      {
+       "key": "token",
+       "ru": "Токен",
+       "en": "Token"
+      },
+      {
+       "key": "tokenization",
+       "ru": "Токенизация",
+       "en": "Tokenization"
+      },
+      {
+       "key": "context-window",
+       "ru": "Контекстное окно",
+       "en": "Context window"
+      },
+      {
+       "key": "temperature",
+       "ru": "Температура генерации",
+       "en": "Temperature"
+      },
+      {
+       "key": "transformer",
+       "ru": "Трансформер",
+       "en": "Transformer"
+      },
+      {
+       "key": "large-language-model",
+       "ru": "Большая языковая модель",
+       "en": "Large language model"
+      },
+      {
+       "key": "reasoning-model",
+       "ru": "Рассуждающая модель",
+       "en": "Reasoning model"
+      },
+      {
+       "key": "multimodal-model",
+       "ru": "Мультимодальная модель",
+       "en": "Multimodal model"
+      }
+     ]
+    },
+    {
+     "no": "02",
+     "slug": "02-fluency",
+     "block": "understand",
+     "status": "draft",
+     "minutes": 90,
+     "title": {
+      "ru": "AI Fluency: работа с ИИ-ассистентом",
+      "en": "AI Fluency: working with an AI assistant"
+     },
+     "goal": {
+      "ru": "Уверенно решать свои задачи с ИИ-ассистентом и проверять результат.",
+      "en": "Solve your own tasks with an AI assistant and check the result."
+     },
+     "topics": {
+      "ru": [
+       "Постановка задачи: роль, контекст, формат, критерии",
+       "Документы и файлы",
+       "Итерации и уточнения",
+       "Проверка фактов и галлюцинации",
+       "Режимы рассуждения и глубокого поиска"
+      ],
+      "en": [
+       "Framing a task: role, context, format, criteria",
+       "Documents and files",
+       "Iterating and refining",
+       "Fact-checking and hallucinations",
+       "Reasoning and deep research modes"
+      ]
+     },
+     "artifact": {
+      "ru": "Личная библиотека из 5 рабочих запросов",
+      "en": "A personal library of 5 working prompts"
+     },
+     "terms": [
+      {
+       "key": "prompt",
+       "ru": "Промпт",
+       "en": "Prompt"
+      },
+      {
+       "key": "prompt-engineering",
+       "ru": "Промпт-инжиниринг",
+       "en": "Prompt engineering"
+      },
+      {
+       "key": "system-prompt",
+       "ru": "Системный промпт",
+       "en": "System prompt"
+      },
+      {
+       "key": "few-shot-prompting",
+       "ru": "Промпт с несколькими примерами",
+       "en": "Few-shot prompting"
+      },
+      {
+       "key": "context-engineering",
+       "ru": "Инженерия контекста",
+       "en": "Context engineering"
+      },
+      {
+       "key": "hallucination",
+       "ru": "Галлюцинация модели",
+       "en": "Hallucination"
+      },
+      {
+       "key": "reasoning-model",
+       "ru": "Рассуждающая модель",
+       "en": "Reasoning model"
+      }
+     ]
+    },
+    {
+     "no": "03",
+     "slug": "03-data",
+     "block": "understand",
+     "status": "draft",
+     "minutes": 90,
+     "title": {
+      "ru": "Данные и знания организации",
+      "en": "Organisational data and knowledge"
+     },
+     "goal": {
+      "ru": "Понять, какие данные и документы компании дают ИИ ценность и что мешает.",
+      "en": "Understand which company data and documents give AI value, and what gets in the way."
+     },
+     "topics": {
+      "ru": [
+       "Структурированные и неструктурированные данные",
+       "Поиск по документам компании (RAG)",
+       "Качество и доступ к данным",
+       "Конфиденциальность"
+      ],
+      "en": [
+       "Structured and unstructured data",
+       "Search over company documents (RAG)",
+       "Data quality and access",
+       "Confidentiality"
+      ]
+     },
+     "artifact": {
+      "ru": "Карта данных организации со светофором готовности",
+      "en": "A data map of your organisation with a readiness traffic light"
+     },
+     "terms": [
+      {
+       "key": "rag",
+       "ru": "Генерация с поиском (RAG)",
+       "en": "Retrieval-augmented generation (RAG)"
+      },
+      {
+       "key": "embedding",
+       "ru": "Эмбеддинг",
+       "en": "Embedding"
+      },
+      {
+       "key": "vector-search",
+       "ru": "Векторный поиск",
+       "en": "Vector search"
+      },
+      {
+       "key": "context-window",
+       "ru": "Контекстное окно",
+       "en": "Context window"
+      }
+     ]
+    },
+    {
+     "no": "04",
+     "slug": "04-agents",
+     "block": "build",
+     "status": "draft",
+     "minutes": 90,
+     "title": {
+      "ru": "Процессы, автоматизация и агенты",
+      "en": "Processes, automation and agents"
+     },
+     "goal": {
+      "ru": "Видеть в процессах места для ИИ и понимать уровни автоматизации.",
+      "en": "See where AI fits in processes and understand levels of automation."
+     },
+     "topics": {
+      "ru": [
+       "Ассистент, workflow и агент",
+       "Человек в контуре",
+       "Инструменты и интеграции",
+       "Где автоматизация ломается"
+      ],
+      "en": [
+       "Assistant, workflow and agent",
+       "Human in the loop",
+       "Tools and integrations",
+       "Where automation breaks"
+      ]
+     },
+     "artifact": {
+      "ru": "Карта своего процесса с местами для ИИ",
+      "en": "A map of one of your processes with places for AI"
+     },
+     "terms": [
+      {
+       "key": "agent",
+       "ru": "ИИ-агент",
+       "en": "AI agent"
+      },
+      {
+       "key": "agentic-workflow",
+       "ru": "Агентный рабочий процесс",
+       "en": "Agentic workflow"
+      },
+      {
+       "key": "human-in-the-loop",
+       "ru": "Человек в контуре",
+       "en": "Human-in-the-loop"
+      },
+      {
+       "key": "mcp",
+       "ru": "Model Context Protocol (MCP)",
+       "en": "Model Context Protocol (MCP)"
+      }
+     ]
+    },
+    {
+     "no": "05",
+     "slug": "05-pilot-economics",
+     "block": "build",
+     "status": "draft",
+     "minutes": 90,
+     "title": {
+      "ru": "Выбор задачи и экономика пилота",
+      "en": "Choosing the task and pilot economics"
+     },
+     "goal": {
+      "ru": "Выбрать одну задачу для пилота и посчитать, окупится ли он.",
+      "en": "Pick one task for a pilot and work out whether it pays off."
+     },
+     "topics": {
+      "ru": [
+       "Матрица ценность / реализуемость",
+       "Метрика успеха до старта",
+       "Стоимость: лицензии, токены, люди, интеграция",
+       "Купить, настроить или разработать"
+      ],
+      "en": [
+       "Value / feasibility matrix",
+       "Success metric before launch",
+       "Cost: licences, tokens, people, integration",
+       "Buy, configure or build"
+      ]
+     },
+     "artifact": {
+      "ru": "Паспорт пилота: задача, владелец, метрика, бюджет, срок",
+      "en": "Pilot passport: task, owner, metric, budget, deadline"
+     },
+     "terms": [
+      {
+       "key": "token",
+       "ru": "Токен",
+       "en": "Token"
+      },
+      {
+       "key": "benchmark",
+       "ru": "Бенчмарк",
+       "en": "Benchmark"
+      }
+     ]
+    },
+    {
+     "no": "06",
+     "slug": "06-prototype",
+     "block": "build",
+     "status": "draft",
+     "minutes": 90,
+     "title": {
+      "ru": "Пилот: прототип и оценка качества",
+      "en": "Pilot: prototype and quality evaluation"
+     },
+     "goal": {
+      "ru": "Увидеть пилот вживую и научиться проверять, хорошо ли он работает.",
+      "en": "See the pilot working and learn to check whether it works well."
+     },
+     "topics": {
+      "ru": [
+       "Прототип без разработчиков",
+       "Тестовый набор примеров",
+       "Оценка качества (evals)",
+       "Как принимать результат у команды или подрядчика"
+      ],
+      "en": [
+       "A prototype without developers",
+       "A test set of examples",
+       "Quality evaluation (evals)",
+       "Accepting results from a team or vendor"
+      ]
+     },
+     "artifact": {
+      "ru": "Работающий прототип и протокол проверки качества",
+      "en": "A working prototype and a quality check protocol"
+     },
+     "terms": [
+      {
+       "key": "evaluation",
+       "ru": "Оценка системы ИИ",
+       "en": "Evaluation"
+      },
+      {
+       "key": "evaluation-dataset",
+       "ru": "Набор данных для оценки",
+       "en": "Evaluation dataset"
+      },
+      {
+       "key": "benchmark",
+       "ru": "Бенчмарк",
+       "en": "Benchmark"
+      },
+      {
+       "key": "guardrail",
+       "ru": "Ограничитель поведения",
+       "en": "Guardrail"
+      }
+     ]
+    },
+    {
+     "no": "07",
+     "slug": "07-risks",
+     "block": "lead",
+     "status": "draft",
+     "minutes": 90,
+     "title": {
+      "ru": "Риски, регулирование и доверие",
+      "en": "Risks, regulation and trust"
+     },
+     "goal": {
+      "ru": "Управлять рисками ИИ, не останавливая работу.",
+      "en": "Manage AI risk without stopping the work."
+     },
+     "topics": {
+      "ru": [
+       "Закон РК «Об искусственном интеллекте»",
+       "EU AI Act для тех, кто работает с ЕС",
+       "Утечки данных, ошибки и ответственность",
+       "Теневой ИИ у сотрудников",
+       "Реальные инциденты из Atlas"
+      ],
+      "en": [
+       "Kazakhstan's AI law",
+       "The EU AI Act for those working with the EU",
+       "Data leaks, errors and accountability",
+       "Shadow AI among employees",
+       "Real incidents from the Atlas"
+      ]
+     },
+     "artifact": {
+      "ru": "Черновик политики использования ИИ в организации",
+      "en": "A draft AI use policy for the organisation"
+     },
+     "terms": [
+      {
+       "key": "ai-governance",
+       "ru": "Управление ИИ",
+       "en": "AI governance"
+      },
+      {
+       "key": "shadow-ai",
+       "ru": "Теневой AI",
+       "en": "Shadow AI"
+      },
+      {
+       "key": "prompt-injection",
+       "ru": "Инъекция инструкций",
+       "en": "Prompt injection"
+      },
+      {
+       "key": "guardrail",
+       "ru": "Ограничитель поведения",
+       "en": "Guardrail"
+      },
+      {
+       "key": "hallucination",
+       "ru": "Галлюцинация модели",
+       "en": "Hallucination"
+      }
+     ]
+    },
+    {
+     "no": "08",
+     "slug": "08-team-plan",
+     "block": "lead",
+     "status": "draft",
+     "minutes": 90,
+     "title": {
+      "ru": "Команда, роли и план на 90 дней",
+      "en": "Team, roles and a 90-day plan"
+     },
+     "goal": {
+      "ru": "Собрать всё в план внедрения, за который руководитель отвечает.",
+      "en": "Bring everything together into an implementation plan the leader owns."
+     },
+     "topics": {
+      "ru": [
+       "Роли: владелец, чемпионы, ИТ, безопасность",
+       "Обучение команды",
+       "Управление изменениями",
+       "Как мерить прогресс и что сказать совету директоров"
+      ],
+      "en": [
+       "Roles: owner, champions, IT, security",
+       "Training the team",
+       "Change management",
+       "Measuring progress and briefing the board"
+      ]
+     },
+     "artifact": {
+      "ru": "План внедрения на 90 дней и сертификат участника",
+      "en": "A 90-day implementation plan and a certificate"
+     },
+     "terms": [
+      {
+       "key": "ai-governance",
+       "ru": "Управление ИИ",
+       "en": "AI governance"
+      },
+      {
+       "key": "agent",
+       "ru": "ИИ-агент",
+       "en": "AI agent"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

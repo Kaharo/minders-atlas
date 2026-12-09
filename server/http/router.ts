@@ -7,6 +7,7 @@ import { search } from '../systems/search';
 import * as auth from '../systems/auth';
 import * as user from '../systems/user';
 import { health } from '../systems/health';
+import * as learning from '../systems/learning';
 
 const json = (data: unknown, status = 200, headers: Record<string, string> = {}) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
@@ -58,7 +59,32 @@ export async function handle(req: Request, w: World): Promise<Response> {
       if (m === 'GET') return json(await user.getProgress.run(w, undefined, ctx));
       if (m === 'PUT') return json(await user.setProgress.run(w, await body(req), ctx));
     }
-    void c;
+    if (a === 'learning') {
+      if (b === 'access' && m === 'GET') return json(await learning.myAccess.run(w, undefined, ctx));
+      if (b === 'files' && c && m === 'GET') return await learning.downloadFile(w, Number(c) || 0, ctx);
+      if (b && c === 'files' && m === 'GET') return json(await learning.listFiles.run(w, { program: b, module: q.get('module') }, ctx));
+    }
+    if (a === 'invite') {
+      if (b === 'accept' && m === 'POST') { const r = await learning.acceptInvite.run(w, await body(req), ctx); return json({ user: r.user, program: r.program }, 200, { 'set-cookie': r.cookie }); }
+      if (b && m === 'GET') return json(await learning.peekInvite.run(w, { token: b }, ctx));
+    }
+    if (a === 'admin') {
+      if (b === 'login' && m === 'POST') { const r = await learning.adminLogin.run(w, await body(req), ctx); return json({ user: r.user }, 200, { 'set-cookie': r.cookie }); }
+      const id = Number(q.get('id')) || 0;
+      if (b === 'invites') {
+        if (m === 'GET') return json(await learning.listInvites.run(w, undefined, ctx));
+        if (m === 'POST') return json(await learning.createInvite.run(w, await body(req), ctx), 201);
+        if (m === 'DELETE') return json(await learning.revokeInvite.run(w, { id }, ctx));
+      }
+      if (b === 'enrollments') {
+        if (m === 'GET') return json(await learning.listEnrollments.run(w, undefined, ctx));
+        if (m === 'DELETE') return json(await learning.removeEnrollment.run(w, { id, program: q.get('program') }, ctx));
+      }
+      if (b === 'files') {
+        if (m === 'POST') return json(await learning.uploadFile.run(w, await body(req), ctx), 201);
+        if (m === 'DELETE') return json(await learning.deleteFile.run(w, { id }, ctx));
+      }
+    }
     return json({ error: 'Нет такого маршрута' }, 404);
   } catch (e) {
     if (e instanceof HttpError) return json({ error: e.message }, e.status);

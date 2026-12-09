@@ -1,13 +1,11 @@
-.header { position: sticky; top: 0; z-index: 10; flex: none; margin: 14px 18px 0; display: flex; align-items: center; flex-wrap: nowrap; gap: 8px 10px; min-width: 0; padding: 7px 10px 7px 18px; border-radius: 999px; background: var(--glass-strong); backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%); border: 1px solid rgba(255, 255, 255, 0.8); box-shadow: var(--shadow-float); }
+.header { position: sticky; top: 0; z-index: 10; flex: none; margin: 14px 18px 0; display: flex; align-items: center; flex-wrap: nowrap; gap: 8px 10px; min-width: 0; padding: 7px 10px 7px 18px; border-radius: 999px; background: rgba(255, 255, 255, 0.96); border: 1px solid #DADDE6; }
 .brand { display: flex; align-items: center; gap: 8px; color: var(--ink); }
 .brand:hover { color: var(--ink); }
-.logo { width: 9px; height: 9px; border-radius: 50%; background: linear-gradient(135deg, #3b5bfd, #a855f7); box-shadow: 0 0 10px rgba(99, 102, 241, 0.55); }
-.name { font-size: 14px; font-weight: 700; letter-spacing: -0.03em; white-space: nowrap; }
-.sub { font-size: 12.5px; font-weight: 500; letter-spacing: -0.02em; color: var(--muted-2); }
+.wordmark { font-size: 21px; }
 .div { width: 1px; height: 20px; background: rgba(14, 18, 48, 0.1); }
 .spacer { flex: 1; }
 .nav { display: flex; align-items: center; gap: 2px; }
-.navLink { display: flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 500; white-space: nowrap; color: var(--muted); }
+.navLink { display: flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 500; white-space: nowrap; color: var(--muted); }
 .navLink:hover { color: var(--ink); }
 .navOn { color: var(--ink); background: rgba(14, 18, 48, 0.07); }
 .live { width: 6px; height: 6px; border-radius: 50%; background: var(--live); box-shadow: 0 0 6px rgba(34, 197, 94, 0.7); }
@@ -18,5 +16,36 @@
 .scroll::-webkit-scrollbar { display: none; }
 .scroll > * { flex: none; max-width: none; overflow: visible; }
 .spacer { min-width: 0; }
-@media (max-width: 1180px) { .sub, .div { display: none; } .navLink { padding: 5px 8px; } .header { gap: 8px 6px; padding-left: 14px; } }
-@media (max-width: 760px) { .header { margin: 10px 10px 0; padding: 6px 8px 6px 12px; } .hideSm { display: none; } .name { font-size: 13px; } }
+@media (max-width: 1180px) { .div { display: none; } .navLink { padding: 5px 8px; } .header { gap: 8px 6px; padding-left: 14px; } }
+@media (max-width: 760px) { .header { margin: 10px 10px 0; padding: 6px 8px 6px 12px; } .hideSm { display: none; } .wordmark { font-size: 18px; } }
+.user { display: flex; align-items: center; gap: 8px; flex: none; padding-left: 4px; font-size: 12px; color: var(--muted); }
+.uname { max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); font-weight: 500; }
+.out { font-size: 12px; color: var(--muted-2); }
+.out:hover { color: var(--ink); }
+@media (max-width: 760px) { .header { flex-wrap: wrap; border-radius: 22px; row-gap: 6px; } .scroll { order: 3; flex: 1 1 100%; } .div { display: none; } }
+/* Студийные страницы: плоская строка во всю ширину, без «пилюли» */
+.bar { margin: 0; border-radius: 0; border: 0; border-bottom: 1px solid #DADDE6; background: #F4F5F9; padding: 14px clamp(20px, 4.2vw, 64px); }
+.bar .wordmark { font-size: 23px; }
+.bar .div { display: none; }
+.bar .navLink { font-size: 14px; color: var(--ink-3); }
+.bar .navLink:hover { color: var(--ink); }
+@media (min-width: 761px) { .bar .scroll { margin-left: 28px; } }
+@media (max-width: 760px) { .bar { margin: 0; padding: 10px 16px; border-radius: 0; } .bar .wordmark { font-size: 19px; } }
+/* Меню-гамбургер: две линии, по нажатию раскрывается на весь экран */
+.burger { flex: none; position: relative; z-index: 31; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); transition: transform 0.3s; }
+.burger:hover { transform: scale(1.06); }
+.burger i { grid-area: 1 / 1; width: 18px; height: 2px; border-radius: 2px; background: #fff; transition: transform 0.4s cubic-bezier(.2,.8,.2,1); }
+.burger i:first-child { transform: translateY(-3.5px); } .burger i:last-child { transform: translateY(3.5px); }
+.burgerOn { background: #fff; } .burgerOn i { background: var(--ink); }
+.burgerOn i:first-child { transform: rotate(45deg); } .burgerOn i:last-child { transform: rotate(-45deg); }
+.menu { position: fixed; inset: 0; z-index: 30; background: #0D1220; display: flex; align-items: center; animation: menuIn 0.45s cubic-bezier(.2,.8,.2,1) both; overflow: auto; }
+.menu::before { content: ''; position: absolute; inset: auto -10% -40% 30%; height: 90%; background: radial-gradient(closest-side, rgba(118,80,245,0.45), rgba(54,92,245,0.22) 55%, transparent); pointer-events: none; }
+.menuNav { position: relative; display: flex; flex-direction: column; gap: clamp(2px, 1vh, 10px); padding: 96px clamp(20px, 6vw, 96px) 48px; width: 100%; max-width: 1440px; margin: 0 auto; }
+.menuLink { display: flex; align-items: baseline; gap: clamp(14px, 2vw, 28px); font-family: var(--display); font-weight: 700; font-size: clamp(36px, 7.2vw, 96px); line-height: 1.08; letter-spacing: -0.035em; color: #F4F5F9; animation: menuItem 0.7s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i) * 0.06s + 0.1s); transition: transform 0.4s cubic-bezier(.2,.8,.2,1), color 0.3s; }
+.menuLink span { font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; color: rgba(244,245,249,0.5); min-width: 2em; }
+.menuLink:hover { color: transparent; background: linear-gradient(90deg, #9B7DFF, #5C7DFF 50%, #47B6F5); -webkit-background-clip: text; background-clip: text; transform: translateX(14px); }
+@keyframes menuIn { from { opacity: 0; clip-path: inset(0 0 100% 0); } to { opacity: 1; clip-path: inset(0); } }
+@keyframes menuItem { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+.lang { position: relative; z-index: 31; }
+@media (max-width: 760px) { .burger { width: 40px; height: 40px; } }
+@media (prefers-reduced-motion: reduce) { .menu, .menuLink { animation: none; } }

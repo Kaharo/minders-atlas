@@ -25,7 +25,7 @@ export function AuthDialog({ open, onClose }: { open: boolean; onClose: () => vo
   };
 
   return (
-    <Modal open={open} onClose={onClose} width={420} kicker="minders atlas" title={mode === 'login' ? t('Вход', 'Sign in') : t('Регистрация', 'Create account')}>
+    <Modal open={open} onClose={onClose} width={420} kicker="minders lab" title={mode === 'login' ? t('Вход', 'Sign in') : t('Регистрация', 'Create account')}>
       <form className={s.form} onSubmit={submit}>
         {mode === 'register' && <Input placeholder={t('Имя (необязательно)', 'Name (optional)')} value={name} onChange={e => setName(e.target.value)} maxLength={80} />}
         <Input type="email" placeholder="email" required autoComplete="email" value={email} onChange={e => setEmail(e.target.value)} />

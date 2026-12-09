@@ -1,4 +1,8 @@
-# minders atlas
+# minders lab · atlas · learning
+
+Сайт minderslab.com: главная minders lab и «О нас», карта Atlas с Пульсом и раздел обучения `/learning` (программы, занятия, закрытые материалы по персональным ссылкам, `/admin`). Программы описаны в `data/learning/programs.json`; доступ и файлы — `server/systems/learning.ts`, схема — `migrations/0003_learning.mjs`. Настройка — в DEPLOY.md.
+
+## minders atlas
 
 Интерактивная карта того, как устроены ИИ-системы, и ежедневный Пульс отрасли.
 Фронтенд: React + Vite + TypeScript по Feature-Sliced Design. Бэкенд: Vercel Functions + Turso (libSQL), Entity Component System.
