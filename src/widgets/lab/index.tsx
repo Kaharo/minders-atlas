@@ -5,6 +5,8 @@ import { DotField } from '@/shared/ui/DotField';
 import { Wordmark } from '@/shared/ui/Wordmark';
 import { Mosaic } from '@/shared/ui/Mosaic';
 import type { IconName } from '@/shared/ui/icons';
+import { DIRECTIONS } from '@/entities/lab/portfolio';
+import { openAtlas } from '@/widgets/atlas-window';
 import x from '@/shared/ui/studio.module.css';
 
 /** Картинка работы студии: палитра осколков, иконка и имя продукта внутри. */
@@ -113,15 +115,31 @@ export function ContactBlock() {
 
 /** Подвал: одна строка ссылок и логотип во всю ширину. */
 export function StudioFooter() {
-  const { t } = useLocale();
+  const { t, pick } = useLocale();
   return (
     <footer className={`${x.footer} ${x.wrap}`}>
-      <nav className={x.footLinks}>
-        <Link to="/about">{t('О студии', 'About')}</Link>
-        <Link to="/about/kanat">{t('Қанат', 'Kanat')}</Link>
-        <Link to="/atlas/example">Atlas</Link>
-        <Link to="/learning">{t('Обучение', 'Learning')}</Link>
-        <a href="https://minders.kz" target="_blank" rel="noopener">minders astana ↗</a>
+      <nav className={x.footCols2}>
+        <div>
+          <h4>{t('Что мы делаем', 'What we do')}</h4>
+          {DIRECTIONS.map(g => <Link key={g.id} to={`/products/${g.id}`}>{pick(g.title)}</Link>)}
+        </div>
+        <div>
+          <h4>{t('Продукты', 'Products')}</h4>
+          <a href="/atlas/example" onClick={e => { e.preventDefault(); openAtlas(); }}>Atlas</a>
+          <Link to="/learning">Learning</Link>
+          <a href="https://minders.kz" target="_blank" rel="noopener">Community ↗</a>
+          <Link to="/products">{t('Все продукты', 'All products')}</Link>
+        </div>
+        <div>
+          <h4>{t('О нас', 'About')}</h4>
+          <Link to="/about">{t('Студия', 'Studio')}</Link>
+          <Link to="/about/kanat">{t('Қанат Базаралы', 'Kanat Bazaraly')}</Link>
+        </div>
+        <div>
+          <h4>{t('Контакты', 'Contact')}</h4>
+          <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href={TELEGRAM} target="_blank" rel="noopener">Telegram ↗</a>
+        </div>
       </nav>
       <Wordmark className={x.footMark} />
       <div className={x.footBase}><span>© 2026 minders lab</span><span>{t('Астана', 'Astana')}</span></div>

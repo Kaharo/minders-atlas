@@ -1,19 +1,15 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
-import { Mosaic } from '@/shared/ui/Mosaic';
 import { Icon, type IconName } from '@/shared/ui/icons';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
-import { ProductCards } from '@/widgets/products';
+import { ProductCards, DirectionCards } from '@/widgets/products';
 import x from '@/shared/ui/studio.module.css';
 
 const d = (s: number) => ({ ['--d' as string]: `${s}s` });
-const HERO: { id: string; icon: IconName; name: string }[] = [
-  { id: 'atlas', icon: 'atlas', name: 'atlas' }, { id: 'learning', icon: 'learning', name: 'learning' }, { id: 'lab', icon: 'lab', name: 'lab' }
-];
 
 /** Главная minders lab: лендинг студии. Что делаем → работы → как работаем → команда → контакт. */
 export function HomePage() {
@@ -22,22 +18,7 @@ export function HomePage() {
   useReveal(locale);
   useEffect(() => { if (hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [hash]);
   useEffect(() => { document.title = t('minders lab — прикладной ИИ для компаний', 'minders lab — applied AI for enterprise teams'); }, [t]);
-  // Первый экран: картинка собирается заново для каждого продукта.
-  const [n, setN] = useState(0);
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const id = window.setInterval(() => setN(v => v + 1), 5600);
-    return () => window.clearInterval(id);
-  }, []);
-  const hero = HERO[n % HERO.length];
-
-  const title = locale === 'ru' ? ['Прикладной ИИ', 'для реальной', 'работы.'] : ['Applied AI', 'for real', 'work.'];
-  const services: [IconName, string, string][] = [
-    ['agents', t('ИИ-агенты и ассистенты', 'AI agents & assistants'), t('Под конкретный рабочий процесс компании.', 'Built around a specific internal workflow.')],
-    ['documents', t('Автоматизация документов', 'Document automation'), t('Распознавание, проверка и подготовка документов по источникам.', 'Recognition, checks and drafting grounded in sources.')],
-    ['models', t('Локальные модели', 'Private AI'), t('Модели внутри вашего периметра, под каждую задачу.', 'Models inside your perimeter, chosen per task.')],
-    ['learning', t('Обучение руководителей', 'AI for leaders'), t('Индивидуальная программа с вашим планом внедрения.', 'A one-to-one programme ending in your own AI plan.')]
-  ];
+  const title = locale === 'ru' ? ['Прикладной ИИ', 'для реальной работы.'] : ['Applied AI', 'for real work.'];
   const steps: [IconName, string, string][] = [
     ['process', t('Процесс', 'Workflow'), t('Разбираем, кто что делает и где ошибка дороже всего.', 'Map who does what and where a mistake costs most.')],
     ['prototype', t('Прототип', 'Prototype'), t('Одна задача, реальные данные, понятная метрика.', 'One task, real data, an explicit metric.')],
@@ -46,7 +27,7 @@ export function HomePage() {
 
   return (
     <div className={x.page}>
-      <section className={`${x.hero} ${x.wrap}`}>
+      <section className={`${x.hero} ${x.heroSolo} ${x.wrap}`}>
         <div className={x.heroText}>
           <h1 lang={locale} className={`${x.mega} ${x.heroTitle} ${x.lines}`}>
             {title.map((line, i) => <span key={i}><span style={d(0.08 * i)} className={i ? x.grad : undefined}>{line}</span></span>)}
@@ -54,26 +35,17 @@ export function HomePage() {
           <p className={`${x.lead} ${x.fade}`} style={d(0.5)}>{t('Проектируем, строим и проверяем ИИ-агентов и ИИ-продукты для корпоративных команд.', 'We design, build and evaluate AI agents and AI-native products for enterprise teams.')}</p>
           <div className={`${x.row} ${x.fade}`} style={d(0.7)}>
             <a href="#contact" className={x.btn}>{t('Обсудить проект', 'Start a project')} <span className={x.arr}>→</span></a>
-            <a href="#work" className={x.btnLine}>{t('Наши работы', 'Our work')}</a>
+            <a href="#services" className={x.btnLine}>{t('Что мы делаем', 'What we do')}</a>
           </div>
         </div>
-        <Mosaic className={x.heroMosaic} id={hero.id} icon={hero.icon} name={`minders ${hero.name}`} replay={n} auto big />
       </section>
 
-      <section id="services" className={`${x.sec} ${x.wrap}`} style={{ scrollMarginTop: 72 }}>
+      <section id="services" className={`${x.sec} ${x.wrap}`} style={{ scrollMarginTop: 72, paddingTop: 'clamp(24px, 4vw, 56px)' }}>
         <div className={x.secHead}>
           <h2 className={x.big} data-reveal="">{t('Что мы делаем', 'What we do')}</h2>
-          <p className={x.lead} data-reveal="" style={d(0.1)}>{t('От одного рабочего процесса до системы, которой пользуются каждый день.', 'From one workflow to a system people use every day.')}</p>
+          <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Четыре направления: от помощника сотруднику до платформы для всей компании.', 'Four directions: from an assistant for one person to a platform for the whole company.')}</p>
         </div>
-        <div className={x.cards4}>
-          {services.map(([ic, k, v], i) => (
-            <div key={k} className={x.svc} data-reveal="" style={d(i * 0.07)}>
-              <Icon name={ic} size={40} />
-              <h3 className={x.h3}>{k}</h3>
-              <p className={x.body}>{v}</p>
-            </div>
-          ))}
-        </div>
+        <DirectionCards />
       </section>
 
       <section id="work" className={`${x.sec} ${x.dark}`} style={{ scrollMarginTop: 72 }}>
@@ -84,10 +56,6 @@ export function HomePage() {
             <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Продукты и сообщество minders.', 'minders products and community.')}</p>
           </div>
           <ProductCards />
-          <Link to={ROUTES.products} className={x.allLink} data-reveal="">
-            <span>{t('Корпоративные ИИ-продукты', 'Enterprise AI products')}</span>
-            <span className={x.allArrow}>{t('Все продукты', 'All products')} →</span>
-          </Link>
         </div>
       </section>
 

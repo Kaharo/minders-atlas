@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
@@ -18,9 +19,17 @@ export function Header() {
   const li = locale === 'en' ? 1 : 0;
   const inAtlas = pathname.startsWith('/atlas') || pathname.startsWith('/glossary') || pathname.startsWith('/pulse');
   const embedded = isEmbedded();
+  const [menu, setMenu] = useState(false);
+  useEffect(() => { setMenu(false); }, [pathname]);
+  useEffect(() => { if (!menu) return; const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenu(false); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [menu]);
+  const items: [string, string, boolean?][] = [
+    ['/#services', t('Что мы делаем', 'What we do')],
+    [ROUTES.products, t('Продукты', 'Products')],
+    [ROUTES.learning, t('Обучение', 'Learning')],
+    ['atlas', 'Atlas'],
+    [ROUTES.about, t('О нас', 'About')]
+  ];
   const studio = pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work') || pathname.startsWith('/products');
-  const nav = (to: string, label: string, on: boolean, live?: boolean) =>
-    <NavLink to={to} className={`${s.navLink} ${on ? s.navOn : ''}`}>{live && <span className={s.live} />}{label}</NavLink>;
   return (
     <header className={`${s.header} ${studio ? s.bar : ''}`}>
       {!embedded && <NavLink to={ROUTES.home} className={s.brand} aria-label="minders lab">
@@ -28,15 +37,6 @@ export function Header() {
       </NavLink>}
       {!embedded && <span className={s.div} />}
       <div className={s.scroll}>
-        {!embedded && <nav className={s.nav}>
-          {nav('/#services', t('Услуги', 'Services'), false)}
-          {nav(ROUTES.products, t('Продукты', 'Products'), pathname.startsWith('/products') || pathname.startsWith('/work'))}
-          {nav(ROUTES.learning, t('Обучение', 'Learning'), pathname.startsWith('/learning') || pathname.startsWith('/join'))}
-          {studio
-            ? <a href={ROUTES.request} className={s.navLink} onClick={e => { e.preventDefault(); openAtlas(); }}>Atlas</a>
-            : nav(ROUTES.request, 'Atlas', inAtlas || pathname.startsWith('/pulse'))}
-          {nav(ROUTES.about, t('О нас', 'About'), pathname.startsWith(ROUTES.about))}
-        </nav>}
         {inAtlas && <PillGroup>
           <PillLink to={ROUTES.request}>{t('Пример', 'Example')}</PillLink>
           {SECTIONS.map(x => <PillLink key={x} to={ROUTES.atlas(x)}>{SECTION_LABEL[x][li]}</PillLink>)}
@@ -50,6 +50,14 @@ export function Header() {
         <Pill on={locale === 'ru'} onClick={() => setLocale('ru')}>RU</Pill>
         <Pill on={locale === 'en'} onClick={() => setLocale('en')}>EN</Pill>
       </PillGroup></span>
+      {!embedded && <button type="button" className={`${s.burger} ${menu ? s.burgerOn : ''}`} onClick={() => setMenu(v => !v)} aria-expanded={menu} aria-label={t('Меню', 'Menu')}><i /><i /></button>}
+      {menu && <div className={s.menu} onClick={() => setMenu(false)}>
+        <nav className={s.menuNav} onClick={e => e.stopPropagation()}>
+          {items.map(([to, label, sub], i) => to === 'atlas'
+            ? <a key={label} href={ROUTES.request} className={s.menuLink} style={{ ['--i' as string]: i }} onClick={e => { e.preventDefault(); setMenu(false); openAtlas(); }}><span>{String(i + 1).padStart(2, '0')}</span>{label}</a>
+            : <NavLink key={label} to={to} className={`${s.menuLink} ${sub ? s.menuSub : ''}`} style={{ ['--i' as string]: i }} onClick={() => setMenu(false)}>{!sub && <span>{String(i + 1).padStart(2, '0')}</span>}{label}</NavLink>)}
+        </nav>
+      </div>}
       {user && <span className={`${s.user} ${s.hideSm}`} title={user.email}>
         <span className={s.uname}>{user.name || user.email}</span>
         <button type="button" className={s.out} onClick={async () => { await userApi.logout(); setUser(null); }}>{t('выйти', 'sign out')}</button>

@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { Mosaic, PALETTE } from '@/shared/ui/Mosaic';
+import { Icon } from '@/shared/ui/icons';
+import { DIRECTIONS } from '@/entities/lab/portfolio';
 import { openAtlas } from '@/widgets/atlas-window';
 import x from '@/shared/ui/studio.module.css';
 
@@ -15,7 +17,7 @@ export function ProductCards() {
   const { t } = useLocale();
   const items: { id: 'atlas' | 'learning' | 'community'; title: string; text: string; cta: string }[] = [
     { id: 'atlas', title: 'Atlas', text: t('Интерактивная карта ИИ-систем: термины, инциденты, рейтинги моделей и ежедневный Пульс.', 'An interactive map of AI systems: terms, incidents, model rankings and a daily Pulse.'), cta: t('Открыть', 'Open') },
-    { id: 'learning', title: 'Learning', text: t('Обучение руководителей один на один: от основ ИИ до своего плана внедрения.', 'One-to-one AI programme for leaders: from the basics to a rollout plan of their own.'), cta: t('О курсе', 'The course') },
+    { id: 'learning', title: 'Learning', text: t('Обучение руководителей один на один: от основ ИИ до своего плана внедрения.', 'One-to-one AI programme for leaders: from the basics to a rollout plan of their own.'), cta: t('Программа', 'Curriculum') },
     { id: 'community', title: 'Community', text: t('Сообщество minders astana: встречи и разборы ИИ в Астане.', 'minders astana: meetups and hands-on AI sessions in Astana.'), cta: 'minders.kz' }
   ];
   return (
@@ -34,6 +36,24 @@ export function ProductCards() {
         if (p.id === 'community') return <a key={p.id} href="https://minders.kz" target="_blank" rel="noopener" {...props}>{inner}</a>;
         return <Link key={p.id} to={ROUTES.program('ai-literacy')} {...props}>{inner}</Link>;
       })}
+    </div>
+  );
+}
+
+/** Четыре направления: карточка ведёт на страницу направления. */
+export function DirectionCards() {
+  const { pick, t } = useLocale();
+  return (
+    <div className={x.cards4}>
+      {DIRECTIONS.map((g, i) => (
+        <Link key={g.id} to={ROUTES.direction(g.id)} className={`${x.svc} ${x.dir}`} data-reveal="" style={{ ...d(i * 0.07), ['--e1' as string]: g.palette[0], ['--e2' as string]: g.palette[1], ['--e3' as string]: g.palette[2] }}>
+          <span className={x.dirNo}>{String(i + 1).padStart(2, '0')}</span>
+          <span className={x.dirIcon}><Icon name={g.icon} size={30} white /></span>
+          <h3 className={x.h3}>{pick(g.title)}</h3>
+          <p className={x.body}>{pick(g.line)}</p>
+          <span className={x.ulink}>{t('Подробнее', 'More')} →</span>
+        </Link>
+      ))}
     </div>
   );
 }

@@ -1,42 +1,64 @@
 import type { Bilingual } from '@/shared/i18n';
 
 /**
- * Корпоративные ИИ-продукты, которыми Қанат руководил у работодателя (КТЖ).
- * Это опыт основателя, а не проекты или клиенты minders lab. Без показателей использования и скриншотов.
+ * Четыре направления работы и корпоративные ИИ-продукты, которыми Қанат руководил у работодателя (КТЖ).
+ * Продукты — опыт основателя, а не проекты или клиенты minders lab. Без показателей использования и скриншотов.
  */
 const b = (ru: string, en: string): Bilingual => ({ ru, en });
-export interface PortfolioGroup { id: string; icon: 'products' | 'agents' | 'evaluation' | 'process' | 'documents' | 'models'; title: Bilingual; items: { name: Bilingual; text: Bilingual }[] }
+const n = (s: string): Bilingual => ({ ru: s, en: s });
+export type DirectionId = 'assistants' | 'experts' | 'agents' | 'platforms';
+export interface Direction {
+  id: DirectionId; icon: 'agents' | 'evaluation' | 'models' | 'products'; palette: string[];
+  title: Bilingual; line: Bilingual; about: Bilingual; items: { name: Bilingual; text: Bilingual }[];
+}
 
-export const PORTFOLIO: PortfolioGroup[] = [
-  { id: 'platforms', icon: 'products', title: b('Платформы', 'Platforms'), items: [
-    { name: b('SDR Smart Data Rail', 'SDR Smart Data Rail'), text: b('Операционная обстановка на железнодорожной сети: карта, история и прогноз.', 'Live operations picture of the rail network: map, history and forecast.') },
-    { name: b('KTZ Apps', 'KTZ Apps'), text: b('Конструктор рабочих приложений по описанию процесса.', 'Builds work apps from a plain-language process description.') },
-    { name: b('IT Hub', 'IT Hub'), text: b('Хранилище материалов проекта, процессы, ТЗ и расчёт бюджета.', 'Project workspace: documents, processes, specs and budgeting.') }
-  ] },
-  { id: 'assistants', icon: 'agents', title: b('ИИ-ассистенты', 'AI assistants'), items: [
-    { name: b('ChatKTZ', 'ChatKTZ'), text: b('Корпоративная платформа для работы с языковыми моделями.', 'Enterprise platform for working with language models.') },
-    { name: b('Тілмаш', 'Тілмаш'), text: b('Перевод текстов и документов на трёх языках.', 'Text and document translation across three languages.') },
-    { name: b('Semafor', 'Semafor'), text: b('Проверка технических спецификаций для закупок.', 'Checks technical specifications for procurement.') },
-    { name: b('Ассистент поездной бригады', 'Train crew assistant'), text: b('Ответы на вопросы бригады со ссылкой на норму.', 'Answers crew questions with a reference to the rule.') },
-    { name: b('Assistant CKM', 'Assistant CKM'), text: b('Сверка заявок на корректировку плана закупок.', 'Reconciles requests to amend the procurement plan.') },
-    { name: b('MeetingKTZ', 'MeetingKTZ'), text: b('Расшифровка совещаний с репликами и таймкодами.', 'Meeting transcripts with speakers and timecodes.') }
-  ] },
-  { id: 'experts', icon: 'evaluation', title: b('ИИ-эксперты', 'AI experts'), items: [
-    { name: b('Эксперты для Совета директоров', 'Board experts'), text: b('Экспертиза материалов к заседаниям по четырём направлениям.', 'Reviews board materials across four areas of expertise.') },
-    { name: b('SafeRail · TrafficSafety', 'SafeRail · TrafficSafety'), text: b('Анализ происшествий и нарушений по данным подразделений.', 'Incident and violation analysis from operational data.') },
-    { name: b('Expert Strategist', 'Expert Strategist'), text: b('Стратегия, ESG и ключевые показатели.', 'Strategy, ESG and key performance indicators.') },
-    { name: b('CostTrack', 'CostTrack'), text: b('Операционно-финансовая отчётность: проверка данных и анализ расходов.', 'Operating and financial reporting: data checks and cost analysis.') }
-  ] },
-  { id: 'analytics', icon: 'process', title: b('Аналитика', 'Analytics'), items: [
-    { name: b('EDI tracker', 'EDI tracker'), text: b('Проверка электронных накладных и поездных ведомостей.', 'Checks electronic waybills and train documents.') },
-    { name: b('Расписание поездов', 'Train timetable'), text: b('Прибытие и отправление по вокзалам, фактическое движение.', 'Arrivals and departures by station, with actual running times.') },
-    { name: b('ОКО', 'OKO'), text: b('Архитектурный портал и цифровая модель компании.', 'Architecture portal and a digital model of the company.') }
-  ] },
-  { id: 'apps', icon: 'documents', title: b('Приложения', 'Applications'), items: [
-    { name: b('KTZ-BA', 'KTZ-BA'), text: b('Моделирование бизнес-процессов по описанию или нормативному документу.', 'Models business processes from a description or a regulation.') },
-    { name: b('Генератор ТЗ и ТРП', 'Spec generator'), text: b('Готовит техническое задание и технорабочий проект по стандарту.', 'Drafts technical specifications and design documents to standard.') }
-  ] },
-  { id: 'research', icon: 'models', title: b('Исследования', 'Research'), items: [
-    { name: b('Bolzhau', 'Bolzhau'), text: b('Инструменты для казахского языка: текст, распознавание речи и перевод.', 'Tools for the Kazakh language: text, speech recognition and translation.') }
-  ] }
+export const DIRECTIONS: Direction[] = [
+  {
+    id: 'assistants', icon: 'agents', palette: ['#365CF5', '#239DE9', '#2BB3A8'], title: b('Ассистенты', 'Assistants'),
+    line: b('Помогают сотруднику в его задаче: отвечают, пишут, переводят.', 'Help a person with their task: answer, draft, translate.'),
+    about: b('Ассистент работает рядом с человеком. Сотрудник ставит задачу и принимает результат, ассистент берёт на себя рутину.', 'An assistant works next to a person. The employee sets the task and accepts the result; the assistant takes the routine.'),
+    items: [
+      { name: n('ChatKTZ'), text: b('Корпоративная платформа для работы с языковыми моделями.', 'Enterprise platform for working with language models.') },
+      { name: n('Тілмаш'), text: b('Перевод текстов и документов на трёх языках.', 'Text and document translation across three languages.') },
+      { name: b('Ассистент поездной бригады', 'Train crew assistant'), text: b('Ответы на вопросы бригады со ссылкой на норму.', 'Answers crew questions with a reference to the rule.') },
+      { name: n('AssistantCDAC'), text: b('Вопросы к загруженным документам, чаты и заметки.', 'Questions over uploaded documents, chats and notes.') },
+      { name: n('MeetingKTZ'), text: b('Расшифровка совещаний с репликами и таймкодами.', 'Meeting transcripts with speakers and timecodes.') }
+    ]
+  },
+  {
+    id: 'experts', icon: 'evaluation', palette: ['#7650F5', '#B04BD8', '#E9456F'], title: b('Эксперты', 'Experts'),
+    line: b('Знают одну предметную область и проверяют материалы по её правилам.', 'Know one domain and review materials by its rules.'),
+    about: b('Эксперт отличается от ассистента глубиной: он настроен на одну область, её документы и нормы, и даёт заключение с основанием.', 'An expert differs from an assistant in depth: it is tuned to one domain, its documents and rules, and gives a grounded opinion.'),
+    items: [
+      { name: b('Эксперты для Совета директоров', 'Board experts'), text: b('Экспертиза материалов к заседаниям по четырём направлениям.', 'Reviews board materials across four areas of expertise.') },
+      { name: n('SafeRail · TrafficSafety'), text: b('Анализ происшествий и нарушений по данным подразделений.', 'Incident and violation analysis from operational data.') },
+      { name: n('Expert Strategist'), text: b('Стратегия, ESG и ключевые показатели.', 'Strategy, ESG and key performance indicators.') },
+      { name: n('CostTrack'), text: b('Операционно-финансовая отчётность: проверка данных и анализ расходов.', 'Operating and financial reporting: data checks and cost analysis.') },
+      { name: n('Semafor'), text: b('Проверка технических спецификаций для закупок по критериям.', 'Checks procurement specifications against set criteria.') }
+    ]
+  },
+  {
+    id: 'agents', icon: 'models', palette: ['#F5B83D', '#F07A3A', '#E9456F'], title: b('Агенты', 'Agents'),
+    line: b('Выполняют задачу сами: от запроса до готового результата.', 'Do the task themselves, from request to finished result.'),
+    about: b('Агент автономен: получает цель, сам проходит шаги и отдаёт готовый результат. Человек проверяет итог, а не каждый шаг.', 'An agent is autonomous: it takes a goal, runs the steps itself and returns a finished result. A person checks the outcome, not every step.'),
+    items: [
+      { name: n('KTZ-BA'), text: b('Строит модель бизнес-процесса по описанию или нормативному документу.', 'Builds a business process model from a description or a regulation.') },
+      { name: b('Генератор ТЗ и ТРП', 'Spec generator'), text: b('Готовит техническое задание и технорабочий проект по стандарту.', 'Drafts technical specifications and design documents to standard.') },
+      { name: n('Assistant CKM'), text: b('Сверяет заявку с планом закупок и заполняет шаблон.', 'Reconciles a request with the procurement plan and fills the template.') },
+      { name: n('Pulse AI'), text: b('По запросу находит поезд, станцию или вагон и готовит справку.', 'Finds a train, station or wagon on request and prepares a brief.') }
+    ]
+  },
+  {
+    id: 'platforms', icon: 'products', palette: ['#2BB3A8', '#239DE9', '#7650F5'], title: b('Платформы', 'Platforms'),
+    line: b('Общая основа: данные, модели и конструктор приложений.', 'The shared base: data, models and an app builder.'),
+    about: b('Платформа — основа, на которой работают ассистенты, эксперты и агенты: данные, модели внутри периметра и инструменты для новых приложений.', 'A platform is the base that assistants, experts and agents run on: data, models inside the perimeter and tools for new apps.'),
+    items: [
+      { name: n('SDR Smart Data Rail'), text: b('Операционная обстановка на железнодорожной сети: карта, история и прогноз.', 'Live operations picture of the rail network: map, history and forecast.') },
+      { name: n('KTZ Apps'), text: b('Конструктор рабочих приложений по описанию процесса.', 'Builds work apps from a plain-language process description.') },
+      { name: n('IT Hub'), text: b('Хранилище материалов проекта, процессы, ТЗ и расчёт бюджета.', 'Project workspace: documents, processes, specs and budgeting.') },
+      { name: b('ОКО', 'OKO'), text: b('Архитектурный портал и цифровая модель компании.', 'Architecture portal and a digital model of the company.') },
+      { name: n('EDI tracker'), text: b('Проверка электронных накладных и поездных ведомостей.', 'Checks electronic waybills and train documents.') },
+      { name: n('Bolzhau'), text: b('Инструменты для казахского языка: текст, распознавание речи и перевод.', 'Tools for the Kazakh language: text, speech recognition and translation.') }
+    ]
+  }
 ];

@@ -1,4 +1,5 @@
-import { createBrowserRouter, Outlet, useLocation } from 'react-router-dom';
+import { createBrowserRouter, Navigate, Outlet, useLocation } from 'react-router-dom';
+import { PROGRAMS } from '@/entities/learning';
 import { Header } from '@/widgets/header';
 import { HomePage } from '@/pages/home';
 import { AtlasPage } from '@/pages/atlas';
@@ -15,7 +16,7 @@ import { JoinPage } from '@/pages/join';
 import { AdminPage } from '@/pages/admin';
 import { NotFoundPage } from '@/pages/not-found';
 import { AtlasWindow, isEmbedded } from '@/widgets/atlas-window';
-import { ProductsPage } from '@/pages/products';
+import { ProductsPage, DirectionPage } from '@/pages/products';
 import { ROUTES } from '@/shared/config/routes';
 import styles from './layout.module.css';
 
@@ -49,9 +50,11 @@ export const router = createBrowserRouter([
       { path: ROUTES.kanat, element: <KanatPage /> },
       { path: '/work/:id', element: <WorkPage /> },
       { path: ROUTES.products, element: <ProductsPage /> },
+      { path: '/products/:id', element: <DirectionPage /> },
       { path: ROUTES.glossary, element: <GlossaryPage /> },
       { path: ROUTES.glossary + '/:key', element: <GlossaryPage /> },
-      { path: ROUTES.learning, element: <LearningPage /> },
+      // Один продукт обучения — сразу его программа; каталог появится, когда программ станет несколько.
+      { path: ROUTES.learning, element: PROGRAMS.length === 1 ? <Navigate to={ROUTES.program(PROGRAMS[0].id)} replace /> : <LearningPage /> },
       { path: '/learning/:program', element: <ProgramPage /> },
       { path: '/learning/:program/:module', element: <ModulePage /> },
       { path: '/join/:token', element: <JoinPage /> },
