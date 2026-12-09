@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
-import { useReveal } from '@/shared/ui/DotField';
+import { DotField, useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
 import { Icon, type IconName } from '@/shared/ui/icons';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
@@ -18,7 +18,7 @@ export function HomePage() {
   useReveal(locale);
   useEffect(() => { if (hash) document.getElementById(hash.slice(1))?.scrollIntoView(); }, [hash]);
   useEffect(() => { document.title = t('minders lab — прикладной ИИ для компаний', 'minders lab — applied AI for enterprise teams'); }, [t]);
-  const title = locale === 'ru' ? ['Прикладной ИИ', 'для реальной работы.'] : ['Applied AI', 'for real work.'];
+  const title = locale === 'ru' ? ['Прикладной ИИ', 'для реальной', 'работы.'] : ['Applied AI', 'for real', 'work.'];
   const steps: [IconName, string, string][] = [
     ['process', t('Процесс', 'Workflow'), t('Разбираем, кто что делает и где ошибка дороже всего.', 'Map who does what and where a mistake costs most.')],
     ['prototype', t('Прототип', 'Prototype'), t('Одна задача, реальные данные, понятная метрика.', 'One task, real data, an explicit metric.')],
@@ -28,6 +28,7 @@ export function HomePage() {
   return (
     <div className={x.page}>
       <section className={`${x.hero} ${x.heroSolo} ${x.wrap}`}>
+        <DotField className={x.field} />
         <div className={x.heroText}>
           <h1 lang={locale} className={`${x.mega} ${x.heroTitle} ${x.lines}`}>
             {title.map((line, i) => <span key={i}><span style={d(0.08 * i)} className={i ? x.grad : undefined}>{line}</span></span>)}
@@ -35,14 +36,14 @@ export function HomePage() {
           <p className={`${x.lead} ${x.fade}`} style={d(0.5)}>{t('Проектируем, строим и проверяем ИИ-агентов и ИИ-продукты для корпоративных команд.', 'We design, build and evaluate AI agents and AI-native products for enterprise teams.')}</p>
           <div className={`${x.row} ${x.fade}`} style={d(0.7)}>
             <a href="#contact" className={x.btn}>{t('Обсудить проект', 'Start a project')} <span className={x.arr}>→</span></a>
-            <a href="#services" className={x.btnLine}>{t('Что мы делаем', 'What we do')}</a>
+            <a href="#services" className={x.btnLine}>{t('Наша экспертиза', 'Our expertise')}</a>
           </div>
         </div>
       </section>
 
-      <section id="services" className={`${x.sec} ${x.wrap}`} style={{ scrollMarginTop: 72, paddingTop: 'clamp(24px, 4vw, 56px)' }}>
+      <section id="services" className={`${x.sec} ${x.wrap} ${x.screen}`} style={{ scrollMarginTop: 72 }}>
         <div className={x.secHead}>
-          <h2 className={x.big} data-reveal="">{t('Что мы делаем', 'What we do')}</h2>
+          <h2 className={x.big} data-reveal="">{t('Наша экспертиза', 'Our expertise')}</h2>
           <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Четыре направления: от помощника сотруднику до платформы для всей компании.', 'Four directions: from an assistant for one person to a platform for the whole company.')}</p>
         </div>
         <DirectionCards />
@@ -59,7 +60,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section id="approach" className={`${x.sec} ${x.wrap}`}>
+      <section id="approach" className={`${x.sec} ${x.wrap} ${x.screen}`}>
         <div className={x.secHead}>
           <h2 className={x.big} data-reveal="">{t('Как мы работаем', 'How we work')}</h2>
           <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Сначала процесс, потом модель.', 'Workflow first, then the model.')}</p>
@@ -75,7 +76,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section id="team" className={`${x.sec} ${x.wrap}`} style={{ paddingTop: 0 }}>
+      <section id="team" className={`${x.sec} ${x.wrap} ${x.screen}`}>
         <div className={x.founder}>
           <Link to={ROUTES.kanat} className={x.portraitBox} data-reveal="" aria-label={t('Профиль Қаната', 'Kanat’s profile')}>
             <ShardAssembly src="/people/kanat-bazaraly.jpg" alt={t('Қанат Базаралы', 'Kanat Bazaraly')} cols={10} rows={12} />

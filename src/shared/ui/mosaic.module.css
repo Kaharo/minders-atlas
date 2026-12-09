@@ -7,3 +7,8 @@
 .name { line-height: 1; white-space: nowrap; }
 @keyframes show { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .auto { animation: none; } }
+/* Иконка крупно, название под ней */
+.badge { flex-direction: column; gap: 0.42em; font-size: clamp(26px, 2.6vw, 40px); }
+.big .badge { font-size: clamp(30px, 3.6vw, 56px); }
+.icon { width: 2.9em; height: 2.9em; border-radius: 0.72em; }
+.icon svg { width: 1.65em; height: 1.65em; }

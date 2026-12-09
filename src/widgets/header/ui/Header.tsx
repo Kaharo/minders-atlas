@@ -23,7 +23,7 @@ export function Header() {
   useEffect(() => { setMenu(false); }, [pathname]);
   useEffect(() => { if (!menu) return; const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenu(false); }; window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, [menu]);
   const items: [string, string, boolean?][] = [
-    ['/#services', t('Что мы делаем', 'What we do')],
+    ['/#services', t('Наша экспертиза', 'Our expertise')],
     [ROUTES.products, t('Продукты', 'Products')],
     [ROUTES.learning, t('Обучение', 'Learning')],
     ['atlas', 'Atlas'],

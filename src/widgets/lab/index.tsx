@@ -108,6 +108,7 @@ export function ContactBlock() {
           <a href={LINKEDIN} target="_blank" rel="noopener" className={x.btn}>LinkedIn <span className={x.arr}>↗</span></a>
           <a href={TELEGRAM} target="_blank" rel="noopener" className={x.btnLine}>Telegram</a>
         </div>
+        <p className={x.note} data-reveal="">{t('Telegram — сообщество minders', 'Telegram is the minders community')}</p>
       </div>
     </section>
   );
@@ -120,7 +121,7 @@ export function StudioFooter() {
     <footer className={`${x.footer} ${x.wrap}`}>
       <nav className={x.footCols2}>
         <div>
-          <h4>{t('Что мы делаем', 'What we do')}</h4>
+          <h4>{t('Наша экспертиза', 'Our expertise')}</h4>
           {DIRECTIONS.map(g => <Link key={g.id} to={`/products/${g.id}`}>{pick(g.title)}</Link>)}
         </div>
         <div>
@@ -139,6 +140,7 @@ export function StudioFooter() {
           <h4>{t('Контакты', 'Contact')}</h4>
           <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn ↗</a>
           <a href={TELEGRAM} target="_blank" rel="noopener">Telegram ↗</a>
+          <small>{t('сообщество minders', 'minders community')}</small>
         </div>
       </nav>
       <Wordmark className={x.footMark} />
