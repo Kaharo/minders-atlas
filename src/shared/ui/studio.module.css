@@ -429,3 +429,18 @@
   .totalLabel { padding-left: 70px; white-space: nowrap; }
 }
 @media (min-width: 1101px) and (max-width: 1340px) { .totalsRow { gap: 20px; } .totalNum { font-size: 34px; gap: 10px; } .totalIcon { width: 44px; height: 44px; border-radius: 13px; } .totalIcon svg { width: 24px; height: 24px; } .totalLabel { padding-left: 54px; font-size: 13px; } }
+
+/* v13: иконка общих цифр высотой в обе строки (число + подпись); низ карточки направления тихий. */
+.total { flex-direction: row; align-items: stretch; gap: 16px; }
+.totalText { display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.totalNum { display: block; width: fit-content; }
+.totalIcon { width: auto; height: auto; min-height: 72px; aspect-ratio: 1; align-self: stretch; border-radius: 20px; }
+.totalLabel { padding-left: 0; margin-top: 0; }
+@media (min-width: 1101px) { .totalLabel { padding-left: 0; } .totalIcon { width: auto; height: auto; border-radius: 20px; } }
+@media (min-width: 1101px) and (max-width: 1340px) { .total { gap: 10px; } .totalIcon { width: auto; height: auto; min-height: 56px; border-radius: 16px; } .totalIcon svg { width: 26px; height: 26px; } .totalLabel { padding-left: 0; } }
+@media (max-width: 760px) { .totalIcon { width: auto; height: auto; min-height: 64px; border-radius: 18px; } .totalLabel { padding-left: 0; } }
+.dirFoot { flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 14px; padding-top: 14px; }
+.dirCount { font-size: 13px; color: var(--fg-3); }
+.dirCount b { font-family: inherit; font-size: inherit; font-weight: 500; letter-spacing: 0; color: inherit; margin-right: 0; }
+.dirFoot .dirGo { font-size: 13px; font-weight: 500; color: var(--fg-3); }
+.dir:hover .dirCount, .dir:hover .dirCount b, .dir:hover .dirFoot .dirGo { color: rgba(255,255,255,0.82); }

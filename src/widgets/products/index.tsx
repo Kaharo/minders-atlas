@@ -75,8 +75,11 @@ export function TotalsRow() {
       <div className={x.totalsRow}>
         {TOTALS.map(s => (
           <span key={s.label.en} className={x.total}>
-            <span className={x.totalNum}><span className={x.totalIcon}><Icon name={s.icon} size={30} /></span><span className={x.grad}><CountUp value={s.value} locale={locale} /></span></span>
-            <span className={x.totalLabel}>{pick(s.label)}</span>
+            <span className={x.totalIcon}><Icon name={s.icon} size={34} /></span>
+            <span className={x.totalText}>
+              <span className={`${x.totalNum} ${x.grad}`}><CountUp value={s.value} locale={locale} /></span>
+              <span className={x.totalLabel}>{pick(s.label)}</span>
+            </span>
           </span>
         ))}
       </div>
