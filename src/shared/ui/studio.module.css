@@ -365,3 +365,31 @@
 .folioNums em { font-style: normal; font-size: 14px; color: rgba(255,255,255,0.86); }
 @media (max-width: 760px) { .kpis { grid-template-columns: minmax(0, 1fr); } .kpi + .kpi { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); } }
 @media (max-width: 560px) { .folioStat { grid-column: auto; } }
+
+/* v11: шапка направления = мозаика с названием внутри; типы, «в работе», подробности платформ, иконки у цифр. */
+.dirHero { display: flex; flex-direction: column; gap: clamp(16px, 2vw, 24px); padding-block: clamp(20px, 3vw, 40px) clamp(36px, 5vw, 64px); }
+.dirBanner { aspect-ratio: auto; height: clamp(260px, 46vh, 460px); border-radius: clamp(18px, 2.4vw, 34px); }
+.dirBadge { margin: 0; font-size: clamp(34px, 5.4vw, 84px) !important; flex-direction: row !important; gap: 0.36em !important; }
+.dirBadge > span:first-child { width: 1.5em; height: 1.5em; border-radius: 0.4em; }
+.dirBadge > span:first-child svg { width: 0.9em; height: 0.9em; }
+.dirIntro { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; flex-wrap: wrap; }
+.dirIntro .lead { max-width: 62ch; margin: 0; }
+.kpiIcon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; background: #fff; border: 1px solid var(--rule); margin-bottom: 6px; }
+.folioNums strong { display: flex; align-items: center; gap: 0.22em; }
+.folioNums strong svg { width: 0.62em; height: 0.62em; flex: none; opacity: 0.92; }
+.folioTags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
+.folioKind { font-size: 12px; font-weight: 600; letter-spacing: 0.02em; padding: 4px 10px; border-radius: 99px; color: var(--e2); background: color-mix(in srgb, var(--e2) 11%, #fff); }
+.folioStat .folioKind { color: #fff; background: rgba(13,18,32,0.26); }
+.folioWipTag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 99px; color: var(--fg-3); background: rgba(13,18,32,0.06); }
+.folioWipTag::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: blink 2.2s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: 0.25; } }
+.folioWip { background: transparent; border-style: dashed; }
+.folioWip b { color: var(--fg-2); } .folioWip p, .folioWip li { color: var(--fg-3); }
+.folioWip .folioKind { color: var(--fg-3); background: rgba(13,18,32,0.06); }
+.folioWide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.folioWide .folioItem { padding: 26px 28px 28px; } .folioWide .folioItem b { font-size: 24px; }
+.folioPoints { list-style: none; margin: 8px 0 0; padding: 12px 0 0; border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 8px; }
+.folioPoints li { position: relative; padding-left: 18px; font-size: 15px; line-height: 1.45; }
+.folioPoints li::before { content: ''; position: absolute; left: 0; top: 0.5em; width: 7px; height: 7px; border-radius: 50%; background: var(--e2); opacity: 0.7; }
+@media (max-width: 760px) { .folioWide { grid-template-columns: minmax(0, 1fr); } .dirBanner { height: clamp(200px, 34vh, 300px); } }
+@media (prefers-reduced-motion: reduce) { .folioWipTag::before { animation: none; } }

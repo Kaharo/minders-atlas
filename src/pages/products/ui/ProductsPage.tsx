@@ -3,6 +3,7 @@ import { useLocale } from '@/shared/i18n';
 import { useReveal } from '@/shared/ui/DotField';
 import { ProductCards, DirectionCards } from '@/widgets/products';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
+import { Icon } from '@/shared/ui/icons';
 import { CountUp } from '@/shared/ui/CountUp';
 import { TOTALS } from '@/entities/lab/portfolio';
 import x from '@/shared/ui/studio.module.css';
@@ -28,6 +29,7 @@ export function ProductsPage() {
         <div className={x.kpis}>
           {TOTALS.map((s, i) => (
             <div key={s.label.en} className={x.kpi} data-reveal="" style={d(i * 0.1)}>
+              <span className={x.kpiIcon}><Icon name={s.icon} size={26} /></span>
               <span className={`${x.kpiNum} ${x.grad}`}><CountUp value={s.value} locale={locale} /></span>
               <span className={x.kpiLabel}>{pick(s.label)}</span>
             </div>
