@@ -6,7 +6,7 @@ import { DotField, useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
 import { Icon, type IconName } from '@/shared/ui/icons';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
-import { ProductCards, DirectionCards } from '@/widgets/products';
+import { ProductCards, DirectionCards, TotalsRow } from '@/widgets/products';
 import x from '@/shared/ui/studio.module.css';
 
 const d = (s: number) => ({ ['--d' as string]: `${s}s` });
@@ -69,7 +69,7 @@ export function HomePage() {
       <section id="services" className={`${x.sec} ${x.wrap} ${x.screen}`} style={{ scrollMarginTop: 72 }}>
         <div className={x.secHead}>
           <h2 className={x.big} data-reveal="">{t('Наша экспертиза', 'Our expertise')}</h2>
-          <p className={x.lead} data-reveal="" style={d(0.1)}>{t('Четыре направления: от помощника сотруднику до платформы для всей компании.', 'Four directions: from an assistant for one person to a platform for the whole company.')}</p>
+          <TotalsRow />
         </div>
         <DirectionCards />
       </section>

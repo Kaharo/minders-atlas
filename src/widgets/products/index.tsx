@@ -4,7 +4,8 @@ import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { Mosaic, PALETTE } from '@/shared/ui/Mosaic';
 import { Icon } from '@/shared/ui/icons';
-import { DIRECTIONS } from '@/entities/lab/portfolio';
+import { DIRECTIONS, TOTALS } from '@/entities/lab/portfolio';
+import { CountUp } from '@/shared/ui/CountUp';
 import { openAtlas } from '@/widgets/atlas-window';
 import x from '@/shared/ui/studio.module.css';
 
@@ -40,7 +41,9 @@ export function ProductCards() {
   );
 }
 
-/** Четыре направления: карточка ведёт на страницу направления. */
+const plural = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'продукт' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'продукта' : 'продуктов');
+
+/** Четыре направления: карточка ведёт на страницу направления. Примеры продуктов и их число. */
 export function DirectionCards() {
   const { pick, t } = useLocale();
   return (
@@ -53,10 +56,32 @@ export function DirectionCards() {
           <span className={x.dirText}>
             <h3 className={x.h3}>{pick(g.title)}</h3>
             <p className={x.body}>{pick(g.line)}</p>
+            <span className={x.dirChips}>{g.items.slice(0, 3).map(it => <span key={it.name.en}>{pick(it.name)}</span>)}</span>
           </span>
-          <span className={x.dirGo}>{t('Подробнее', 'More')} <i>→</i></span>
+          <span className={x.dirFoot}>
+            <span className={x.dirCount}><b>{g.items.length}</b> {t(plural(g.items.length), g.items.length === 1 ? 'product' : 'products')}</span>
+            <span className={x.dirGo}>{t('Подробнее', 'More')} <i>→</i></span>
+          </span>
         </Link>
       ))}
+    </div>
+  );
+}
+
+/** Сводные цифры: компактная строка для главной. */
+export function TotalsRow() {
+  const { pick, locale, t } = useLocale();
+  return (
+    <div className={x.totals} data-reveal="" style={d(0.1)}>
+      <div className={x.totalsRow}>
+        {TOTALS.map(s => (
+          <span key={s.label.en} className={x.total}>
+            <span className={x.totalNum}><Icon name={s.icon} size={22} /><span className={x.grad}><CountUp value={s.value} locale={locale} /></span></span>
+            <span className={x.totalLabel}>{pick(s.label)}</span>
+          </span>
+        ))}
+      </div>
+      <p className={x.kpiNote} style={{ margin: 0 }}>{t('ИИ-сервисы национальной железнодорожной компании, разработкой которых руководит Қанат.', 'AI services of Kazakhstan’s national railway, built under Kanat’s leadership.')}</p>
     </div>
   );
 }
