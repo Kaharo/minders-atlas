@@ -347,3 +347,21 @@
   .step::before { transform: none; transition: none; }
   .product .productMosaic, .portraitBox canvas { transition: none; }
 }
+
+/* v10: цифры использования. Крупные числа набегают при появлении. */
+.kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.kpi { display: flex; flex-direction: column; gap: 10px; padding: clamp(28px, 3.4vw, 52px) clamp(16px, 2.4vw, 40px) clamp(28px, 3.4vw, 52px) 0; }
+.kpi + .kpi { padding-left: clamp(16px, 2.4vw, 40px); border-left: 1px solid var(--rule); }
+.kpiNum { font-family: var(--display); font-weight: 700; font-size: clamp(52px, 7.6vw, 132px); line-height: 0.95; letter-spacing: -0.05em; width: fit-content; }
+.kpiLabel { font-size: clamp(16px, 1.3vw, 20px); color: var(--fg-2); }
+.kpiNote { margin: 18px 0 0; font-size: 14px; color: var(--fg-3); max-width: 70ch; }
+.folioGrid { grid-auto-flow: dense; }
+.folioStat { grid-column: span 2; position: relative; overflow: hidden; border: 0; color: #fff; background: linear-gradient(140deg, var(--e1), var(--e2) 55%, var(--e3)); padding: 26px 28px 28px; }
+.folioStat::after { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(rgba(13,18,32,0.26) 2.2px, transparent 2.6px); background-size: 22px 25px; -webkit-mask-image: linear-gradient(210deg, #000, transparent 50%); mask-image: linear-gradient(210deg, #000, transparent 50%); }
+.folioStat b { color: #fff; font-size: 24px; } .folioStat p { color: rgba(255,255,255,0.86); }
+.folioNums { display: flex; flex-wrap: wrap; gap: 10px clamp(24px, 3vw, 48px); margin-top: auto; padding-top: 22px; }
+.folioNums span { display: flex; flex-direction: column; gap: 4px; }
+.folioNums strong { font-family: var(--display); font-weight: 700; font-size: clamp(38px, 3.6vw, 60px); line-height: 1; letter-spacing: -0.04em; }
+.folioNums em { font-style: normal; font-size: 14px; color: rgba(255,255,255,0.86); }
+@media (max-width: 760px) { .kpis { grid-template-columns: minmax(0, 1fr); } .kpi + .kpi { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); } }
+@media (max-width: 560px) { .folioStat { grid-column: auto; } }

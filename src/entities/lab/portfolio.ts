@@ -2,15 +2,23 @@ import type { Bilingual } from '@/shared/i18n';
 
 /**
  * Четыре направления работы и корпоративные ИИ-продукты, которыми Қанат руководил у работодателя (КТЖ).
- * Продукты — опыт основателя, а не проекты или клиенты minders lab. Без показателей использования и скриншотов.
+ * Продукты — опыт основателя, а не проекты или клиенты minders lab. Показатели использования — из отчёта о портфеле на 1 декабря 2026 года (учёт с июня), по решению Қаната. Без скриншотов.
  */
 const b = (ru: string, en: string): Bilingual => ({ ru, en });
 const n = (s: string): Bilingual => ({ ru: s, en: s });
 export type DirectionId = 'assistants' | 'experts' | 'agents' | 'platforms';
 export interface Direction {
   id: DirectionId; icon: 'agents' | 'evaluation' | 'models' | 'products'; palette: string[];
-  title: Bilingual; line: Bilingual; about: Bilingual; items: { name: Bilingual; text: Bilingual }[];
+  title: Bilingual; line: Bilingual; about: Bilingual; items: { name: Bilingual; text: Bilingual; stats?: Stat[] }[];
 }
+export interface Stat { value: number; label: Bilingual }
+
+/** Сводные показатели ИИ-сервисов за период учёта. */
+export const TOTALS: Stat[] = [
+  { value: 11195, label: b('пользователей', 'users') },
+  { value: 52231, label: b('обращение к сервисам', 'requests served') },
+  { value: 28, label: b('проектов в портфеле', 'projects in the portfolio') }
+];
 
 export const DIRECTIONS: Direction[] = [
   {
@@ -18,8 +26,8 @@ export const DIRECTIONS: Direction[] = [
     line: b('Помогают сотруднику в его задаче: отвечают, пишут, переводят.', 'Help a person with their task: answer, draft, translate.'),
     about: b('Ассистент работает рядом с человеком. Сотрудник ставит задачу и принимает результат, ассистент берёт на себя рутину.', 'An assistant works next to a person. The employee sets the task and accepts the result; the assistant takes the routine.'),
     items: [
-      { name: n('ChatKTZ'), text: b('Корпоративная платформа для работы с языковыми моделями.', 'Enterprise platform for working with language models.') },
-      { name: n('Тілмаш'), text: b('Перевод текстов и документов на трёх языках.', 'Text and document translation across three languages.') },
+      { name: n('ChatKTZ'), text: b('Корпоративная платформа для работы с языковыми моделями.', 'Enterprise platform for working with language models.'), stats: [{ value: 9727, label: b('пользователей', 'users') }, { value: 28711, label: b('запросов', 'requests') }] },
+      { name: n('Тілмаш'), text: b('Перевод текстов и документов на трёх языках.', 'Text and document translation across three languages.'), stats: [{ value: 21742, label: b('документа', 'documents') }, { value: 37061, label: b('страница', 'pages') }] },
       { name: b('Ассистент поездной бригады', 'Train crew assistant'), text: b('Ответы на вопросы бригады со ссылкой на норму.', 'Answers crew questions with a reference to the rule.') },
       { name: n('AssistantCDAC'), text: b('Вопросы к загруженным документам, чаты и заметки.', 'Questions over uploaded documents, chats and notes.') },
       { name: n('MeetingKTZ'), text: b('Расшифровка совещаний с репликами и таймкодами.', 'Meeting transcripts with speakers and timecodes.') }
@@ -30,7 +38,7 @@ export const DIRECTIONS: Direction[] = [
     line: b('Знают одну предметную область и проверяют материалы по её правилам.', 'Know one domain and review materials by its rules.'),
     about: b('Эксперт отличается от ассистента глубиной: он настроен на одну область, её документы и нормы, и даёт заключение с основанием.', 'An expert differs from an assistant in depth: it is tuned to one domain, its documents and rules, and gives a grounded opinion.'),
     items: [
-      { name: b('Эксперты для Совета директоров', 'Board experts'), text: b('Экспертиза материалов к заседаниям по четырём направлениям.', 'Reviews board materials across four areas of expertise.') },
+      { name: b('Эксперты для Совета директоров', 'Board experts'), text: b('Экспертиза материалов к заседаниям по четырём направлениям.', 'Reviews board materials across four areas of expertise.'), stats: [{ value: 1327, label: b('пользователей', 'users') }, { value: 1117, label: b('запросов', 'requests') }] },
       { name: n('SafeRail · TrafficSafety'), text: b('Анализ происшествий и нарушений по данным подразделений.', 'Incident and violation analysis from operational data.') },
       { name: n('Expert Strategist'), text: b('Стратегия, ESG и ключевые показатели.', 'Strategy, ESG and key performance indicators.') },
       { name: n('CostTrack'), text: b('Операционно-финансовая отчётность: проверка данных и анализ расходов.', 'Operating and financial reporting: data checks and cost analysis.') },

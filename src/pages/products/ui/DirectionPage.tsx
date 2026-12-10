@@ -5,6 +5,7 @@ import { ROUTES } from '@/shared/config/routes';
 import { useReveal } from '@/shared/ui/DotField';
 import { Icon } from '@/shared/ui/icons';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
+import { CountUp } from '@/shared/ui/CountUp';
 import { DIRECTIONS } from '@/entities/lab/portfolio';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
 import { NotFoundPage } from '@/pages/not-found';
@@ -41,7 +42,12 @@ export function DirectionPage() {
         <div className={x.split}>
           <div><h2 className={x.h2} data-reveal="">{t('Что построено', 'What has been built')}</h2><p className={x.body} data-reveal="">{t('Продукты национальной железнодорожной компании. Қанат руководит их разработкой.', 'Products of Kazakhstan’s national railway. Kanat leads their engineering.')}</p></div>
           <div className={x.folioGrid}>
-            {g.items.map((it, k) => <div key={it.name.en} className={x.folioItem} data-reveal="" style={d(k * 0.05)}><b>{pick(it.name)}</b><p>{pick(it.text)}</p></div>)}
+            {g.items.map((it, k) => (
+              <div key={it.name.en} className={`${x.folioItem} ${it.stats ? x.folioStat : ''}`} data-reveal="" style={{ ...d(k * 0.05), ['--e1' as string]: g.palette[0], ['--e2' as string]: g.palette[1], ['--e3' as string]: g.palette[2] }}>
+                <b>{pick(it.name)}</b><p>{pick(it.text)}</p>
+                {it.stats && <div className={x.folioNums}>{it.stats.map(st => <span key={st.label.en}><strong><CountUp value={st.value} locale={locale} /></strong><em>{pick(st.label)}</em></span>)}</div>}
+              </div>
+            ))}
           </div>
         </div>
         <Link to={ROUTES.direction(next.id)} className={x.next}>
