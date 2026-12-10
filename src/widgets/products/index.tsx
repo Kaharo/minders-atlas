@@ -43,46 +43,39 @@ export function ProductCards() {
 
 const UNIT = { assistants: { ru: 'ассистентов', en: 'assistants' }, experts: { ru: 'экспертов', en: 'experts' }, agents: { ru: 'агента', en: 'agents' }, platforms: { ru: 'платформ', en: 'platforms' } };
 
-/** Четыре направления: карточка ведёт на страницу направления. Примеры продуктов и их число. */
+/** Четыре направления: одна сетка для всех карточек — иконка и число сверху, название, одна строка, стрелка. */
 export function DirectionCards() {
-  const { pick, t } = useLocale();
+  const { pick } = useLocale();
   return (
     <div className={x.cards4}>
       {DIRECTIONS.map((g, i) => (
-        <Link key={g.id} to={ROUTES.direction(g.id)} className={`${x.svc} ${x.dir}`} data-reveal="" style={{ ...d(i * 0.07), ['--e1' as string]: g.palette[0], ['--e2' as string]: g.palette[1], ['--e3' as string]: g.palette[2] }}>
+        <Link key={g.id} to={ROUTES.direction(g.id)} className={`${x.svc} ${x.dir} ${x.dir2}`} data-reveal="" style={{ ...d(i * 0.07), ['--e1' as string]: g.palette[0], ['--e2' as string]: g.palette[1], ['--e3' as string]: g.palette[2] }}>
           <span className={x.dirFill} aria-hidden="true" />
-          <span className={x.dirNo} aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-          <span className={x.dirIcon}><Icon name={g.icon} size={38} white /></span>
-          <span className={x.dirText}>
-            <h3 className={x.h3}>{pick(g.title)}</h3>
-            <p className={x.body}>{pick(g.line)}</p>
+          <span className={x.dirTop}>
+            <span className={x.dirIcon}><Icon name={g.icon} size={34} white /></span>
+            <span className={x.dirPill}>{g.items.length} {pick(UNIT[g.id])}</span>
           </span>
-          <span className={x.dirFoot}>
-            <span className={x.dirCount}><b>{g.items.length}</b> {pick(UNIT[g.id])}</span>
-            <span className={x.dirGo}>{t('Подробнее', 'More')} <i>→</i></span>
-          </span>
+          <h3 className={x.h3}>{pick(g.title)}</h3>
+          <p className={x.body}>{pick(g.line)}</p>
+          <span className={x.dirArrow} aria-hidden="true">→</span>
         </Link>
       ))}
     </div>
   );
 }
 
-/** Сводные цифры: компактная строка для главной. */
+/** Сводные цифры: одна спокойная строка, три равные колонки. */
 export function TotalsRow() {
   const { pick, locale } = useLocale();
   return (
-    <div className={x.totals} data-reveal="" style={d(0.1)}>
-      <div className={x.totalsRow}>
-        {TOTALS.map(s => (
-          <span key={s.label.en} className={x.total}>
-            <span className={x.totalIcon}><Icon name={s.icon} size={34} /></span>
-            <span className={x.totalText}>
-              <span className={`${x.totalNum} ${x.grad}`}><CountUp value={s.value} locale={locale} /></span>
-              <span className={x.totalLabel}>{pick(s.label)}</span>
-            </span>
-          </span>
-        ))}
-      </div>
+    <div className={x.strip} data-reveal="" style={d(0.1)}>
+      {TOTALS.map(s => (
+        <span key={s.label.en} className={x.stripItem}>
+          <Icon name={s.icon} size={26} />
+          <span className={`${x.stripNum} ${x.grad}`}><CountUp value={s.value} locale={locale} /></span>
+          <span className={x.stripLabel}>{pick(s.label)}</span>
+        </span>
+      ))}
     </div>
   );
 }

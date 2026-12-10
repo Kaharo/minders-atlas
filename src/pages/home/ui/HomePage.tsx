@@ -67,10 +67,8 @@ export function HomePage() {
       </section>
 
       <section id="services" className={`${x.sec} ${x.wrap} ${x.screen}`} style={{ scrollMarginTop: 72 }}>
-        <div className={x.secHead}>
-          <h2 className={x.big} data-reveal="">{t('Наша экспертиза', 'Our expertise')}</h2>
-          <TotalsRow />
-        </div>
+        <h2 className={`${x.big} ${x.expTitle}`} data-reveal="">{t('Наша экспертиза', 'Our expertise')}</h2>
+        <TotalsRow />
         <DirectionCards />
       </section>
 
