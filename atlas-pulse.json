@@ -1,28 +1,50 @@
 {
- "updated": "2026-12-11T20:32:50.622Z",
+ "updated": "2026-12-12T19:21:07.239Z",
  "days": 14,
  "personas": {},
  "items": [
+  {
+   "id": "hn50867875",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "ts": 1797099074000,
+   "src": "Hacker News",
+   "score": 199,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn50857431",
    "title": "GPT-6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "ts": 1797015468000,
    "src": "Hacker News",
-   "score": 526,
+   "score": 1696,
    "ps": [
     "orbix"
    ]
   },
   {
    "id": "hn50855968",
-   "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "url": "https://arxiv.org/abs/2509.24372",
    "ts": 1797009176000,
    "src": "Hacker News",
-   "score": 89,
+   "score": 222,
    "ps": [
     "orbix"
+   ]
+  },
+  {
+   "id": "hn50855370",
+   "title": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+   "url": "https://news.ycombinator.com/item?id=50855370",
+   "ts": 1797006879000,
+   "src": "Hacker News",
+   "score": 55,
+   "ps": [
+    "meridian"
    ]
   },
   {
@@ -31,7 +53,7 @@
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
    "ts": 1796992085000,
    "src": "Hacker News",
-   "score": 1541,
+   "score": 2058,
    "ps": [
     "orbix"
    ]
@@ -42,7 +64,7 @@
    "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
    "ts": 1796958157000,
    "src": "Hacker News",
-   "score": 46,
+   "score": 47,
    "ps": [
     "orbix"
    ]
@@ -53,7 +75,7 @@
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "ts": 1796956794000,
    "src": "Hacker News",
-   "score": 898,
+   "score": 963,
    "ps": [
     "orbix"
    ]
@@ -64,7 +86,7 @@
    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
    "ts": 1796954315000,
    "src": "Hacker News",
-   "score": 506,
+   "score": 531,
    "ps": [
     "archive",
     "orbix"
@@ -76,7 +98,7 @@
    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "ts": 1796931457000,
    "src": "Hacker News",
-   "score": 348,
+   "score": 351,
    "ps": [
     "orbix"
    ]
@@ -87,7 +109,7 @@
    "url": "https://twitter.com/superalesha/status/2130956967006908910",
    "ts": 1796929151000,
    "src": "Hacker News",
-   "score": 212,
+   "score": 216,
    "ps": [
     "orbix"
    ]
@@ -98,7 +120,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "ts": 1796923054000,
    "src": "Hacker News",
-   "score": 577,
+   "score": 586,
    "ps": [
     "orbix"
    ]
@@ -109,7 +131,7 @@
    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
    "ts": 1796922263000,
    "src": "Hacker News",
-   "score": 94,
+   "score": 95,
    "ps": [
     "orbix"
    ]
@@ -120,7 +142,7 @@
    "url": "https://news.ycombinator.com/item?id=50840628",
    "ts": 1796921276000,
    "src": "Hacker News",
-   "score": 80,
+   "score": 81,
    "ps": [
     "orbix"
    ]
@@ -131,18 +153,7 @@
    "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
    "ts": 1796863403000,
    "src": "Hacker News",
-   "score": 138,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50831582",
-   "title": "Oil Wells Hidden in Plain Sight in L.A",
-   "url": "https://lamag.com/technology/hidden-oil-wells/",
-   "ts": 1796862877000,
-   "src": "Hacker News",
-   "score": 115,
+   "score": 142,
    "ps": [
     "orbix"
    ]
@@ -153,7 +164,7 @@
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "ts": 1796855886000,
    "src": "Hacker News",
-   "score": 94,
+   "score": 95,
    "ps": [
     "orbix"
    ]
@@ -175,7 +186,7 @@
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
    "ts": 1796850142000,
    "src": "Hacker News",
-   "score": 261,
+   "score": 264,
    "ps": [
     "gaya"
    ]
@@ -186,7 +197,7 @@
    "url": "https://huggingface.co/papers/2612.17284",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon",
     "orbix"
@@ -246,7 +257,7 @@
    "url": "https://huggingface.co/papers/2612.17132",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 18,
+   "score": 20,
    "ps": [
     "lexicon",
     "orbix"
@@ -270,7 +281,7 @@
    "url": "https://huggingface.co/papers/2612.16851",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 28,
+   "score": 29,
    "ps": [
     "lexicon"
    ]
@@ -281,7 +292,7 @@
    "url": "https://huggingface.co/papers/2612.17336",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 23,
+   "score": 24,
    "ps": [
     "lexicon",
     "orbix"
@@ -293,7 +304,7 @@
    "url": "https://huggingface.co/papers/2612.17246",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 83,
+   "score": 86,
    "ps": [
     "lexicon",
     "orbix"
@@ -305,7 +316,7 @@
    "url": "https://huggingface.co/papers/2612.17162",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 6,
+   "score": 7,
    "ps": [
     "lexicon",
     "orbix"
@@ -317,7 +328,7 @@
    "url": "https://huggingface.co/papers/2612.16918",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 35,
+   "score": 36,
    "ps": [
     "lexicon",
     "archive",
@@ -330,7 +341,7 @@
    "url": "https://huggingface.co/papers/2612.17181",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 115,
+   "score": 128,
    "ps": [
     "lexicon"
    ]
@@ -352,7 +363,7 @@
    "url": "https://huggingface.co/papers/2612.17232",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 4,
    "ps": [
     "lexicon"
    ]
@@ -363,7 +374,7 @@
    "url": "https://huggingface.co/papers/2612.17335",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 26,
+   "score": 27,
    "ps": [
     "lexicon"
    ]
@@ -385,7 +396,7 @@
    "url": "https://huggingface.co/papers/2612.17345",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 12,
+   "score": 15,
    "ps": [
     "lexicon"
    ]
@@ -396,7 +407,7 @@
    "url": "https://huggingface.co/papers/2612.16424",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 15,
+   "score": 20,
    "ps": [
     "lexicon"
    ]
@@ -420,7 +431,7 @@
    "url": "https://huggingface.co/papers/2612.16984",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 29,
+   "score": 31,
    "ps": [
     "lexicon",
     "orbix"
@@ -432,7 +443,7 @@
    "url": "https://huggingface.co/papers/2612.16321",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 31,
+   "score": 32,
    "ps": [
     "lexicon",
     "orbix"
@@ -444,7 +455,7 @@
    "url": "https://huggingface.co/papers/2612.17346",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 29,
+   "score": 36,
    "ps": [
     "lexicon",
     "archive",
@@ -468,7 +479,7 @@
    "url": "https://huggingface.co/papers/2612.17172",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 49,
+   "score": 52,
    "ps": [
     "lexicon",
     "orbix"
@@ -480,7 +491,7 @@
    "url": "https://huggingface.co/papers/2612.16310",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 19,
+   "score": 21,
    "ps": [
     "lexicon",
     "orbix"
@@ -492,7 +503,7 @@
    "url": "https://twitter.com/i/trending/2130681329087906197",
    "ts": 1796841830000,
    "src": "Hacker News",
-   "score": 1143,
+   "score": 1153,
    "ps": [
     "apex",
     "archive"
@@ -526,7 +537,7 @@
    "url": "https://news.ycombinator.com/item?id=50820868",
    "ts": 1796812198000,
    "src": "Hacker News",
-   "score": 419,
+   "score": 426,
    "ps": [
     "orbix"
    ]
@@ -583,7 +594,7 @@
    "url": "https://huggingface.co/papers/2612.15230",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 32,
+   "score": 33,
    "ps": [
     "lexicon",
     "orbix"
@@ -595,7 +606,7 @@
    "url": "https://huggingface.co/papers/2612.15466",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon"
    ]
@@ -606,7 +617,7 @@
    "url": "https://huggingface.co/papers/2612.15910",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 34,
+   "score": 40,
    "ps": [
     "lexicon"
    ]
@@ -617,7 +628,7 @@
    "url": "https://huggingface.co/papers/2612.15170",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon",
     "orbix"
@@ -629,7 +640,7 @@
    "url": "https://huggingface.co/papers/2612.15631",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 46,
+   "score": 56,
    "ps": [
     "lexicon",
     "archive",
@@ -642,7 +653,7 @@
    "url": "https://huggingface.co/papers/2612.14489",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 24,
+   "score": 26,
    "ps": [
     "lexicon",
     "orbix"
@@ -654,7 +665,7 @@
    "url": "https://huggingface.co/papers/2612.14777",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 86,
+   "score": 93,
    "ps": [
     "lexicon"
    ]
@@ -665,7 +676,7 @@
    "url": "https://huggingface.co/papers/2612.14377",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 29,
+   "score": 31,
    "ps": [
     "lexicon",
     "orbix"
@@ -677,7 +688,7 @@
    "url": "https://huggingface.co/papers/2612.15464",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 26,
+   "score": 42,
    "ps": [
     "lexicon"
    ]
@@ -688,21 +699,9 @@
    "url": "https://huggingface.co/papers/2612.15683",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 12,
+   "score": 13,
    "ps": [
     "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.11580",
-   "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
-   "url": "https://huggingface.co/papers/2612.11580",
-   "ts": 1796756400000,
-   "src": "HF Papers",
-   "score": 1,
-   "ps": [
-    "lexicon",
-    "orbix"
    ]
   },
   {
@@ -711,7 +710,7 @@
    "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "ts": 1796753367000,
    "src": "Hacker News",
-   "score": 592,
+   "score": 594,
    "ps": [
     "meridian"
    ]
@@ -733,7 +732,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
    "ts": 1796749435000,
    "src": "Hacker News",
-   "score": 1312,
+   "score": 1315,
    "ps": [
     "orbix"
    ]
@@ -755,7 +754,7 @@
    "url": "https://news.ycombinator.com/item?id=50808749",
    "ts": 1796739902000,
    "src": "Hacker News",
-   "score": 1150,
+   "score": 1158,
    "ps": [
     "orbix"
    ]
@@ -788,7 +787,7 @@
    "url": "https://news.ycombinator.com/item?id=50805617",
    "ts": 1796717854000,
    "src": "Hacker News",
-   "score": 1546,
+   "score": 1548,
    "ps": [
     "orbix"
    ]
@@ -855,7 +854,7 @@
    "url": "https://huggingface.co/papers/2612.13611",
    "ts": 1796670000000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -867,7 +866,18 @@
    "url": "https://news.ycombinator.com/item?id=50797973",
    "ts": 1796665056000,
    "src": "Hacker News",
-   "score": 1028,
+   "score": 1029,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50796504",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "ts": 1796657946000,
+   "src": "Hacker News",
+   "score": 507,
    "ps": [
     "orbix"
    ]
@@ -900,7 +910,7 @@
    "url": "https://vectoral.com/blog/llm-honeypot-network",
    "ts": 1796587337000,
    "src": "Hacker News",
-   "score": 119,
+   "score": 120,
    "ps": [
     "meridian",
     "orbix"
@@ -967,7 +977,7 @@
    "url": "https://huggingface.co/papers/2612.09618",
    "ts": 1796497200000,
    "src": "HF Papers",
-   "score": 13,
+   "score": 14,
    "ps": [
     "lexicon",
     "orbix"
@@ -980,17 +990,6 @@
    "ts": 1796495759000,
    "src": "Hacker News",
    "score": 44,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50776154",
-   "title": "Vagueposting is fueling encryption panic",
-   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-   "ts": 1796494314000,
-   "src": "Hacker News",
-   "score": 99,
    "ps": [
     "orbix"
    ]
@@ -1095,6 +1094,17 @@
    ]
   },
   {
+   "id": "hn50767789",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "ts": 1796423331000,
+   "src": "Hacker News",
+   "score": 364,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50767519",
    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
@@ -1129,12 +1139,24 @@
    ]
   },
   {
+   "id": "hf2612.09231",
+   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+   "url": "https://huggingface.co/papers/2612.09231",
+   "ts": 1796410800000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
    "id": "hf2612.08451",
    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
    "url": "https://huggingface.co/papers/2612.08451",
    "ts": 1796410800000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -1267,7 +1289,7 @@
    "url": "https://huggingface.co/papers/2612.05288",
    "ts": 1796238000000,
    "src": "HF Papers",
-   "score": 8,
+   "score": 9,
    "ps": [
     "lexicon",
     "orbix"
@@ -1291,6 +1313,17 @@
    "ts": 1796228487000,
    "src": "Hacker News",
    "score": 66,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50730306",
+   "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+   "url": "https://pryzmera.com/",
+   "ts": 1796225235000,
+   "src": "Hacker News",
+   "score": 179,
    "ps": [
     "orbix"
    ]
@@ -1326,40 +1359,6 @@
    "score": 1839,
    "ps": [
     "meridian",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50716345",
-   "title": "Anthropic suspended us in the busiest week of the year",
-   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-   "ts": 1796139710000,
-   "src": "Hacker News",
-   "score": 512,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50715415",
-   "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-   "url": "https://gomodel.enterpilot.io/",
-   "ts": 1796135092000,
-   "src": "Hacker News",
-   "score": 69,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50712458",
-   "title": "It seems a Gemini ban might not be limited to just Gemini",
-   "url": "https://flaviocopes.com/google-ai-account-bans/",
-   "ts": 1796115429000,
-   "src": "Hacker News",
-   "score": 75,
-   "ps": [
-    "apex",
     "orbix"
    ]
   }
