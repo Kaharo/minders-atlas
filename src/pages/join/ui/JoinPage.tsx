@@ -4,6 +4,7 @@ import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { useLoad } from '@/shared/lib/useLoad';
 import { useSession } from '@/entities/user';
+import { Wordmark } from '@/shared/ui/Wordmark';
 import { getProgram, learningApi } from '@/entities/learning';
 import s from '@/shared/ui/lab.module.css';
 
@@ -34,7 +35,7 @@ export function JoinPage() {
   return (
     <div className={s.page} style={{ maxWidth: 620 }}>
       <section className={s.card} style={{ marginTop: 40, gap: 16, padding: 30 }}>
-        <img src="/brand/minders-learning-inline.svg" alt="minders learning" className={s.wm} />
+        <Wordmark second="learning" className={s.wm} />
         {peek.loading ? <span className={s.small}>…</span>
           : peek.error ? <>
             <h1 className={s.h2}>{t('Ссылка не найдена', 'Link not found')}</h1>

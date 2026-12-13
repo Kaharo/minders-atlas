@@ -40,6 +40,7 @@
   --mds-color-group-3: var(--mds-color-brand-sky);
   --mds-color-group-4: var(--mds-color-neutral-900);
   --mds-color-group-off: var(--mds-color-neutral-200);
+  /* Логотип один: public/brand/minders-mark.svg (см. docs/brand.md). Градиент — только для слова после знака. */
   --mds-gradient-wordmark: linear-gradient(90deg, #7650F5 0%, #365CF5 50%, #239DE9 100%);
   --mds-gradient-heading: linear-gradient(90deg, #7650F5 0%, #365CF5 50%, #1F86CC 100%);
   --mds-font-family-sans: "Inter", Arial, sans-serif;

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { ROUTES } from '@/shared/config/routes';
 import { LabFooter } from '@/shared/ui/LabFooter';
+import { Wordmark } from '@/shared/ui/Wordmark';
 import { PROGRAMS, BLOCK_COLOR, useAccess } from '@/entities/learning';
 import { ResourceList } from '@/widgets/lab';
 import s from '@/shared/ui/lab.module.css';
@@ -15,7 +16,7 @@ export function LearningPage() {
   return (
     <div className={s.page}>
       <section className={s.hero}>
-        <img src="/brand/minders-learning-inline.svg" alt="minders learning" className={s.wm} style={{ height: 30 }} />
+        <Wordmark second="learning" className={s.wm} />
         <h1 className={s.display}>{t('Обучение ИИ', 'AI training')} <span className={s.grad}>{t('для руководителей и команд', 'for leaders and teams')}</span></h1>
         <p className={s.lead}>{t('Практические программы: от устройства моделей до пилота на данных вашей организации. Описание программ открыто всем, материалы занятий — участникам по персональной ссылке.', 'Practical programmes, from how models work to a pilot on your own data. Programme descriptions are open to all; session materials are for participants via a personal link.')}</p>
       </section>

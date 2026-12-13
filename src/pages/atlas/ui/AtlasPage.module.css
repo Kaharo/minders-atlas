@@ -46,3 +46,12 @@
 .answer b { font-family: var(--mono); font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
 .answerUp { margin-top: 0; }
 .answerOn { background: rgba(255, 255, 255, 0.85); border: 1px solid rgba(59, 91, 253, 0.35); box-shadow: var(--shadow-pill); color: var(--ink-2); }
+
+/* разделы: слева матрица записей, справа плоская схема или статья */
+.hint { position: absolute; right: 0; bottom: 26px; z-index: 4; margin: 0; max-width: 430px; padding: 0 28px; font-size: 12.5px; line-height: 1.5; color: var(--muted); text-align: right; text-wrap: balance; pointer-events: none; animation: hintIn 0.9s 2.6s both; }
+@keyframes hintIn { from { opacity: 0; } to { opacity: 1; } }
+.stack { position: absolute; inset: 0; z-index: 6; overflow-y: auto; padding: 12px 12px 24px; display: flex; flex-direction: column; gap: 12px; background: var(--bg); }
+.stack > * { flex: none; max-height: none; }
+.side { animation: sideIn 0.7s ease both; }
+@keyframes sideIn { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .side, .hint { animation: none; } }

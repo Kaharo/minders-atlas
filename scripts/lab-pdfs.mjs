@@ -10,7 +10,8 @@ const chrome = process.env.CHROME || 'google-chrome';
 const prog = JSON.parse(await readFile('data/learning/programs.json', 'utf8')).programs[0];
 const VERSION = 'v0.1 · 08.12.2026 · draft for review';
 const font = f => `url(file://${root}/public/fonts/${f})`;
-const wm = n => `file://${root}/public/brand/minders-${n}-inline.svg`;
+// Логотип один: знак public/brand/minders-mark.svg + живой текст. Других вариантов нет.
+const wm = (n, px) => `<span style="display:inline-flex;align-items:baseline;gap:.3em;font-family:'Inter Display',Inter,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1;font-size:${px}px;color:#0D1220;white-space:nowrap"><img src="file://${root}/public/brand/minders-mark.svg" style="height:.56em">minders <span class="g">${n}</span></span>`;
 const COLORS = { understand: '#7650F5', build: '#365CF5', lead: '#239DE9' };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
@@ -36,7 +37,7 @@ body{font-family:Inter,sans-serif;color:#0D1220;-webkit-print-color-adjust:exact
 // ------------------------------------------------------------------ Studio Overview, 16:9, 5 страниц
 const S = (n, inner) => `<section class="page" style="width:1280px;height:720px;padding:64px 72px">${inner}<div class="foot" style="padding:0 72px 30px"><span>minders lab — Studio Overview · ${VERSION}</span><span>${n} / 5</span></div></section>`;
 const studio = base('1280px 720px', [
-  S(1, `<img src="${wm('lab')}" style="height:34px"><div style="margin-top:120px;max-width:980px"><div class="d" style="font-size:66px">We build applied AI systems for <span class="g">real enterprise workflows.</span></div>
+  S(1, `${wm('lab', 34)}<div style="margin-top:120px;max-width:980px"><div class="d" style="font-size:66px">We build applied AI systems for <span class="g">real enterprise workflows.</span></div>
   <p style="margin-top:28px;font-size:21px;line-height:1.5;color:#3D4258;max-width:880px">minders lab is an AI engineering studio focused on enterprise agents, AI-native products and locally hosted inference. We design around the workflow, then build, evaluate and iterate with the people who use it.</p></div>
   <p class="k" style="position:absolute;left:72px;bottom:64px">Astana, Kazakhstan · minderslab.com</p>`),
   S(2, `<p class="k">The work we take on</p><div class="d" style="font-size:44px;margin-top:14px;max-width:900px">Four kinds of work, one rule: <span class="g">start with one workflow</span>.</div>
@@ -73,7 +74,7 @@ const P = (lang) => {
   const blocks = prog.blocks.map(b => `<div style="margin-top:16px"><div style="display:flex;align-items:center;gap:8px"><i style="width:9px;height:9px;border-radius:50%;background:${COLORS[b.id]}"></i><b style="font-size:13px">${esc(L(b.title))}</b><span class="m" style="font-size:11px">${esc(L(b.text))}</span></div>
     ${prog.modules.filter(m => m.block === b.id).map(m => `<div class="rule" style="display:grid;grid-template-columns:34px 1fr;gap:2px 12px;padding:9px 0"><span class="d" style="font-size:17px;color:#9AA3B8">${m.no}</span><div><div style="font-size:13px;font-weight:600">${esc(L(m.title))}${m.status === 'ready' ? ` <span style="font-size:9.5px;font-weight:600;color:#15803d;background:#DCFCE7;border-radius:9px;padding:1px 6px;margin-left:4px">${T('готово', 'ready')}</span>` : ''}</div><div class="m" style="font-size:11px;line-height:1.45;margin-top:2px">${esc(L(m.goal))}</div><div style="font-size:10.5px;line-height:1.4;margin-top:3px;color:#3D4258">${T('Результат: ', 'Outcome: ')}${esc(L(m.artifact))}</div></div></div>`).join('')}</div>`).join('');
   return `<section class="page" style="width:210mm;height:297mm;padding:16mm 16mm 14mm">
-  <div style="display:flex;justify-content:space-between;align-items:center"><img src="${wm('learning')}" style="height:22px"><span class="k">${T('программа', 'programme')} · ${lang.toUpperCase()}</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:center">${wm('learning', 22)}<span class="k">${T('программа', 'programme')} · ${lang.toUpperCase()}</span></div>
   <div class="d" style="font-size:34px;margin-top:22px">${esc(L(prog.title))}</div>
   <p class="k" style="margin-top:8px">${esc(L(prog.audience))} · ${esc(L(prog.format))}</p>
   <p style="font-size:12.5px;line-height:1.5;margin-top:10px;color:#3D4258">${esc(L(prog.lead))}</p>
