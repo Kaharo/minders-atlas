@@ -1,15 +1,92 @@
 {
- "updated": "2026-12-12T19:21:07.239Z",
+ "updated": "2026-12-13T18:53:20.096Z",
  "days": 14,
  "personas": {},
  "items": [
   {
+   "id": "hn50876782",
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "ts": 1797171980000,
+   "src": "Hacker News",
+   "score": 124,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50870425",
+   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+   "ts": 1797114396000,
+   "src": "Hacker News",
+   "score": 66,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50869920",
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "ts": 1797111337000,
+   "src": "Hacker News",
+   "score": 121,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hn50869544",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "ts": 1797109202000,
+   "src": "Hacker News",
+   "score": 199,
+   "ps": [
+    "meridian"
+   ]
+  },
+  {
+   "id": "hn50868206",
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "ts": 1797101003000,
+   "src": "Hacker News",
+   "score": 70,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50867875",
-   "title": "OpenAI proves the abc conjecture [pdf]",
+   "title": "The abc conjecture [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
    "ts": 1797099074000,
    "src": "Hacker News",
-   "score": 199,
+   "score": 603,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50865101",
+   "title": "Show HN: No Slop UI",
+   "url": "https://no-slop-ui.dev/",
+   "ts": 1797078880000,
+   "src": "Hacker News",
+   "score": 193,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50859956",
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+   "url": "https://news.ycombinator.com/item?id=50859956",
+   "ts": 1797026664000,
+   "src": "Hacker News",
+   "score": 103,
    "ps": [
     "orbix"
    ]
@@ -20,7 +97,7 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "ts": 1797015468000,
    "src": "Hacker News",
-   "score": 1696,
+   "score": 1738,
    "ps": [
     "orbix"
    ]
@@ -31,7 +108,7 @@
    "url": "https://arxiv.org/abs/2509.24372",
    "ts": 1797009176000,
    "src": "Hacker News",
-   "score": 222,
+   "score": 224,
    "ps": [
     "orbix"
    ]
@@ -42,7 +119,7 @@
    "url": "https://news.ycombinator.com/item?id=50855370",
    "ts": 1797006879000,
    "src": "Hacker News",
-   "score": 55,
+   "score": 60,
    "ps": [
     "meridian"
    ]
@@ -53,7 +130,7 @@
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
    "ts": 1796992085000,
    "src": "Hacker News",
-   "score": 2058,
+   "score": 2088,
    "ps": [
     "orbix"
    ]
@@ -75,7 +152,7 @@
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "ts": 1796956794000,
    "src": "Hacker News",
-   "score": 963,
+   "score": 979,
    "ps": [
     "orbix"
    ]
@@ -86,7 +163,7 @@
    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
    "ts": 1796954315000,
    "src": "Hacker News",
-   "score": 531,
+   "score": 540,
    "ps": [
     "archive",
     "orbix"
@@ -98,7 +175,7 @@
    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "ts": 1796931457000,
    "src": "Hacker News",
-   "score": 351,
+   "score": 353,
    "ps": [
     "orbix"
    ]
@@ -109,7 +186,7 @@
    "url": "https://twitter.com/superalesha/status/2130956967006908910",
    "ts": 1796929151000,
    "src": "Hacker News",
-   "score": 216,
+   "score": 218,
    "ps": [
     "orbix"
    ]
@@ -120,7 +197,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
    "ts": 1796923054000,
    "src": "Hacker News",
-   "score": 586,
+   "score": 587,
    "ps": [
     "orbix"
    ]
@@ -131,7 +208,7 @@
    "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
    "ts": 1796922263000,
    "src": "Hacker News",
-   "score": 95,
+   "score": 97,
    "ps": [
     "orbix"
    ]
@@ -153,7 +230,7 @@
    "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
    "ts": 1796863403000,
    "src": "Hacker News",
-   "score": 142,
+   "score": 146,
    "ps": [
     "orbix"
    ]
@@ -186,7 +263,7 @@
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
    "ts": 1796850142000,
    "src": "Hacker News",
-   "score": 264,
+   "score": 265,
    "ps": [
     "gaya"
    ]
@@ -209,7 +286,7 @@
    "url": "https://huggingface.co/papers/2612.15931",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon",
     "orbix"
@@ -221,7 +298,7 @@
    "url": "https://huggingface.co/papers/2612.16508",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -233,7 +310,7 @@
    "url": "https://huggingface.co/papers/2612.16694",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 23,
+   "score": 24,
    "ps": [
     "lexicon",
     "orbix"
@@ -245,7 +322,7 @@
    "url": "https://huggingface.co/papers/2612.16400",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 5,
+   "score": 6,
    "ps": [
     "lexicon",
     "orbix"
@@ -257,7 +334,7 @@
    "url": "https://huggingface.co/papers/2612.17132",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 20,
+   "score": 23,
    "ps": [
     "lexicon",
     "orbix"
@@ -281,7 +358,7 @@
    "url": "https://huggingface.co/papers/2612.16851",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 29,
+   "score": 31,
    "ps": [
     "lexicon"
    ]
@@ -292,7 +369,7 @@
    "url": "https://huggingface.co/papers/2612.17336",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 24,
+   "score": 26,
    "ps": [
     "lexicon",
     "orbix"
@@ -304,7 +381,7 @@
    "url": "https://huggingface.co/papers/2612.17246",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 86,
+   "score": 90,
    "ps": [
     "lexicon",
     "orbix"
@@ -316,7 +393,7 @@
    "url": "https://huggingface.co/papers/2612.17162",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 7,
+   "score": 8,
    "ps": [
     "lexicon",
     "orbix"
@@ -328,7 +405,7 @@
    "url": "https://huggingface.co/papers/2612.16918",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 36,
+   "score": 38,
    "ps": [
     "lexicon",
     "archive",
@@ -341,7 +418,7 @@
    "url": "https://huggingface.co/papers/2612.17181",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 128,
+   "score": 135,
    "ps": [
     "lexicon"
    ]
@@ -352,7 +429,7 @@
    "url": "https://huggingface.co/papers/2612.16496",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 4,
    "ps": [
     "lexicon"
    ]
@@ -363,7 +440,7 @@
    "url": "https://huggingface.co/papers/2612.17232",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 6,
    "ps": [
     "lexicon"
    ]
@@ -374,7 +451,7 @@
    "url": "https://huggingface.co/papers/2612.17335",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 27,
+   "score": 29,
    "ps": [
     "lexicon"
    ]
@@ -396,7 +473,7 @@
    "url": "https://huggingface.co/papers/2612.17345",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 15,
+   "score": 16,
    "ps": [
     "lexicon"
    ]
@@ -407,7 +484,7 @@
    "url": "https://huggingface.co/papers/2612.16424",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 20,
+   "score": 23,
    "ps": [
     "lexicon"
    ]
@@ -418,7 +495,7 @@
    "url": "https://huggingface.co/papers/2612.17119",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon",
     "meridian",
@@ -431,7 +508,7 @@
    "url": "https://huggingface.co/papers/2612.16984",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 31,
+   "score": 33,
    "ps": [
     "lexicon",
     "orbix"
@@ -455,7 +532,7 @@
    "url": "https://huggingface.co/papers/2612.17346",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 36,
+   "score": 40,
    "ps": [
     "lexicon",
     "archive",
@@ -468,7 +545,7 @@
    "url": "https://huggingface.co/papers/2612.16893",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 11,
+   "score": 12,
    "ps": [
     "lexicon"
    ]
@@ -479,7 +556,7 @@
    "url": "https://huggingface.co/papers/2612.17172",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 52,
+   "score": 96,
    "ps": [
     "lexicon",
     "orbix"
@@ -491,7 +568,7 @@
    "url": "https://huggingface.co/papers/2612.16310",
    "ts": 1796842800000,
    "src": "HF Papers",
-   "score": 21,
+   "score": 23,
    "ps": [
     "lexicon",
     "orbix"
@@ -503,7 +580,7 @@
    "url": "https://twitter.com/i/trending/2130681329087906197",
    "ts": 1796841830000,
    "src": "Hacker News",
-   "score": 1153,
+   "score": 1155,
    "ps": [
     "apex",
     "archive"
@@ -526,7 +603,7 @@
    "url": "https://news.ycombinator.com/item?id=50822944",
    "ts": 1796826213000,
    "src": "Hacker News",
-   "score": 847,
+   "score": 850,
    "ps": [
     "orbix"
    ]
@@ -537,7 +614,7 @@
    "url": "https://news.ycombinator.com/item?id=50820868",
    "ts": 1796812198000,
    "src": "Hacker News",
-   "score": 426,
+   "score": 428,
    "ps": [
     "orbix"
    ]
@@ -560,7 +637,7 @@
    "url": "https://huggingface.co/papers/2612.14114",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 3,
    "ps": [
     "lexicon"
    ]
@@ -571,7 +648,7 @@
    "url": "https://huggingface.co/papers/2609.38492",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon"
    ]
@@ -582,7 +659,7 @@
    "url": "https://huggingface.co/papers/2612.15277",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 5,
+   "score": 7,
    "ps": [
     "lexicon",
     "orbix"
@@ -594,7 +671,7 @@
    "url": "https://huggingface.co/papers/2612.15230",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 33,
+   "score": 37,
    "ps": [
     "lexicon",
     "orbix"
@@ -606,7 +683,7 @@
    "url": "https://huggingface.co/papers/2612.15466",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 5,
    "ps": [
     "lexicon"
    ]
@@ -617,7 +694,7 @@
    "url": "https://huggingface.co/papers/2612.15910",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 40,
+   "score": 43,
    "ps": [
     "lexicon"
    ]
@@ -640,7 +717,7 @@
    "url": "https://huggingface.co/papers/2612.15631",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 56,
+   "score": 69,
    "ps": [
     "lexicon",
     "archive",
@@ -653,7 +730,7 @@
    "url": "https://huggingface.co/papers/2612.14489",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 26,
+   "score": 28,
    "ps": [
     "lexicon",
     "orbix"
@@ -665,7 +742,7 @@
    "url": "https://huggingface.co/papers/2612.14777",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 93,
+   "score": 95,
    "ps": [
     "lexicon"
    ]
@@ -676,7 +753,7 @@
    "url": "https://huggingface.co/papers/2612.14377",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 31,
+   "score": 34,
    "ps": [
     "lexicon",
     "orbix"
@@ -688,7 +765,7 @@
    "url": "https://huggingface.co/papers/2612.15464",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 42,
+   "score": 45,
    "ps": [
     "lexicon"
    ]
@@ -699,7 +776,7 @@
    "url": "https://huggingface.co/papers/2612.15683",
    "ts": 1796756400000,
    "src": "HF Papers",
-   "score": 13,
+   "score": 16,
    "ps": [
     "lexicon"
    ]
@@ -754,7 +831,7 @@
    "url": "https://news.ycombinator.com/item?id=50808749",
    "ts": 1796739902000,
    "src": "Hacker News",
-   "score": 1158,
+   "score": 1162,
    "ps": [
     "orbix"
    ]
@@ -776,7 +853,7 @@
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "ts": 1796730209000,
    "src": "Hacker News",
-   "score": 511,
+   "score": 512,
    "ps": [
     "orbix"
    ]
@@ -787,7 +864,7 @@
    "url": "https://news.ycombinator.com/item?id=50805617",
    "ts": 1796717854000,
    "src": "Hacker News",
-   "score": 1548,
+   "score": 1550,
    "ps": [
     "orbix"
    ]
@@ -831,7 +908,7 @@
    "url": "https://huggingface.co/papers/2612.13194",
    "ts": 1796670000000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 6,
    "ps": [
     "lexicon"
    ]
@@ -842,7 +919,7 @@
    "url": "https://huggingface.co/papers/2612.07307",
    "ts": 1796670000000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 7,
    "ps": [
     "lexicon",
     "orbix"
@@ -854,7 +931,7 @@
    "url": "https://huggingface.co/papers/2612.13611",
    "ts": 1796670000000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 4,
    "ps": [
     "lexicon",
     "orbix"
@@ -866,7 +943,7 @@
    "url": "https://news.ycombinator.com/item?id=50797973",
    "ts": 1796665056000,
    "src": "Hacker News",
-   "score": 1029,
+   "score": 1031,
    "ps": [
     "orbix"
    ]
@@ -877,7 +954,7 @@
    "url": "https://news.ycombinator.com/item?id=50796504",
    "ts": 1796657946000,
    "src": "Hacker News",
-   "score": 507,
+   "score": 511,
    "ps": [
     "orbix"
    ]
@@ -944,7 +1021,7 @@
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "ts": 1796564171000,
    "src": "Hacker News",
-   "score": 1159,
+   "score": 1162,
    "ps": [
     "orbix"
    ]
@@ -977,7 +1054,7 @@
    "url": "https://huggingface.co/papers/2612.09618",
    "ts": 1796497200000,
    "src": "HF Papers",
-   "score": 14,
+   "score": 15,
    "ps": [
     "lexicon",
     "orbix"
@@ -1110,7 +1187,7 @@
    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
    "ts": 1796421684000,
    "src": "Hacker News",
-   "score": 246,
+   "score": 247,
    "ps": [
     "lexicon",
     "orbix"
@@ -1144,7 +1221,7 @@
    "url": "https://huggingface.co/papers/2612.09231",
    "ts": 1796410800000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -1156,7 +1233,7 @@
    "url": "https://huggingface.co/papers/2612.08451",
    "ts": 1796410800000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon",
     "orbix"
@@ -1240,6 +1317,17 @@
    ]
   },
   {
+   "id": "hn50744619",
+   "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+   "url": "https://github.com/hyscaler/HyScribe",
+   "ts": 1796300880000,
+   "src": "Hacker News",
+   "score": 94,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
    "id": "hn50744173",
    "title": "Chess Openings",
    "url": "https://chess-visualization.joshuadam.com/",
@@ -1269,96 +1357,6 @@
    "src": "Hacker News",
    "score": 477,
    "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50735572",
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "ts": 1796243334000,
-   "src": "Hacker News",
-   "score": 888,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.05288",
-   "title": "Perdura: The Model Decides, the Runtime Keeps State",
-   "url": "https://huggingface.co/papers/2612.05288",
-   "ts": 1796238000000,
-   "src": "HF Papers",
-   "score": 9,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50732125",
-   "title": "Gemini 4 Live and Gemini 4 Live Translate",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "ts": 1796231581000,
-   "src": "Hacker News",
-   "score": 134,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50731233",
-   "title": "SubQSavant: 4M Context Window LLM",
-   "url": "https://subq.ai/",
-   "ts": 1796228487000,
-   "src": "Hacker News",
-   "score": 66,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50730306",
-   "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-   "url": "https://pryzmera.com/",
-   "ts": 1796225235000,
-   "src": "Hacker News",
-   "score": 179,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50729254",
-   "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-   "url": "https://shahidhussain.com/projects/platen-reader/",
-   "ts": 1796220698000,
-   "src": "Hacker News",
-   "score": 52,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50718410",
-   "title": "Amazon releases its first open-weight model, Ergo",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "ts": 1796147577000,
-   "src": "Hacker News",
-   "score": 177,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50718402",
-   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-   "url": "https://www.aboutamazon.com/amazon-ergo",
-   "ts": 1796147550000,
-   "src": "Hacker News",
-   "score": 1839,
-   "ps": [
-    "meridian",
     "orbix"
    ]
   }
