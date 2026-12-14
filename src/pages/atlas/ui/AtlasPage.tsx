@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Navigate, useNavigate, useParams } from 'react-router-dom';
 import { useLocale } from '@/shared/i18n';
 import { useLoad } from '@/shared/lib/useLoad';
@@ -12,7 +12,7 @@ import { buildHarnessTrace, buildLearnTrace, indexEntries, useTraceRunner, SAMPL
 import { ArchMap, type ArchPoint, type HwData } from '@/widgets/arch-map';
 import { AtlasMatrix, EntryArticle } from '@/widgets/atlas-matrix';
 import { ModelCard } from '@/widgets/model-card';
-import { ModelPicker } from '@/widgets/model-picker';
+import { ModelPicker, QuickPick, rememberModel } from '@/widgets/model-picker';
 import { PromptBar } from '@/widgets/prompt-bar';
 import { LearnPanel } from '@/widgets/learn-panel';
 import { GpuStrip } from '@/widgets/gpu-strip';
@@ -31,6 +31,8 @@ export function AtlasPage() {
   const cw = useWidth();
   const [hw, setHw] = useState<HwData | null>(null);
   const [picker, setPicker] = useState(false);
+  const [quick, setQuick] = useState(false);
+  const quickClosed = useRef(0); // клик по названию модели при открытом списке закрывает его, а не открывает заново
   const [sheet, setSheet] = useState<'none' | 'blocks' | 'points' | 'model'>('none');
   const simple = true; // режим «Подробно» убран: пример запроса вынесен в отдельный пункт меню
   const [show, setShow] = useState({ list: false, model: false });
@@ -97,7 +99,7 @@ export function AtlasPage() {
     <div className={s.stage}>
       <ArchMap modelId={modelId} focus={S === 'incidents' ? 'incidents' : S === 'glossary' ? 'learn' : 'glossary'} points={points} pointsKey={pointsKey} selected={key ?? null} hitsKey={tr.hits.map(h => h.id).join(',')} zone={(browse ? hoverZone : null) || f.zone || null} zoneCounts={zoneCounts} supportKey={support.key}
         stepKey={cur?.key ?? null} stepN={tr.runId * 1000 + (tr.step ?? -1)} stepTitle={cur?.title} stepDone={cur?.done} stepColor={cur?.color}
-        insetL={dock ? sideW + 34 : asideW ? asideW + 34 : 16} insetR={leftW ? leftW + 34 : 16} insetT={narrow ? (browse ? 16 : tr.steps ? 150 : 124) : browse ? 70 : dock ? 46 : 190} insetB={narrow ? (learn ? 250 : 64) : browse ? 90 : dock ? (cw < 1320 ? 150 : 104) : 104} plain={simple} browse={browse} flat={browse} en={locale === 'en'} hwDock="bottom" hwHidden onPoint={go} onZone={onZone} onHw={setHw} onModelClick={() => (simple ? setShow(v => ({ ...v, model: !v.model })) : setPicker(true))} />
+        insetL={dock ? sideW + 34 : asideW ? asideW + 34 : 16} insetR={leftW ? leftW + 34 : 16} insetT={narrow ? (browse ? 16 : tr.steps ? 150 : 124) : browse ? 70 : dock ? 46 : 190} insetB={narrow ? (learn ? 250 : 64) : browse ? 90 : dock ? (cw < 1320 ? 150 : 104) : 104} plain={simple} browse={browse} flat={browse} en={locale === 'en'} hwDock="bottom" hwHidden onPoint={go} onZone={onZone} onHw={setHw} onModelClick={() => (simple ? (performance.now() - quickClosed.current > 350 && setQuick(true)) : setPicker(true))} />
       {!dock && !browse && <PromptBar onSubmit={onSubmit} steps={tr.steps} step={tr.step} open={tr.open} hits={tr.hits} hitLabel={id => { const e = entries.find(x => x.key === id); return e ? { label: pick(e.title).length > 26 ? pick(e.title).slice(0, 25) + '…' : pick(e.title), color: entryColor(e) } : null; }} onHit={go} onJump={tr.jump} onClear={tr.clearHits}
         showSamples={!narrow && cw >= 460} cardBottom={narrow ? 60 : timeOn ? 150 : 60} style={{ top: narrow ? 12 : 92, width: narrow ? 'calc(100% - 36px)' : `min(520px, calc(100% - ${2 * (Math.max(leftW, asideW) + 46)}px))` }} />}
       {list.loading && !list.data && <span className={s.status}>{t('Загружаю записи…', 'Loading entries…')}</span>}
@@ -149,7 +151,8 @@ export function AtlasPage() {
         </div>
       )}
       {narrow && learn && cur && <div className={s.sheet} style={{ bottom: 12 }}><LearnPanel steps={tr.steps!} step={tr.step!} onClose={tr.stop} /></div>}
-      {picker && <ModelPicker current={modelId} onPick={id => { f.setModel(id); setPicker(false); }} onClose={() => setPicker(false)} benches={benches.data} benchId={S === 'benchmarks' && key ? key : 'hle'} />}
+      {quick && !browse && !narrow && <QuickPick current={modelId} onPick={id => { rememberModel(modelId); rememberModel(id); f.setModel(id); setQuick(false); }} onClose={() => { quickClosed.current = performance.now(); setQuick(false); }} onAll={() => { setQuick(false); setPicker(true); }} onCard={() => { setQuick(false); setShow(v => ({ ...v, model: !v.model })); }} style={{ left: (dock ? sideW + 34 : 16) + (cw - (dock ? sideW + 34 : 16) - (leftW ? leftW + 34 : 16)) / 2, top: 150 }} />}
+      {picker && <ModelPicker current={modelId} onPick={id => { rememberModel(modelId); rememberModel(id); f.setModel(id); setPicker(false); }} onClose={() => setPicker(false)} benches={benches.data} benchId={S === 'benchmarks' && key ? key : 'hle'} />}
     </div>
   );
 }

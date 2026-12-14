@@ -259,8 +259,8 @@ export class ArchScene {
       c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.lineTo(e[0], e[1]); c.lineTo(d[0], d[1]); c.closePath();
       c.fillStyle = 'rgba(255,255,255,' + (isM ? (p.edge ? 0.16 : hidden ? 0.07 : 0.03) : 0.12) * dim + ')'; c.fill();
       { const tg = c.createLinearGradient(b[0], b[1], d[0], d[1]); tg.addColorStop(0, 'rgba(' + col + ',' + (isM ? (p.edge ? 0.12 : 0.035) : 0.16) * dim + ')'); tg.addColorStop(1, 'rgba(' + col + ',' + (isM ? 0.01 : 0.04) * dim + ')'); c.fillStyle = tg; c.fill(); }
-      c.strokeStyle = 'rgba(' + col + ',' + (isM && !p.edge ? 0.26 : 0.5) * dim * lineK + ')'; c.lineWidth = isM && !p.edge ? 0.7 : 0.9; c.stroke();
-      c.strokeStyle = 'rgba(255,255,255,' + 0.9 * dim * (1 - fk) + ')'; c.lineWidth = 1; c.beginPath(); c.moveTo(b[0], b[1]); c.lineTo(e[0], e[1]); c.stroke();
+      c.strokeStyle = 'rgba(' + col + ',' + 0.07 * dim * lineK + ')'; c.lineWidth = 0.6; c.stroke(); // край пластины едва намечен: плоскость читается по точкам и лёгкой заливке
+      
       const ux = b[0] - a[0], uy = b[1] - a[1], vx = d[0] - a[0], vy = d[1] - a[1], rb = Math.max(0.55, U * 0.0078 * a[2]) * (isM ? 0.95 : 1) * (1 + 1.1 * fk), N = p.N, hot = p.heat > 0.03, gl = p.glow > 0.03, base = (hidden && isM ? 0.6 : 1) * dim;
       for (let pass = 0; pass < 2; pass++) {
         c.beginPath();
@@ -303,7 +303,7 @@ export class ArchScene {
       const k = plateOnly ? { ribs: [], spine: [] } : this.casts[i], y = this.YI - i * 0.17, al = dim * (i ? Math.max(0.3, 0.8 - i * 0.2) : 1), fl = i === 0 && this._flash ? Math.max(0, 1 - (now - this._flash) / 900) : 0;
       const q = [prj(x0, y, -zs), prj(x1, y, -zs), prj(x1, y, zs), prj(x0, y, zs)];
       c.beginPath(); c.moveTo(q[0][0], q[0][1]); for (let n = 1; n < 4; n++) c.lineTo(q[n][0], q[n][1]); c.closePath();
-      c.fillStyle = 'rgba(255,255,255,' + 0.34 * al + ')'; c.fill(); c.fillStyle = 'rgba(217,70,239,' + 0.05 * al + ')'; c.fill(); c.strokeStyle = 'rgba(217,70,239,' + (0.4 + 0.4 * fl) * al + ')'; c.lineWidth = 0.7 + fl; c.stroke();
+      c.fillStyle = 'rgba(255,255,255,' + 0.34 * al + ')'; c.fill(); c.fillStyle = 'rgba(217,70,239,' + 0.05 * al + ')'; c.fill(); c.strokeStyle = 'rgba(217,70,239,' + (0.12 + 0.5 * fl) * al + ')'; c.lineWidth = 0.7 + fl; c.stroke();
       const rgb = i ? '84,96,160' : REQ;
       const trail = (P, e0, e1, strong) => {
         const n = P.length; if (!n) return;
