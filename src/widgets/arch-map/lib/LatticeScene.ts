@@ -211,7 +211,8 @@ export class ArchScene {
     // разворот в плоскую схему и обратно: по времени, с мягким входом и выходом
     const ft = pr.flat ? 1 : 0; if (this._fTo == null) { this._fTo = this._fFrom = this._fk = ft; this._fT0 = now; } else if (ft !== this._fTo) { this._fFrom = this._fk; this._fTo = ft; this._fT0 = now; }
     { const u = Math.min(1, (now - this._fT0) / 1700), e = u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; this._fk = this._fFrom + (this._fTo - this._fFrom) * e; }
-    const fk = this._fk, k3 = 1 - fk;
+    // в просмотре раздела схема не ложится в плоскость до конца: остаётся поворот, чтобы пластины читались объёмом
+    const fk = this._fk, k3 = 1 - fk * 0.62;
     const yaw = (0.4 + this.yawOff + Math.sin(t * 0.00013) * 0.035) * k3, tilt = (0.23 + this.pitchOff + Math.sin(t / 7000) * 0.012) * k3;
     const cy1 = Math.cos(yaw), sy1 = Math.sin(yaw), cx1 = Math.cos(tilt), sx1 = Math.sin(tilt);
     const born = Math.min(1, (now - this._born) / 1100), fan = 0.35 + 0.65 * (1 - Math.pow(1 - born, 3));
@@ -233,26 +234,37 @@ export class ArchScene {
 
     c.setTransform(1, 0, 0, 1, 0, 0); c.drawImage(this.bgC, 0, 0); c.setTransform(dpr, 0, 0, dpr, 0, 0);
     const zone = pr.zone, br = !!pr.browse, soft = br ? 0.42 + 0.58 * fk : 1, dimOf = (id) => (zone && ZONE[id] !== zone ? 0.32 : 1) * (br && !(zone && ZONE[id] === zone) ? soft : 1);
-    { const q = prj((B.model.x0 + B.model.x1) / 2, 0, 0), r = U * (this.sM * 1.5 + 0.5), g = c.createRadialGradient(q[0], q[1], 0, q[0], q[1], r); g.addColorStop(0, 'rgba(99,102,241,0.13)'); g.addColorStop(1, 'rgba(246,247,251,0)'); c.fillStyle = g; c.fillRect(q[0] - r, q[1] - r, 2 * r, 2 * r); }
+    { const q = prj((B.model.x0 + B.model.x1) / 2, 0, 0), r = U * (this.sM * 1.5 + 0.5), g = c.createRadialGradient(q[0], q[1], 0, q[0], q[1], r); g.addColorStop(0, 'rgba(99,102,241,0.24)'); g.addColorStop(0.5, 'rgba(129,140,248,0.09)'); g.addColorStop(1, 'rgba(246,247,251,0)'); c.fillStyle = g; c.fillRect(q[0] - r, q[1] - r, 2 * r, 2 * r); }
+
+    // объём: цветной ореол за каждым блоком и мягкая тень под ним
+    Object.values(B).forEach(bl => {
+      const rgb = COL[bl.g].join(','), dm = dimOf(bl.id), xm = (bl.x0 + bl.x1) / 2, isM = bl.id === 'model';
+      if (!isM) { const q = prj(xm, bl.y0, 0), r = U * (bl.smax * 1.25 + (bl.x1 - bl.x0) * 0.5 + 0.12), g = c.createRadialGradient(q[0], q[1], 0, q[0], q[1], r); g.addColorStop(0, 'rgba(' + rgb + ',' + 0.2 * dm + ')'); g.addColorStop(1, 'rgba(' + rgb + ',0)'); c.fillStyle = g; c.fillRect(q[0] - r, q[1] - r, 2 * r, 2 * r); }
+      const f = prj(xm, bl.y0 - bl.smax * 1.08, 0), l = prj(bl.x0, bl.y0 - bl.smax * 1.08, -bl.smax), rr = prj(bl.x1, bl.y0 - bl.smax * 1.08, bl.smax), rx = Math.max(14, Math.abs(rr[0] - l[0]) * 0.62), ry = Math.max(5, rx * 0.2 + U * 0.02);
+      c.save(); c.translate(f[0], f[1] + ry * 0.5); c.scale(1, ry / rx); const sg = c.createRadialGradient(0, 0, 0, 0, 0, rx); sg.addColorStop(0, 'rgba(' + rgb + ',' + 0.3 * dm + ')'); sg.addColorStop(0.55, 'rgba(' + rgb + ',' + 0.1 * dm + ')'); sg.addColorStop(1, 'rgba(' + rgb + ',0)'); c.fillStyle = sg; c.beginPath(); c.arc(0, 0, rx, 0, 6.2832); c.fill(); c.restore();
+    });
 
     this._casts(prj, U, now, (zone && zone !== 'd_quality' ? 0.4 : 1) * (br ? 0.6 + 0.4 * fk : 1), br);
 
     // пластины: дальние раньше ближних
     const ord = this._ord || (this._ord = []); ord.length = P.length; for (let i = 0; i < P.length; i++) { P[i]._d = prj(P[i].x, P[i].y0, 0)[3]; ord[i] = i; }
     ord.sort((a, b) => P[b]._d - P[a]._d);
-    const TAU = 6.2832, hidden = this.hid;
+    const TAU = 6.2832, hidden = this.hid, dN = P[ord[ord.length - 1]]._d, dF = P[ord[0]]._d, dR = Math.max(1, dF - dN);
+    // у модели дальние слои бледнее ближних: стопка читается в глубину, а не сплошным пятном
+    let mdN = 1e9, mdF = -1e9; B.model.ids.forEach(i => { const v = P[i]._d; if (v < mdN) mdN = v; if (v > mdF) mdF = v; }); const mdR = Math.max(1, mdF - mdN);
     for (let o = 0; o < ord.length; o++) {
       const p = P[ord[o]], s = p.s, a = prj(p.x, p.y0 - s, -s), b = prj(p.x, p.y0 + s, -s), d = prj(p.x, p.y0 - s, s), e = prj(p.x, p.y0 + s, s);
-      const col = (p.edge ? COL.edge : COL[p.g]).join(','), dim = dimOf(p.b), isM = p.b === 'model';
+      const col = (p.edge ? COL.edge : COL[p.g]).join(','), isM = p.b === 'model', near = 1 - (p._d - dN) / dR, mN = isM ? (p._d - mdN) / mdR : 0, dim = dimOf(p.b) * (isM ? 1 - 0.55 * mN : 0.8 + 0.2 * near);
       c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.lineTo(e[0], e[1]); c.lineTo(d[0], d[1]); c.closePath();
       c.fillStyle = 'rgba(255,255,255,' + (isM ? (p.edge ? 0.16 : hidden ? 0.07 : 0.03) : 0.12) * dim + ')'; c.fill();
-      c.strokeStyle = 'rgba(' + col + ',' + (isM && !p.edge ? 0.2 : 0.32) * dim + ')'; c.lineWidth = 0.7; c.stroke();
+      { const tg = c.createLinearGradient(b[0], b[1], d[0], d[1]); tg.addColorStop(0, 'rgba(' + col + ',' + (isM ? (p.edge ? 0.12 : 0.035) : 0.16) * dim + ')'); tg.addColorStop(1, 'rgba(' + col + ',' + (isM ? 0.01 : 0.04) * dim + ')'); c.fillStyle = tg; c.fill(); }
+      c.strokeStyle = 'rgba(' + col + ',' + (isM && !p.edge ? 0.26 : 0.5) * dim + ')'; c.lineWidth = isM && !p.edge ? 0.7 : 0.9; c.stroke();
       c.strokeStyle = 'rgba(255,255,255,' + 0.9 * dim + ')'; c.lineWidth = 1; c.beginPath(); c.moveTo(b[0], b[1]); c.lineTo(e[0], e[1]); c.stroke();
-      const ux = b[0] - a[0], uy = b[1] - a[1], vx = d[0] - a[0], vy = d[1] - a[1], rb = Math.max(0.55, U * 0.0078 * a[2]) * (isM ? 0.95 : 1) * (1 + 1.1 * fk), N = p.N, hot = p.heat > 0.03, gl = p.glow > 0.03, base = (hidden && isM ? 0.6 : 1) * dim;
+      const ux = b[0] - a[0], uy = b[1] - a[1], vx = d[0] - a[0], vy = d[1] - a[1], rb = Math.max(0.55, U * 0.0078 * a[2]) * (isM ? 0.95 : 1) * (1 + 0.22 * fk), N = p.N, hot = p.heat > 0.03, gl = p.glow > 0.03, base = (hidden && isM ? 0.6 : 1) * dim;
       for (let pass = 0; pass < 2; pass++) {
         c.beginPath();
         for (let q = 0; q < N; q++) { const r = p.r[q]; if (r < 0 || (r < 0.5) !== (pass === 0)) continue; if (hot && p.lit[q] && p.heat > 0.6) continue; const x = a[0] + ux * p.u[q] + vx * p.v[q], y = a[1] + uy * p.u[q] + vy * p.v[q], rr = rb * (0.7 + 0.5 * r); if (rr < 0.95) c.rect(x - rr, y - rr, 2 * rr, 2 * rr); else { c.moveTo(x + rr, y); c.arc(x, y, rr, 0, TAU); } }
-        c.fillStyle = 'rgba(' + col + ',' + (pass ? (isM ? 0.8 : 0.7) : (isM ? 0.42 : 0.34)) * base + ')'; c.fill();
+        c.fillStyle = 'rgba(' + col + ',' + (pass ? (isM ? 0.95 : 0.95) : (isM ? 0.55 : 0.55)) * base + ')'; c.fill();
       }
       if (gl || hot) {
         const draw = (rgb, al, k) => { c.beginPath(); for (let q = 0; q < N; q++) { if (!p.lit[q]) continue; const x = a[0] + ux * p.u[q] + vx * p.v[q], y = a[1] + uy * p.u[q] + vy * p.v[q], rr = rb * k * (1 + 0.3 * p.r[q]); c.moveTo(x + rr, y); c.arc(x, y, rr, 0, TAU); } c.fillStyle = 'rgba(' + rgb + ',' + al * dim + ')'; c.fill(); };
@@ -271,7 +283,7 @@ export class ArchScene {
       const k = plateOnly ? { ribs: [], spine: [] } : this.casts[i], y = this.YI - i * 0.17, al = dim * (i ? Math.max(0.3, 0.8 - i * 0.2) : 1), fl = i === 0 && this._flash ? Math.max(0, 1 - (now - this._flash) / 900) : 0;
       const q = [prj(x0, y, -zs), prj(x1, y, -zs), prj(x1, y, zs), prj(x0, y, zs)];
       c.beginPath(); c.moveTo(q[0][0], q[0][1]); for (let n = 1; n < 4; n++) c.lineTo(q[n][0], q[n][1]); c.closePath();
-      c.fillStyle = 'rgba(255,255,255,' + 0.34 * al + ')'; c.fill(); c.strokeStyle = 'rgba(217,70,239,' + (0.22 + 0.5 * fl) * al + ')'; c.lineWidth = 0.7 + fl; c.stroke();
+      c.fillStyle = 'rgba(255,255,255,' + 0.34 * al + ')'; c.fill(); c.fillStyle = 'rgba(217,70,239,' + 0.05 * al + ')'; c.fill(); c.strokeStyle = 'rgba(217,70,239,' + (0.4 + 0.4 * fl) * al + ')'; c.lineWidth = 0.7 + fl; c.stroke();
       const rgb = i ? '84,96,160' : REQ;
       const trail = (P, e0, e1, strong) => {
         const n = P.length; if (!n) return;
@@ -316,7 +328,7 @@ export class ArchScene {
     L('gi', [mc(g), -g.s, -g.s], 0, 20, 'center'); L('go', [mc(o), -o.s, -o.s], 0, 20, 'center');
     L('ctx', [mc(x), x.s, x.s], 0, -16, 'center'); 
     L('mem', [me.x0, me.y0, -me.s], -14, 0, 'right'); L('perm', [pe.x0, pe.y0, -pe.s], -12, 0, 'right'); L('tools', [tl.x1, tl.y0, tl.s], 16, 6, 'left');
-    if (br) { this._mlab = null; if (fl) put(prj(mc(m), m.smax, 0), 0, -16, 'model', INK.core, 'center', 13.5, dimOf('model') * 0.86, false); if (fl || hz === 'd_quality' || zone === 'd_quality') put(prj(-this.Xh, this.YI, -Math.max(0.6, this.sM * 0.95)), -2, 17, 'obs', INK.quality, 'left', 13.5, 1, false); return; }
+    if (br) { this._mlab = null; if (fl) put(prj(mc(m), m.smax, m.smax), 0, -18, 'model', INK.core, 'center', 13.5, dimOf('model') * 0.86, false); if (fl || hz === 'd_quality' || zone === 'd_quality') put(prj(-this.Xh, this.YI, -Math.max(0.6, this.sM * 0.95)), -2, 17, 'obs', INK.quality, 'left', 13.5, 1, false); return; }
     { const q = prj(mc(m), m.smax, m.smax), A = this.A, nf = (v) => Number(v).toLocaleString(li ? 'en-US' : 'ru-RU'), u = this.unit;
       { const mm = this.M.byModel[this.mid], nm = (mm ? (String(mm.ver).toLowerCase().indexOf(String(mm.famName).toLowerCase()) === 0 ? mm.ver : mm.name) : TXT.model[li]) + '  ▾', on = act.model || this.state.hover === 'm:model'; c.font = (on ? '700 ' : '600 ') + '17px Geist, system-ui, sans-serif'; const w = c.measureText(nm).width; this._mlab = { x: q[0] - w / 2 - 8, y: q[1] - 66, w: w + 16, h: 46 };
         c.textAlign = 'center'; c.textBaseline = 'middle'; c.globalAlpha = dimOf('model') * (on ? 1 : 0.9); c.lineWidth = 4; c.strokeStyle = 'rgba(246,247,251,0.9)'; c.strokeText(nm, q[0], q[1] - 52); c.fillStyle = INK.core; c.fillText(nm, q[0], q[1] - 52); c.globalAlpha = 1; }
