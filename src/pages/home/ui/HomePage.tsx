@@ -7,6 +7,7 @@ import { ShardAssembly } from '@/shared/ui/ShardAssembly';
 import { Icon, type IconName } from '@/shared/ui/icons';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
 import { ProductCards, DirectionCards, TotalsRow } from '@/widgets/products';
+import { TeamCards } from '@/widgets/team';
 import x from '@/shared/ui/studio.module.css';
 
 const d = (s: number) => ({ ['--d' as string]: `${s}s` });
@@ -106,7 +107,8 @@ export function HomePage() {
           </Link>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
             <h2 className={x.big} data-reveal="">{t('Команда', 'Team')}</h2>
-            <p className={x.lead} data-reveal="">{t('Небольшая команда: продукт, дизайн и инженерия. Основатель — Қанат Базаралы, прикладной ИИ и руководство продуктом.', 'A small team across product, design and engineering, led by founder Kanat Bazaraly: applied AI engineering and product leadership.')}</p>
+            <p className={x.lead} data-reveal="">{t('Инженеры прикладного ИИ. Основатель — Қанат Базаралы.', 'Applied AI engineers, led by founder Kanat Bazaraly.')}</p>
+            <TeamCards />
             <div className={x.row}>
               <Link to={ROUTES.kanat} className={x.btn}>{t('Профиль и резюме', 'Profile & CV')} <span className={x.arr}>→</span></Link>
               <Link to={ROUTES.about} className={x.btnLine}>{t('О студии', 'About')}</Link>
