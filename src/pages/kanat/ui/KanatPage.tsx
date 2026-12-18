@@ -5,6 +5,7 @@ import { ROUTES } from '@/shared/config/routes';
 import { useReveal } from '@/shared/ui/DotField';
 import { ShardAssembly } from '@/shared/ui/ShardAssembly';
 import { LINKEDIN, TELEGRAM, StudioFooter } from '@/widgets/lab';
+import { TeamCards } from '@/widgets/team';
 import x from '@/shared/ui/studio.module.css';
 import c from './cv.module.css';
 
@@ -79,6 +80,11 @@ export function KanatPage() {
           <section className={c.sec}>
             <h2 className={c.h}>{t('Образование и награды', 'Education & recognition')}</h2>
             {edu.map(([y, d]) => row([y, d, '']))}
+          </section>
+
+          <section className={c.sec}>
+            <h2 className={c.h}>{t('Команда', 'Team')}</h2>
+            <div style={{ paddingTop: 26, maxWidth: 760 }}><TeamCards /></div>
           </section>
 
           <div className={c.three}>
