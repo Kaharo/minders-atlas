@@ -1,14 +1,124 @@
 {
  "month": "2026-12",
- "updated": "2026-12-19T09:53:54.576Z",
+ "updated": "2026-12-20T09:57:27.746Z",
  "items": [
+  {
+   "id": "hn50972351",
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "ts": 1797729746000,
+   "src": "Hacker News",
+   "score": 83,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hn50972208",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "ts": 1797728355000,
+   "src": "Hacker News",
+   "score": 261,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50969502",
+   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+   "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "ts": 1797710692000,
+   "src": "Hacker News",
+   "score": 65,
+   "ps": [
+    "meridian"
+   ]
+  },
+  {
+   "id": "hn50968353",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "ts": 1797704970000,
+   "src": "Hacker News",
+   "score": 1467,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hn50967977",
+   "title": "Brilliant computer chip Diné weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "ts": 1797703086000,
+   "src": "Hacker News",
+   "score": 166,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50967147",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "ts": 1797699496000,
+   "src": "Hacker News",
+   "score": 104,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50966878",
+   "title": "Why Anthropic is in panic now",
+   "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+   "ts": 1797698371000,
+   "src": "Hacker News",
+   "score": 52,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50966500",
+   "title": "Linux in the Land of LLMs [video]",
+   "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+   "ts": 1797696512000,
+   "src": "Hacker News",
+   "score": 80,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50965083",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "ts": 1797689184000,
+   "src": "Hacker News",
+   "score": 2427,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50964854",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "ts": 1797687562000,
+   "src": "Hacker News",
+   "score": 334,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn50961743",
    "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
    "url": "https://opendingo.com/research/2026-11-popular-websites",
    "ts": 1797657430000,
    "src": "Hacker News",
-   "score": 259,
+   "score": 368,
    "ps": [
     "orbix"
    ]
@@ -19,9 +129,20 @@
    "url": "https://news.ycombinator.com/item?id=50960937",
    "ts": 1797649638000,
    "src": "Hacker News",
-   "score": 231,
+   "score": 414,
    "ps": [
     "orbix"
+   ]
+  },
+  {
+   "id": "hn50960304",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "ts": 1797644719000,
+   "src": "Hacker News",
+   "score": 783,
+   "ps": [
+    "lexicon"
    ]
   },
   {
@@ -30,7 +151,7 @@
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "ts": 1797635844000,
    "src": "Hacker News",
-   "score": 466,
+   "score": 572,
    "ps": [
     "orbix"
    ]
@@ -41,7 +162,7 @@
    "url": "https://github.com/emberian/swarmholler",
    "ts": 1797617076000,
    "src": "Hacker News",
-   "score": 296,
+   "score": 360,
    "ps": [
     "archive",
     "lexicon"
@@ -53,7 +174,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "ts": 1797611592000,
    "src": "Hacker News",
-   "score": 693,
+   "score": 818,
    "ps": [
     "orbix"
    ]
@@ -64,7 +185,7 @@
    "url": "https://news.ycombinator.com/item?id=50953555",
    "ts": 1797611464000,
    "src": "Hacker News",
-   "score": 82,
+   "score": 96,
    "ps": [
     "orbix"
    ]
@@ -75,7 +196,7 @@
    "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
    "ts": 1797611086000,
    "src": "Hacker News",
-   "score": 89,
+   "score": 92,
    "ps": [
     "orbix"
    ]
@@ -86,7 +207,7 @@
    "url": "https://github.com/anthropics/rattle",
    "ts": 1797610501000,
    "src": "Hacker News",
-   "score": 662,
+   "score": 804,
    "ps": [
     "archive"
    ]
@@ -97,7 +218,7 @@
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "ts": 1797609879000,
    "src": "Hacker News",
-   "score": 440,
+   "score": 477,
    "ps": [
     "orbix"
    ]
@@ -108,7 +229,7 @@
    "url": "https://news.ycombinator.com/item?id=50950472",
    "ts": 1797596718000,
    "src": "Hacker News",
-   "score": 348,
+   "score": 375,
    "ps": [
     "orbix"
    ]
@@ -130,7 +251,18 @@
    "url": "https://github.com/web-casa/divemakeup",
    "ts": 1797571804000,
    "src": "Hacker News",
-   "score": 289,
+   "score": 298,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50945868",
+   "title": "FLAME: Modified LAME MP3 encoder",
+   "url": "https://github.com/marcoarment/flame",
+   "ts": 1797558465000,
+   "src": "Hacker News",
+   "score": 192,
    "ps": [
     "orbix"
    ]
@@ -141,7 +273,7 @@
    "url": "https://whiteboard.build/",
    "ts": 1797536130000,
    "src": "Hacker News",
-   "score": 62,
+   "score": 67,
    "ps": [
     "orbix"
    ]
@@ -163,7 +295,7 @@
    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
    "ts": 1797525943000,
    "src": "Hacker News",
-   "score": 458,
+   "score": 460,
    "ps": [
     "orbix"
    ]
@@ -185,7 +317,7 @@
    "url": "https://news.ycombinator.com/item?id=50936177",
    "ts": 1797517481000,
    "src": "Hacker News",
-   "score": 767,
+   "score": 774,
    "ps": [
     "orbix"
    ]
@@ -196,7 +328,7 @@
    "url": "https://huggingface.co/papers/2612.29449",
    "ts": 1797515999000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -208,7 +340,7 @@
    "url": "https://huggingface.co/papers/2612.29446",
    "ts": 1797515997000,
    "src": "HF Papers",
-   "score": 6,
+   "score": 7,
    "ps": [
     "lexicon",
     "orbix"
@@ -220,7 +352,7 @@
    "url": "https://huggingface.co/papers/2612.29437",
    "ts": 1797515975000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon"
    ]
@@ -231,7 +363,7 @@
    "url": "https://huggingface.co/papers/2612.29408",
    "ts": 1797515689000,
    "src": "HF Papers",
-   "score": 42,
+   "score": 47,
    "ps": [
     "lexicon",
     "orbix"
@@ -243,7 +375,7 @@
    "url": "https://huggingface.co/papers/2612.29393",
    "ts": 1797515460000,
    "src": "HF Papers",
-   "score": 7,
+   "score": 9,
    "ps": [
     "lexicon"
    ]
@@ -265,7 +397,7 @@
    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "ts": 1797514846000,
    "src": "Hacker News",
-   "score": 172,
+   "score": 182,
    "ps": [
     "meridian"
    ]
@@ -299,7 +431,7 @@
    "url": "https://huggingface.co/papers/2612.29253",
    "ts": 1797511934000,
    "src": "HF Papers",
-   "score": 9,
+   "score": 10,
    "ps": [
     "lexicon"
    ]
@@ -310,7 +442,7 @@
    "url": "https://huggingface.co/papers/2612.29238",
    "ts": 1797511422000,
    "src": "HF Papers",
-   "score": 56,
+   "score": 58,
    "ps": [
     "lexicon"
    ]
@@ -321,7 +453,7 @@
    "url": "https://huggingface.co/papers/2612.29160",
    "ts": 1797509295000,
    "src": "HF Papers",
-   "score": 63,
+   "score": 67,
    "ps": [
     "lexicon",
     "orbix"
@@ -333,7 +465,7 @@
    "url": "https://huggingface.co/papers/2612.29132",
    "ts": 1797508597000,
    "src": "HF Papers",
-   "score": 48,
+   "score": 51,
    "ps": [
     "lexicon"
    ]
@@ -344,7 +476,7 @@
    "url": "https://huggingface.co/papers/2612.29130",
    "ts": 1797508437000,
    "src": "HF Papers",
-   "score": 19,
+   "score": 23,
    "ps": [
     "lexicon"
    ]
@@ -355,7 +487,7 @@
    "url": "https://huggingface.co/papers/2612.29072",
    "ts": 1797506797000,
    "src": "HF Papers",
-   "score": 41,
+   "score": 47,
    "ps": [
     "lexicon",
     "orbix"
@@ -367,7 +499,7 @@
    "url": "https://huggingface.co/papers/2612.29037",
    "ts": 1797505903000,
    "src": "HF Papers",
-   "score": 18,
+   "score": 19,
    "ps": [
     "lexicon"
    ]
@@ -378,7 +510,7 @@
    "url": "https://huggingface.co/papers/2612.29005",
    "ts": 1797505108000,
    "src": "HF Papers",
-   "score": 41,
+   "score": 42,
    "ps": [
     "lexicon",
     "orbix"
@@ -390,7 +522,7 @@
    "url": "https://huggingface.co/papers/2612.28983",
    "ts": 1797504762000,
    "src": "HF Papers",
-   "score": 13,
+   "score": 14,
    "ps": [
     "lexicon",
     "orbix"
@@ -425,7 +557,7 @@
    "url": "https://huggingface.co/papers/2612.28817",
    "ts": 1797500456000,
    "src": "HF Papers",
-   "score": 74,
+   "score": 83,
    "ps": [
     "lexicon",
     "gaya"
@@ -437,10 +569,21 @@
    "url": "https://huggingface.co/papers/2612.28814",
    "ts": 1797500418000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 4,
    "ps": [
     "lexicon",
     "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50932803",
+   "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+   "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+   "ts": 1797496925000,
+   "src": "Hacker News",
+   "score": 43,
+   "ps": [
     "orbix"
    ]
   },
@@ -462,7 +605,7 @@
    "url": "https://huggingface.co/papers/2612.28528",
    "ts": 1797492246000,
    "src": "HF Papers",
-   "score": 5,
+   "score": 7,
    "ps": [
     "lexicon",
     "orbix"
@@ -474,7 +617,7 @@
    "url": "https://huggingface.co/papers/2612.28290",
    "ts": 1797483175000,
    "src": "HF Papers",
-   "score": 9,
+   "score": 12,
    "ps": [
     "lexicon",
     "apex",
@@ -487,7 +630,7 @@
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "ts": 1797481249000,
    "src": "Hacker News",
-   "score": 330,
+   "score": 336,
    "ps": [
     "orbix"
    ]
@@ -522,7 +665,7 @@
    "url": "https://huggingface.co/papers/2612.28106",
    "ts": 1797475236000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 4,
    "ps": [
     "lexicon",
     "meridian"
@@ -557,7 +700,7 @@
    "url": "https://wisdomtable.ai/",
    "ts": 1797462145000,
    "src": "Hacker News",
-   "score": 504,
+   "score": 509,
    "ps": [
     "orbix"
    ]
@@ -602,7 +745,7 @@
    "url": "https://huggingface.co/papers/2612.29142",
    "ts": 1797447600000,
    "src": "HF Papers",
-   "score": 16,
+   "score": 17,
    "ps": [
     "lexicon"
    ]
@@ -613,7 +756,7 @@
    "url": "https://huggingface.co/papers/2612.29367",
    "ts": 1797447600000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 5,
    "ps": [
     "lexicon",
     "apex",
@@ -626,7 +769,7 @@
    "url": "https://huggingface.co/papers/2612.29445",
    "ts": 1797447600000,
    "src": "HF Papers",
-   "score": 10,
+   "score": 11,
    "ps": [
     "lexicon"
    ]
@@ -648,7 +791,7 @@
    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
    "ts": 1797442150000,
    "src": "Hacker News",
-   "score": 138,
+   "score": 140,
    "ps": [
     "orbix"
    ]
@@ -659,7 +802,7 @@
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "ts": 1797438197000,
    "src": "Hacker News",
-   "score": 629,
+   "score": 630,
    "ps": [
     "lexicon"
    ]
@@ -693,7 +836,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "ts": 1797437008000,
    "src": "Hacker News",
-   "score": 742,
+   "score": 743,
    "ps": [
     "orbix"
    ]
@@ -704,7 +847,7 @@
    "url": "https://github.com/saadkamal/opensky",
    "ts": 1797434346000,
    "src": "Hacker News",
-   "score": 607,
+   "score": 610,
    "ps": [
     "orbix"
    ]
@@ -782,7 +925,7 @@
    "url": "https://huggingface.co/papers/2612.26210",
    "ts": 1797395133000,
    "src": "HF Papers",
-   "score": 20,
+   "score": 21,
    "ps": [
     "lexicon"
    ]
@@ -815,7 +958,7 @@
    "url": "https://openintelligence.foundation/protect-open-models/",
    "ts": 1797381417000,
    "src": "Hacker News",
-   "score": 1238,
+   "score": 1241,
    "ps": [
     "apex",
     "orbix"
@@ -827,7 +970,7 @@
    "url": "https://huggingface.co/papers/2612.25928",
    "ts": 1797380665000,
    "src": "HF Papers",
-   "score": 17,
+   "score": 19,
    "ps": [
     "lexicon",
     "orbix"
@@ -873,7 +1016,7 @@
    "url": "https://blog.comma.ai/openpilot1.0/",
    "ts": 1797362076000,
    "src": "Hacker News",
-   "score": 1128,
+   "score": 1132,
    "ps": [
     "orbix"
    ]
@@ -1107,7 +1250,7 @@
    "url": "https://arxiv.org/abs/2612.19018",
    "ts": 1797349466000,
    "src": "Hacker News",
-   "score": 57,
+   "score": 58,
    "ps": [
     "orbix"
    ]
@@ -1118,7 +1261,7 @@
    "url": "https://news.ycombinator.com/item?id=50906074",
    "ts": 1797348374000,
    "src": "Hacker News",
-   "score": 679,
+   "score": 682,
    "ps": [
     "orbix"
    ]
@@ -1151,7 +1294,7 @@
    "url": "https://news.ycombinator.com/item?id=50905886",
    "ts": 1797347439000,
    "src": "Hacker News",
-   "score": 130,
+   "score": 131,
    "ps": [
     "orbix"
    ]
@@ -1251,7 +1394,7 @@
    "url": "https://openai.com/index/meet-skydive/",
    "ts": 1797274964000,
    "src": "Hacker News",
-   "score": 1699,
+   "score": 1702,
    "ps": [
     "orbix"
    ]
@@ -1509,7 +1652,7 @@
    "url": "https://huggingface.co/papers/2612.23707",
    "ts": 1797274800000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 1,
    "ps": [
     "lexicon"
    ]
@@ -1520,7 +1663,7 @@
    "url": "https://huggingface.co/papers/2612.25628",
    "ts": 1797274800000,
    "src": "HF Papers",
-   "score": 41,
+   "score": 52,
    "ps": [
     "lexicon",
     "orbix"
@@ -1554,7 +1697,7 @@
    "url": "https://gemini.google/overview/agent/",
    "ts": 1797268351000,
    "src": "Hacker News",
-   "score": 635,
+   "score": 636,
    "ps": [
     "orbix"
    ]
@@ -1587,7 +1730,7 @@
    "url": "https://news.ycombinator.com/item?id=50890747",
    "ts": 1797259812000,
    "src": "Hacker News",
-   "score": 688,
+   "score": 689,
    "ps": [
     "meridian"
    ]
@@ -1598,7 +1741,7 @@
    "url": "https://huggingface.co/papers/2612.22924",
    "ts": 1797256540000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 3,
    "ps": [
     "lexicon"
    ]
@@ -1913,7 +2056,7 @@
    "url": "https://huggingface.co/papers/2612.23279",
    "ts": 1797188400000,
    "src": "HF Papers",
-   "score": 342,
+   "score": 80,
    "ps": [
     "archive",
     "lexicon",
@@ -1939,7 +2082,7 @@
    "url": "https://huggingface.co/papers/2612.22854",
    "ts": 1797188400000,
    "src": "HF Papers",
-   "score": 19,
+   "score": 20,
    "ps": [
     "lexicon",
     "orbix"
@@ -1963,7 +2106,7 @@
    "url": "https://www.air.security/blog-posts/ai-hulud",
    "ts": 1797187669000,
    "src": "Hacker News",
-   "score": 108,
+   "score": 109,
    "ps": [
     "orbix"
    ]
@@ -2007,7 +2150,7 @@
    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
    "ts": 1797111337000,
    "src": "Hacker News",
-   "score": 124,
+   "score": 125,
    "ps": [
     "lexicon"
    ]
@@ -2018,7 +2161,7 @@
    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
    "ts": 1797110318000,
    "src": "Hacker News",
-   "score": 705,
+   "score": 706,
    "ps": [
     "orbix"
    ]
