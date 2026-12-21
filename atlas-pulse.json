@@ -1,15 +1,180 @@
 {
- "updated": "2026-12-20T09:57:27.746Z",
+ "updated": "2026-12-21T11:35:30.757Z",
  "days": 14,
  "personas": {},
  "items": [
+  {
+   "id": "hn50988103",
+   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "ts": 1797845554000,
+   "src": "Hacker News",
+   "score": 235,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50984921",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "ts": 1797822548000,
+   "src": "Hacker News",
+   "score": 278,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hn50984133",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "ts": 1797817519000,
+   "src": "Hacker News",
+   "score": 184,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50984048",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "ts": 1797816652000,
+   "src": "Hacker News",
+   "score": 551,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50983734",
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "ts": 1797814208000,
+   "src": "Hacker News",
+   "score": 524,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50983657",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "ts": 1797813677000,
+   "src": "Hacker News",
+   "score": 567,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50983558",
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "ts": 1797813004000,
+   "src": "Hacker News",
+   "score": 104,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50983207",
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "ts": 1797810636000,
+   "src": "Hacker News",
+   "score": 1440,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50982847",
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "ts": 1797807607000,
+   "src": "Hacker News",
+   "score": 360,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50980867",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "ts": 1797796325000,
+   "src": "Hacker News",
+   "score": 790,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50980473",
+   "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+   "ts": 1797794061000,
+   "src": "Hacker News",
+   "score": 42,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50977135",
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "ts": 1797775958000,
+   "src": "Hacker News",
+   "score": 175,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50976255",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "ts": 1797770243000,
+   "src": "Hacker News",
+   "score": 1575,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50975635",
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "ts": 1797765195000,
+   "src": "Hacker News",
+   "score": 744,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50975131",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "ts": 1797760206000,
+   "src": "Hacker News",
+   "score": 464,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn50972351",
    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
    "ts": 1797729746000,
    "src": "Hacker News",
-   "score": 83,
+   "score": 86,
    "ps": [
     "lexicon"
    ]
@@ -20,7 +185,7 @@
    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
    "ts": 1797728355000,
    "src": "Hacker News",
-   "score": 261,
+   "score": 380,
    "ps": [
     "orbix"
    ]
@@ -31,7 +196,7 @@
    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
    "ts": 1797710692000,
    "src": "Hacker News",
-   "score": 65,
+   "score": 75,
    "ps": [
     "meridian"
    ]
@@ -42,7 +207,7 @@
    "url": "https://news.ycombinator.com/item?id=50968353",
    "ts": 1797704970000,
    "src": "Hacker News",
-   "score": 1467,
+   "score": 1857,
    "ps": [
     "lexicon"
    ]
@@ -53,7 +218,7 @@
    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
    "ts": 1797703086000,
    "src": "Hacker News",
-   "score": 166,
+   "score": 188,
    "ps": [
     "orbix"
    ]
@@ -64,7 +229,7 @@
    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
    "ts": 1797699496000,
    "src": "Hacker News",
-   "score": 104,
+   "score": 114,
    "ps": [
     "orbix"
    ]
@@ -75,7 +240,7 @@
    "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
    "ts": 1797698371000,
    "src": "Hacker News",
-   "score": 52,
+   "score": 54,
    "ps": [
     "orbix"
    ]
@@ -86,7 +251,7 @@
    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
    "ts": 1797696512000,
    "src": "Hacker News",
-   "score": 80,
+   "score": 96,
    "ps": [
     "orbix"
    ]
@@ -97,7 +262,7 @@
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
    "ts": 1797689184000,
    "src": "Hacker News",
-   "score": 2427,
+   "score": 2899,
    "ps": [
     "orbix"
    ]
@@ -108,42 +273,9 @@
    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
    "ts": 1797687562000,
    "src": "Hacker News",
-   "score": 334,
+   "score": 349,
    "ps": [
     "orbix"
-   ]
-  },
-  {
-   "id": "hn50961743",
-   "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-   "url": "https://opendingo.com/research/2026-11-popular-websites",
-   "ts": 1797657430000,
-   "src": "Hacker News",
-   "score": 368,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50960937",
-   "title": "Ask HN: How can one help improve open models?",
-   "url": "https://news.ycombinator.com/item?id=50960937",
-   "ts": 1797649638000,
-   "src": "Hacker News",
-   "score": 414,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50960304",
-   "title": "Expanding our safeguards on AI research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "ts": 1797644719000,
-   "src": "Hacker News",
-   "score": 783,
-   "ps": [
-    "lexicon"
    ]
   },
   {
@@ -152,21 +284,9 @@
    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "ts": 1797635844000,
    "src": "Hacker News",
-   "score": 572,
+   "score": 582,
    "ps": [
     "orbix"
-   ]
-  },
-  {
-   "id": "hn50954980",
-   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-   "url": "https://github.com/emberian/swarmholler",
-   "ts": 1797617076000,
-   "src": "Hacker News",
-   "score": 360,
-   "ps": [
-    "archive",
-    "lexicon"
    ]
   },
   {
@@ -175,7 +295,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "ts": 1797611592000,
    "src": "Hacker News",
-   "score": 818,
+   "score": 827,
    "ps": [
     "orbix"
    ]
@@ -186,7 +306,7 @@
    "url": "https://news.ycombinator.com/item?id=50953555",
    "ts": 1797611464000,
    "src": "Hacker News",
-   "score": 96,
+   "score": 100,
    "ps": [
     "orbix"
    ]
@@ -208,7 +328,7 @@
    "url": "https://github.com/anthropics/rattle",
    "ts": 1797610501000,
    "src": "Hacker News",
-   "score": 804,
+   "score": 811,
    "ps": [
     "archive"
    ]
@@ -219,7 +339,18 @@
    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
    "ts": 1797609879000,
    "src": "Hacker News",
-   "score": 477,
+   "score": 480,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn50952125",
+   "title": "Show HN: Which way should your coffee lid hole point?",
+   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+   "ts": 1797604905000,
+   "src": "Hacker News",
+   "score": 73,
    "ps": [
     "orbix"
    ]
@@ -230,7 +361,7 @@
    "url": "https://news.ycombinator.com/item?id=50950472",
    "ts": 1797596718000,
    "src": "Hacker News",
-   "score": 375,
+   "score": 384,
    "ps": [
     "orbix"
    ]
@@ -241,7 +372,7 @@
    "url": "https://github.com/web-casa/divemakeup",
    "ts": 1797571804000,
    "src": "Hacker News",
-   "score": 298,
+   "score": 301,
    "ps": [
     "orbix"
    ]
@@ -252,7 +383,7 @@
    "url": "https://github.com/marcoarment/flame",
    "ts": 1797558465000,
    "src": "Hacker News",
-   "score": 192,
+   "score": 249,
    "ps": [
     "orbix"
    ]
@@ -263,8 +394,160 @@
    "url": "https://whiteboard.build/",
    "ts": 1797536130000,
    "src": "Hacker News",
-   "score": 67,
+   "score": 68,
    "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.30317",
+   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+   "url": "https://huggingface.co/papers/2612.30317",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.30467",
+   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+   "url": "https://huggingface.co/papers/2612.30467",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.30946",
+   "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+   "url": "https://huggingface.co/papers/2612.30946",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.30465",
+   "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+   "url": "https://huggingface.co/papers/2612.30465",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.13841",
+   "title": "Cloning Atari Worlds: Learning Games in the Weights",
+   "url": "https://huggingface.co/papers/2612.13841",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.31059",
+   "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+   "url": "https://huggingface.co/papers/2612.31059",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.31262",
+   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+   "url": "https://huggingface.co/papers/2612.31262",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 29,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.30758",
+   "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+   "url": "https://huggingface.co/papers/2612.30758",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 19,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.30884",
+   "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+   "url": "https://huggingface.co/papers/2612.30884",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.31363",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+   "url": "https://huggingface.co/papers/2612.31363",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 45,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.29867",
+   "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+   "url": "https://huggingface.co/papers/2612.29867",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.30448",
+   "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+   "url": "https://huggingface.co/papers/2612.30448",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 15,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.30215",
+   "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+   "url": "https://huggingface.co/papers/2612.30215",
+   "ts": 1797534000000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
     "orbix"
    ]
   },
@@ -274,7 +557,7 @@
    "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
    "ts": 1797525943000,
    "src": "Hacker News",
-   "score": 460,
+   "score": 462,
    "ps": [
     "orbix"
    ]
@@ -296,7 +579,7 @@
    "url": "https://news.ycombinator.com/item?id=50936177",
    "ts": 1797517481000,
    "src": "Hacker News",
-   "score": 774,
+   "score": 777,
    "ps": [
     "orbix"
    ]
@@ -319,7 +602,7 @@
    "url": "https://huggingface.co/papers/2612.29446",
    "ts": 1797515997000,
    "src": "HF Papers",
-   "score": 7,
+   "score": 9,
    "ps": [
     "lexicon",
     "orbix"
@@ -337,33 +620,10 @@
    ]
   },
   {
-   "id": "hf2612.29408",
-   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-   "url": "https://huggingface.co/papers/2612.29408",
-   "ts": 1797515689000,
-   "src": "HF Papers",
-   "score": 47,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
    "id": "hf2612.29393",
    "title": "Benchmarking Embodied Fluid Intelligence",
    "url": "https://huggingface.co/papers/2612.29393",
    "ts": 1797515460000,
-   "src": "HF Papers",
-   "score": 9,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29360",
-   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-   "url": "https://huggingface.co/papers/2612.29360",
-   "ts": 1797514892000,
    "src": "HF Papers",
    "score": 12,
    "ps": [
@@ -376,7 +636,7 @@
    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
    "ts": 1797514846000,
    "src": "Hacker News",
-   "score": 182,
+   "score": 185,
    "ps": [
     "meridian"
    ]
@@ -387,121 +647,7 @@
    "url": "https://huggingface.co/papers/2612.29327",
    "ts": 1797514045000,
    "src": "HF Papers",
-   "score": 3,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.29300",
-   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-   "url": "https://huggingface.co/papers/2612.29300",
-   "ts": 1797513196000,
-   "src": "HF Papers",
    "score": 4,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29253",
-   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
-   "url": "https://huggingface.co/papers/2612.29253",
-   "ts": 1797511934000,
-   "src": "HF Papers",
-   "score": 10,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29238",
-   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-   "url": "https://huggingface.co/papers/2612.29238",
-   "ts": 1797511422000,
-   "src": "HF Papers",
-   "score": 58,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29160",
-   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-   "url": "https://huggingface.co/papers/2612.29160",
-   "ts": 1797509295000,
-   "src": "HF Papers",
-   "score": 67,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.29132",
-   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-   "url": "https://huggingface.co/papers/2612.29132",
-   "ts": 1797508597000,
-   "src": "HF Papers",
-   "score": 51,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29130",
-   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-   "url": "https://huggingface.co/papers/2612.29130",
-   "ts": 1797508437000,
-   "src": "HF Papers",
-   "score": 23,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29072",
-   "title": "PEAR-Go: Learning to Use Robots Efficiently",
-   "url": "https://huggingface.co/papers/2612.29072",
-   "ts": 1797506797000,
-   "src": "HF Papers",
-   "score": 47,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.29037",
-   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-   "url": "https://huggingface.co/papers/2612.29037",
-   "ts": 1797505903000,
-   "src": "HF Papers",
-   "score": 19,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29005",
-   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-   "url": "https://huggingface.co/papers/2612.29005",
-   "ts": 1797505108000,
-   "src": "HF Papers",
-   "score": 42,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.28983",
-   "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-   "url": "https://huggingface.co/papers/2612.28983",
-   "ts": 1797504762000,
-   "src": "HF Papers",
-   "score": 14,
    "ps": [
     "lexicon",
     "orbix"
@@ -520,23 +666,12 @@
    ]
   },
   {
-   "id": "hf2612.28819",
-   "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-   "url": "https://huggingface.co/papers/2612.28819",
-   "ts": 1797500476000,
-   "src": "HF Papers",
-   "score": 3,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
    "id": "hf2612.28817",
    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
    "url": "https://huggingface.co/papers/2612.28817",
    "ts": 1797500456000,
    "src": "HF Papers",
-   "score": 83,
+   "score": 89,
    "ps": [
     "lexicon",
     "gaya"
@@ -561,20 +696,8 @@
    "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
    "ts": 1797496925000,
    "src": "Hacker News",
-   "score": 43,
+   "score": 52,
    "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.28590",
-   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-   "url": "https://huggingface.co/papers/2612.28590",
-   "ts": 1797494436000,
-   "src": "HF Papers",
-   "score": 22,
-   "ps": [
-    "lexicon",
     "orbix"
    ]
   },
@@ -584,7 +707,7 @@
    "url": "https://huggingface.co/papers/2612.28528",
    "ts": 1797492246000,
    "src": "HF Papers",
-   "score": 7,
+   "score": 8,
    "ps": [
     "lexicon",
     "orbix"
@@ -596,7 +719,7 @@
    "url": "https://huggingface.co/papers/2612.28290",
    "ts": 1797483175000,
    "src": "HF Papers",
-   "score": 12,
+   "score": 14,
    "ps": [
     "lexicon",
     "apex",
@@ -609,22 +732,9 @@
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "ts": 1797481249000,
    "src": "Hacker News",
-   "score": 336,
+   "score": 341,
    "ps": [
     "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.28238",
-   "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-   "url": "https://huggingface.co/papers/2612.28238",
-   "ts": 1797481024000,
-   "src": "HF Papers",
-   "score": 4,
-   "ps": [
-    "lexicon",
-    "apex",
-    "archive"
    ]
   },
   {
@@ -656,21 +766,10 @@
    "url": "https://huggingface.co/papers/2612.28044",
    "ts": 1797472504000,
    "src": "HF Papers",
-   "score": 8,
+   "score": 9,
    "ps": [
     "lexicon",
     "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.28028",
-   "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
-   "url": "https://huggingface.co/papers/2612.28028",
-   "ts": 1797471815000,
-   "src": "HF Papers",
-   "score": 10,
-   "ps": [
-    "lexicon"
    ]
   },
   {
@@ -679,7 +778,7 @@
    "url": "https://wisdomtable.ai/",
    "ts": 1797462145000,
    "src": "Hacker News",
-   "score": 509,
+   "score": 510,
    "ps": [
     "orbix"
    ]
@@ -708,6 +807,80 @@
    ]
   },
   {
+   "id": "hf2612.29558",
+   "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+   "url": "https://huggingface.co/papers/2612.29558",
+   "ts": 1797447600000,
+   "src": "HF Papers",
+   "score": 4,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.28879",
+   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+   "url": "https://huggingface.co/papers/2612.28879",
+   "ts": 1797447600000,
+   "src": "HF Papers",
+   "score": 20,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.28220",
+   "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+   "url": "https://huggingface.co/papers/2612.28220",
+   "ts": 1797447600000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.29491",
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "url": "https://huggingface.co/papers/2612.29491",
+   "ts": 1797447600000,
+   "src": "HF Papers",
+   "score": 25,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.22483",
+   "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.22483",
+   "ts": 1797447600000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.28863",
+   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+   "url": "https://huggingface.co/papers/2612.28863",
+   "ts": 1797447600000,
+   "src": "HF Papers",
+   "score": 30,
+   "ps": [
+    "lexicon",
+    "meridian",
+    "gaya",
+    "orbix"
+   ]
+  },
+  {
    "id": "hf2612.29367",
    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
    "url": "https://huggingface.co/papers/2612.29367",
@@ -726,18 +899,7 @@
    "url": "https://huggingface.co/papers/2612.29445",
    "ts": 1797447600000,
    "src": "HF Papers",
-   "score": 11,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hf2612.29142",
-   "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
-   "url": "https://huggingface.co/papers/2612.29142",
-   "ts": 1797447600000,
-   "src": "HF Papers",
-   "score": 17,
+   "score": 12,
    "ps": [
     "lexicon"
    ]
@@ -759,7 +921,7 @@
    "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
    "ts": 1797442150000,
    "src": "Hacker News",
-   "score": 140,
+   "score": 141,
    "ps": [
     "orbix"
    ]
@@ -770,7 +932,7 @@
    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "ts": 1797438197000,
    "src": "Hacker News",
-   "score": 630,
+   "score": 631,
    "ps": [
     "lexicon"
    ]
@@ -804,20 +966,9 @@
    "url": "https://github.com/saadkamal/opensky",
    "ts": 1797434346000,
    "src": "Hacker News",
-   "score": 610,
+   "score": 614,
    "ps": [
     "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.27478",
-   "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
-   "url": "https://huggingface.co/papers/2612.27478",
-   "ts": 1797433304000,
-   "src": "HF Papers",
-   "score": 4,
-   "ps": [
-    "lexicon"
    ]
   },
   {
@@ -837,20 +988,9 @@
    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "ts": 1797418952000,
    "src": "Hacker News",
-   "score": 577,
+   "score": 578,
    "ps": [
     "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.27258",
-   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
-   "url": "https://huggingface.co/papers/2612.27258",
-   "ts": 1797407174000,
-   "src": "HF Papers",
-   "score": 4,
-   "ps": [
-    "lexicon"
    ]
   },
   {
@@ -865,23 +1005,12 @@
    ]
   },
   {
-   "id": "hf2612.26210",
-   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-   "url": "https://huggingface.co/papers/2612.26210",
-   "ts": 1797395133000,
-   "src": "HF Papers",
-   "score": 21,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
    "id": "hn50913660",
    "title": "Way faster lossless compression with LLMs",
    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
    "ts": 1797385332000,
    "src": "Hacker News",
-   "score": 203,
+   "score": 204,
    "ps": [
     "orbix"
    ]
@@ -892,21 +1021,9 @@
    "url": "https://openintelligence.foundation/protect-open-models/",
    "ts": 1797381417000,
    "src": "Hacker News",
-   "score": 1241,
+   "score": 1245,
    "ps": [
     "apex",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.25928",
-   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-   "url": "https://huggingface.co/papers/2612.25928",
-   "ts": 1797380665000,
-   "src": "HF Papers",
-   "score": 19,
-   "ps": [
-    "lexicon",
     "orbix"
    ]
   },
@@ -916,7 +1033,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
    "ts": 1797372440000,
    "src": "Hacker News",
-   "score": 616,
+   "score": 617,
    "ps": [
     "orbix"
    ]
@@ -933,15 +1050,14 @@
    ]
   },
   {
-   "id": "hf2612.26425",
-   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-   "url": "https://huggingface.co/papers/2612.26425",
+   "id": "hf2612.25872",
+   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+   "url": "https://huggingface.co/papers/2612.25872",
    "ts": 1797361200000,
    "src": "HF Papers",
-   "score": 13,
+   "score": 5,
    "ps": [
     "lexicon",
-    "apex",
     "orbix"
    ]
   },
@@ -951,7 +1067,7 @@
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
    "ts": 1797352249000,
    "src": "Hacker News",
-   "score": 160,
+   "score": 161,
    "ps": [
     "orbix"
    ]
@@ -1039,7 +1155,7 @@
    "url": "https://news.ycombinator.com/item?id=50903238",
    "ts": 1797331241000,
    "src": "Hacker News",
-   "score": 46,
+   "score": 47,
    "ps": [
     "orbix"
    ]
@@ -1050,7 +1166,7 @@
    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
    "ts": 1797323832000,
    "src": "Hacker News",
-   "score": 176,
+   "score": 177,
    "ps": [
     "orbix"
    ]
@@ -1094,7 +1210,7 @@
    "url": "https://openai.com/index/meet-skydive/",
    "ts": 1797274964000,
    "src": "Hacker News",
-   "score": 1702,
+   "score": 1703,
    "ps": [
     "orbix"
    ]
@@ -1105,7 +1221,7 @@
    "url": "https://huggingface.co/papers/2612.23707",
    "ts": 1797274800000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon"
    ]
@@ -1116,19 +1232,7 @@
    "url": "https://huggingface.co/papers/2612.25628",
    "ts": 1797274800000,
    "src": "HF Papers",
-   "score": 52,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.24627",
-   "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
-   "url": "https://huggingface.co/papers/2612.24627",
-   "ts": 1797274800000,
-   "src": "HF Papers",
-   "score": 2,
+   "score": 54,
    "ps": [
     "lexicon",
     "orbix"
@@ -1140,7 +1244,7 @@
    "url": "https://github.com/gradiated/grad",
    "ts": 1797269106000,
    "src": "Hacker News",
-   "score": 231,
+   "score": 232,
    "ps": [
     "orbix"
    ]
@@ -1162,7 +1266,7 @@
    "url": "https://gemini.google/overview/agent/",
    "ts": 1797268351000,
    "src": "Hacker News",
-   "score": 636,
+   "score": 637,
    "ps": [
     "orbix"
    ]
@@ -1195,7 +1299,7 @@
    "url": "https://news.ycombinator.com/item?id=50890747",
    "ts": 1797259812000,
    "src": "Hacker News",
-   "score": 689,
+   "score": 691,
    "ps": [
     "meridian"
    ]
@@ -1217,7 +1321,7 @@
    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
    "ts": 1797188766000,
    "src": "Hacker News",
-   "score": 452,
+   "score": 453,
    "ps": [
     "orbix"
    ]
@@ -1228,7 +1332,7 @@
    "url": "https://huggingface.co/papers/2612.23279",
    "ts": 1797188400000,
    "src": "HF Papers",
-   "score": 80,
+   "score": 108,
    "ps": [
     "archive",
     "lexicon",
@@ -1241,34 +1345,10 @@
    "url": "https://huggingface.co/papers/2612.21677",
    "ts": 1797188400000,
    "src": "HF Papers",
-   "score": 17,
+   "score": 19,
    "ps": [
     "lexicon",
     "archive",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.22854",
-   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-   "url": "https://huggingface.co/papers/2612.22854",
-   "ts": 1797188400000,
-   "src": "HF Papers",
-   "score": 20,
-   "ps": [
-    "lexicon",
-    "orbix"
-   ]
-  },
-  {
-   "id": "hf2612.21511",
-   "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-   "url": "https://huggingface.co/papers/2612.21511",
-   "ts": 1797188400000,
-   "src": "HF Papers",
-   "score": 3,
-   "ps": [
-    "lexicon",
     "orbix"
    ]
   },
@@ -1279,83 +1359,6 @@
    "ts": 1797187669000,
    "src": "Hacker News",
    "score": 109,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50876782",
-   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-   "ts": 1797171980000,
-   "src": "Hacker News",
-   "score": 325,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50874344",
-   "title": "Ace Music V1 Flash: Local open weight text to song",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "ts": 1797154238000,
-   "src": "Hacker News",
-   "score": 43,
-   "ps": [
-    "archive"
-   ]
-  },
-  {
-   "id": "hn50870425",
-   "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-   "ts": 1797114396000,
-   "src": "Hacker News",
-   "score": 71,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50869920",
-   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-   "ts": 1797111337000,
-   "src": "Hacker News",
-   "score": 125,
-   "ps": [
-    "lexicon"
-   ]
-  },
-  {
-   "id": "hn50869724",
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "ts": 1797110318000,
-   "src": "Hacker News",
-   "score": 706,
-   "ps": [
-    "orbix"
-   ]
-  },
-  {
-   "id": "hn50869544",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "ts": 1797109202000,
-   "src": "Hacker News",
-   "score": 216,
-   "ps": [
-    "meridian"
-   ]
-  },
-  {
-   "id": "hn50868206",
-   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-   "ts": 1797101003000,
-   "src": "Hacker News",
-   "score": 71,
    "ps": [
     "orbix"
    ]
