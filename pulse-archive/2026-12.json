@@ -1,14 +1,93 @@
 {
  "month": "2026-12",
- "updated": "2026-12-25T11:22:28.646Z",
+ "updated": "2026-12-26T10:50:45.632Z",
  "items": [
+  {
+   "id": "hn51058031",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "ts": 1798266069000,
+   "src": "Hacker News",
+   "score": 59,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51054983",
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "ts": 1798240627000,
+   "src": "Hacker News",
+   "score": 202,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51053188",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "ts": 1798228711000,
+   "src": "Hacker News",
+   "score": 386,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51051890",
+   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "ts": 1798220898000,
+   "src": "Hacker News",
+   "score": 81,
+   "ps": [
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51050528",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "ts": 1798212861000,
+   "src": "Hacker News",
+   "score": 314,
+   "ps": [
+    "gaya",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51050198",
+   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "ts": 1798210754000,
+   "src": "Hacker News",
+   "score": 74,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51049676",
+   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "url": "https://github.com/cl3m/swift-native",
+   "ts": 1798207349000,
+   "src": "Hacker News",
+   "score": 42,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn51042083",
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "url": "https://github.com/openai/codex/issues/70477",
    "ts": 1798142533000,
    "src": "Hacker News",
-   "score": 490,
+   "score": 522,
    "ps": [
     "archive"
    ]
@@ -19,7 +98,7 @@
    "url": "https://news.ycombinator.com/item?id=51039208",
    "ts": 1798127919000,
    "src": "Hacker News",
-   "score": 133,
+   "score": 135,
    "ps": [
     "orbix"
    ]
@@ -30,7 +109,7 @@
    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
    "ts": 1798116471000,
    "src": "Hacker News",
-   "score": 347,
+   "score": 358,
    "ps": [
     "apex",
     "archive"
@@ -42,7 +121,7 @@
    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
    "ts": 1798089819000,
    "src": "Hacker News",
-   "score": 199,
+   "score": 201,
    "ps": [
     "apex",
     "archive"
@@ -76,7 +155,7 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "ts": 1798055785000,
    "src": "Hacker News",
-   "score": 215,
+   "score": 218,
    "ps": [
     "orbix"
    ]
@@ -87,7 +166,7 @@
    "url": "https://news.ycombinator.com/item?id=51028081",
    "ts": 1798055765000,
    "src": "Hacker News",
-   "score": 42,
+   "score": 43,
    "ps": [
     "orbix"
    ]
@@ -98,7 +177,7 @@
    "url": "https://news.ycombinator.com/item?id=51027707",
    "ts": 1798053981000,
    "src": "Hacker News",
-   "score": 567,
+   "score": 573,
    "ps": [
     "orbix"
    ]
@@ -120,7 +199,7 @@
    "url": "https://huggingface.co/papers/2612.41229",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 3,
    "ps": [
     "lexicon",
     "orbix"
@@ -132,7 +211,7 @@
    "url": "https://huggingface.co/papers/2612.41084",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -144,7 +223,7 @@
    "url": "https://huggingface.co/papers/2612.40749",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 7,
    "ps": [
     "lexicon",
     "apex"
@@ -156,7 +235,7 @@
    "url": "https://huggingface.co/papers/2612.40954",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 3,
    "ps": [
     "lexicon"
    ]
@@ -167,7 +246,7 @@
    "url": "https://huggingface.co/papers/2612.40502",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 7,
+   "score": 11,
    "ps": [
     "lexicon"
    ]
@@ -178,7 +257,7 @@
    "url": "https://huggingface.co/papers/2612.41432",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 8,
    "ps": [
     "lexicon",
     "orbix"
@@ -190,7 +269,7 @@
    "url": "https://huggingface.co/papers/2612.41291",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 30,
+   "score": 136,
    "ps": [
     "lexicon",
     "orbix"
@@ -214,7 +293,7 @@
    "url": "https://huggingface.co/papers/2612.41368",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 27,
+   "score": 31,
    "ps": [
     "lexicon",
     "orbix"
@@ -251,7 +330,7 @@
    "url": "https://huggingface.co/papers/2612.40097",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 6,
+   "score": 10,
    "ps": [
     "lexicon",
     "archive",
@@ -264,7 +343,7 @@
    "url": "https://huggingface.co/papers/2612.41441",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 11,
+   "score": 15,
    "ps": [
     "lexicon",
     "orbix"
@@ -276,7 +355,7 @@
    "url": "https://huggingface.co/papers/2612.41454",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 11,
+   "score": 13,
    "ps": [
     "lexicon"
    ]
@@ -287,7 +366,7 @@
    "url": "https://huggingface.co/papers/2612.41443",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 23,
+   "score": 24,
    "ps": [
     "lexicon"
    ]
@@ -298,7 +377,7 @@
    "url": "https://huggingface.co/papers/2612.41057",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 9,
+   "score": 12,
    "ps": [
     "lexicon",
     "apex"
@@ -310,7 +389,7 @@
    "url": "https://huggingface.co/papers/2612.40964",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 15,
+   "score": 17,
    "ps": [
     "lexicon",
     "orbix"
@@ -322,7 +401,42 @@
    "url": "https://huggingface.co/papers/2612.31967",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 64,
+   "score": 79,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.41052",
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "url": "https://huggingface.co/papers/2612.41052",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2507.14503",
+   "title": "Knowledge Distillation as Conditional Generation",
+   "url": "https://huggingface.co/papers/2507.14503",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.41450",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 110,
    "ps": [
     "lexicon",
     "orbix"
@@ -334,7 +448,7 @@
    "url": "https://news.ycombinator.com/item?id=51025085",
    "ts": 1798042644000,
    "src": "Hacker News",
-   "score": 98,
+   "score": 99,
    "ps": [
     "orbix"
    ]
@@ -378,7 +492,7 @@
    "url": "https://news.ycombinator.com/item?id=51019938",
    "ts": 1798013228000,
    "src": "Hacker News",
-   "score": 1639,
+   "score": 1645,
    "ps": [
     "orbix"
    ]
@@ -389,7 +503,7 @@
    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
    "ts": 1798008037000,
    "src": "Hacker News",
-   "score": 231,
+   "score": 232,
    "ps": [
     "orbix"
    ]
@@ -411,7 +525,7 @@
    "url": "https://news.ycombinator.com/item?id=51016411",
    "ts": 1797985683000,
    "src": "Hacker News",
-   "score": 837,
+   "score": 839,
    "ps": [
     "orbix"
    ]
@@ -433,7 +547,7 @@
    "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
    "ts": 1797976663000,
    "src": "Hacker News",
-   "score": 127,
+   "score": 132,
    "ps": [
     "orbix"
    ]
@@ -477,7 +591,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "ts": 1797968855000,
    "src": "Hacker News",
-   "score": 489,
+   "score": 491,
    "ps": [
     "orbix"
    ]
@@ -729,7 +843,7 @@
    "url": "https://huggingface.co/papers/2612.39025",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 8,
+   "score": 12,
    "ps": [
     "lexicon",
     "orbix"
@@ -741,7 +855,7 @@
    "url": "https://huggingface.co/papers/2612.39353",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 46,
+   "score": 47,
    "ps": [
     "lexicon"
    ]
@@ -752,7 +866,7 @@
    "url": "https://huggingface.co/papers/2612.38977",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 7,
    "ps": [
     "lexicon",
     "orbix"
@@ -786,7 +900,7 @@
    "url": "https://huggingface.co/papers/2612.38897",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 25,
+   "score": 32,
    "ps": [
     "lexicon"
    ]
@@ -797,7 +911,7 @@
    "url": "https://huggingface.co/papers/2612.39578",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 34,
+   "score": 36,
    "ps": [
     "lexicon"
    ]
@@ -808,7 +922,7 @@
    "url": "https://huggingface.co/papers/2612.39741",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 7,
    "ps": [
     "lexicon",
     "gaya"
@@ -820,7 +934,7 @@
    "url": "https://huggingface.co/papers/2612.39594",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon"
    ]
@@ -831,7 +945,7 @@
    "url": "https://huggingface.co/papers/2612.39608",
    "ts": 1797966000000,
    "src": "HF Papers",
-   "score": 12,
+   "score": 16,
    "ps": [
     "lexicon",
     "archive",
@@ -851,12 +965,23 @@
    ]
   },
   {
+   "id": "hf2612.38130",
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "url": "https://huggingface.co/papers/2612.38130",
+   "ts": 1797966000000,
+   "src": "HF Papers",
+   "score": 9,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn51010557",
    "title": "Anthropic is speedrunning the \"trust\" problem",
    "url": "https://news.ycombinator.com/item?id=51010557",
    "ts": 1797962400000,
    "src": "Hacker News",
-   "score": 354,
+   "score": 355,
    "ps": [
     "orbix"
    ]
@@ -879,7 +1004,7 @@
    "url": "https://apollo.rokas.dev/",
    "ts": 1797948454000,
    "src": "Hacker News",
-   "score": 75,
+   "score": 77,
    "ps": [
     "archive"
    ]
@@ -901,7 +1026,7 @@
    "url": "https://news.ycombinator.com/item?id=51002983",
    "ts": 1797924878000,
    "src": "Hacker News",
-   "score": 1312,
+   "score": 1313,
    "ps": [
     "orbix"
    ]
@@ -945,7 +1070,7 @@
    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
    "ts": 1797905896000,
    "src": "Hacker News",
-   "score": 1238,
+   "score": 1240,
    "ps": [
     "apex",
     "meridian",
@@ -958,7 +1083,7 @@
    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "ts": 1797898179000,
    "src": "Hacker News",
-   "score": 720,
+   "score": 721,
    "ps": [
     "orbix"
    ]
@@ -1301,7 +1426,7 @@
    "url": "https://huggingface.co/papers/2612.37025",
    "ts": 1797879600000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 1,
    "ps": [
     "lexicon"
    ]
@@ -1312,7 +1437,7 @@
    "url": "https://huggingface.co/papers/2612.35130",
    "ts": 1797879600000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -1324,7 +1449,7 @@
    "url": "https://huggingface.co/papers/2612.37946",
    "ts": 1797879600000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 6,
    "ps": [
     "lexicon",
     "orbix"
@@ -1336,7 +1461,7 @@
    "url": "https://huggingface.co/papers/2612.37326",
    "ts": 1797879600000,
    "src": "HF Papers",
-   "score": 3,
+   "score": 8,
    "ps": [
     "lexicon"
    ]
@@ -1994,7 +2119,7 @@
    "url": "https://huggingface.co/papers/2612.35524",
    "ts": 1797793200000,
    "src": "HF Papers",
-   "score": 5,
+   "score": 59,
    "ps": [
     "lexicon",
     "orbix"
@@ -2009,6 +2134,30 @@
    "score": 1,
    "ps": [
     "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.34295",
+   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+   "url": "https://huggingface.co/papers/2612.34295",
+   "ts": 1797793200000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.34280",
+   "title": "Language Models as Observers of Their Own Bias",
+   "url": "https://huggingface.co/papers/2612.34280",
+   "ts": 1797793200000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
    ]
   },
   {
@@ -2028,7 +2177,7 @@
    "url": "https://github.com/LEXUGE/robotic",
    "ts": 1797770243000,
    "src": "Hacker News",
-   "score": 1660,
+   "score": 1661,
    "ps": [
     "orbix"
    ]
@@ -2072,7 +2221,7 @@
    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
    "ts": 1797728355000,
    "src": "Hacker News",
-   "score": 386,
+   "score": 388,
    "ps": [
     "orbix"
    ]
@@ -2198,7 +2347,7 @@
    "url": "https://huggingface.co/papers/2612.33738",
    "ts": 1797706800000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 7,
    "ps": [
     "lexicon",
     "archive",
@@ -2211,7 +2360,7 @@
    "url": "https://news.ycombinator.com/item?id=50968353",
    "ts": 1797704970000,
    "src": "Hacker News",
-   "score": 1892,
+   "score": 1893,
    "ps": [
     "lexicon"
    ]
@@ -2266,7 +2415,7 @@
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
    "ts": 1797689184000,
    "src": "Hacker News",
-   "score": 2947,
+   "score": 2949,
    "ps": [
     "orbix"
    ]
@@ -2433,7 +2582,7 @@
    "url": "https://huggingface.co/papers/2612.31909",
    "ts": 1797620400000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 9,
    "ps": [
     "lexicon"
    ]
@@ -2457,7 +2606,7 @@
    "url": "https://huggingface.co/papers/2612.32186",
    "ts": 1797620400000,
    "src": "HF Papers",
-   "score": 57,
+   "score": 75,
    "ps": [
     "lexicon",
     "orbix"
@@ -2481,7 +2630,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "ts": 1797611592000,
    "src": "Hacker News",
-   "score": 829,
+   "score": 830,
    "ps": [
     "orbix"
    ]
