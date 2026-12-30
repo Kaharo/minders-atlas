@@ -1,14 +1,102 @@
 {
  "month": "2026-12",
- "updated": "2026-12-29T12:04:32.228Z",
+ "updated": "2026-12-30T11:36:46.978Z",
  "items": [
+  {
+   "id": "hn51108165",
+   "title": "Ask HN: What is the end game of AI?",
+   "url": "https://news.ycombinator.com/item?id=51108165",
+   "ts": 1798570770000,
+   "src": "Hacker News",
+   "score": 62,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51107845",
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "ts": 1798569308000,
+   "src": "Hacker News",
+   "score": 725,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51106096",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "ts": 1798562156000,
+   "src": "Hacker News",
+   "score": 44,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51104266",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "ts": 1798554896000,
+   "src": "Hacker News",
+   "score": 232,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51104172",
+   "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+   "url": "https://news.ycombinator.com/item?id=51104172",
+   "ts": 1798554489000,
+   "src": "Hacker News",
+   "score": 81,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51103021",
+   "title": "Ask HN: Why Build a Software Factory?",
+   "url": "https://news.ycombinator.com/item?id=51103021",
+   "ts": 1798549288000,
+   "src": "Hacker News",
+   "score": 85,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51102137",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "url": "https://github.com/colombo-77/trapman",
+   "ts": 1798543835000,
+   "src": "Hacker News",
+   "score": 131,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51101985",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "ts": 1798542773000,
+   "src": "Hacker News",
+   "score": 649,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn51101734",
    "title": "UK jobs being 'devoured' by AI",
    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
    "ts": 1798540876000,
    "src": "Hacker News",
-   "score": 50,
+   "score": 75,
    "ps": [
     "meridian"
    ]
@@ -19,7 +107,18 @@
    "url": "https://news.ycombinator.com/item?id=51100230",
    "ts": 1798528657000,
    "src": "Hacker News",
-   "score": 57,
+   "score": 72,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51098368",
+   "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+   "url": "https://buildwithchorus.com/review",
+   "ts": 1798514126000,
+   "src": "Hacker News",
+   "score": 73,
    "ps": [
     "orbix"
    ]
@@ -30,7 +129,7 @@
    "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
    "ts": 1798501125000,
    "src": "Hacker News",
-   "score": 81,
+   "score": 99,
    "ps": [
     "apex"
    ]
@@ -41,7 +140,7 @@
    "url": "https://github.com/facebookresearch/stem-fission",
    "ts": 1798493327000,
    "src": "Hacker News",
-   "score": 124,
+   "score": 155,
    "ps": [
     "archive",
     "orbix"
@@ -53,7 +152,7 @@
    "url": "https://edison-land.github.io/fraude/?lang=en",
    "ts": 1798490397000,
    "src": "Hacker News",
-   "score": 496,
+   "score": 531,
    "ps": [
     "orbix"
    ]
@@ -64,8 +163,172 @@
    "url": "https://news.ycombinator.com/item?id=51092820",
    "ts": 1798486124000,
    "src": "Hacker News",
-   "score": 288,
+   "score": 304,
    "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.46632",
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+   "url": "https://huggingface.co/papers/2612.46632",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 7,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.46990",
+   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+   "url": "https://huggingface.co/papers/2612.46990",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 4,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.46915",
+   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+   "url": "https://huggingface.co/papers/2612.46915",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.45986",
+   "title": "Density of positive metric entropy in convex billiards",
+   "url": "https://huggingface.co/papers/2612.45986",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.43893",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://huggingface.co/papers/2612.43893",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 25,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.47064",
+   "title": "Discovering Efficient Formulas from Code World Models",
+   "url": "https://huggingface.co/papers/2612.47064",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.47029",
+   "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+   "url": "https://huggingface.co/papers/2612.47029",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 7,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.46997",
+   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+   "url": "https://huggingface.co/papers/2612.46997",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 7,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.47147",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://huggingface.co/papers/2612.47147",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 19,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.45943",
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "url": "https://huggingface.co/papers/2612.45943",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 11,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.46308",
+   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "url": "https://huggingface.co/papers/2612.46308",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.46746",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "url": "https://huggingface.co/papers/2612.46746",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 12,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.32781",
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "url": "https://huggingface.co/papers/2612.32781",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 10,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.46070",
+   "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+   "url": "https://huggingface.co/papers/2612.46070",
+   "ts": 1798484400000,
+   "src": "HF Papers",
+   "score": 6,
+   "ps": [
+    "lexicon",
     "orbix"
    ]
   },
@@ -75,7 +338,7 @@
    "url": "https://foal.neocities.org/post/llm_programming",
    "ts": 1798483167000,
    "src": "Hacker News",
-   "score": 88,
+   "score": 102,
    "ps": [
     "orbix"
    ]
@@ -86,7 +349,7 @@
    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
    "ts": 1798476461000,
    "src": "Hacker News",
-   "score": 306,
+   "score": 327,
    "ps": [
     "apex",
     "orbix"
@@ -98,7 +361,7 @@
    "url": "https://news.ycombinator.com/item?id=51089986",
    "ts": 1798475377000,
    "src": "Hacker News",
-   "score": 65,
+   "score": 66,
    "ps": [
     "orbix"
    ]
@@ -109,7 +372,7 @@
    "url": "https://news.ycombinator.com/item?id=51088098",
    "ts": 1798468245000,
    "src": "Hacker News",
-   "score": 76,
+   "score": 89,
    "ps": [
     "orbix"
    ]
@@ -120,7 +383,7 @@
    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
    "ts": 1798461377000,
    "src": "Hacker News",
-   "score": 1994,
+   "score": 2055,
    "ps": [
     "lexicon"
    ]
@@ -131,7 +394,7 @@
    "url": "https://news.ycombinator.com/item?id=51083345",
    "ts": 1798443527000,
    "src": "Hacker News",
-   "score": 2063,
+   "score": 2118,
    "ps": [
     "orbix"
    ]
@@ -142,7 +405,7 @@
    "url": "https://news.ycombinator.com/item?id=51080871",
    "ts": 1798425429000,
    "src": "Hacker News",
-   "score": 340,
+   "score": 345,
    "ps": [
     "archive",
     "orbix"
@@ -154,7 +417,7 @@
    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
    "ts": 1798425135000,
    "src": "Hacker News",
-   "score": 3018,
+   "score": 3076,
    "ps": [
     "orbix"
    ]
@@ -176,7 +439,7 @@
    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
    "ts": 1798412755000,
    "src": "Hacker News",
-   "score": 619,
+   "score": 631,
    "ps": [
     "orbix"
    ]
@@ -187,7 +450,7 @@
    "url": "https://huggingface.co/papers/2612.45090",
    "ts": 1798398000000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 3,
    "ps": [
     "lexicon",
     "orbix"
@@ -199,7 +462,7 @@
    "url": "https://huggingface.co/papers/2612.44332",
    "ts": 1798398000000,
    "src": "HF Papers",
-   "score": 6,
+   "score": 16,
    "ps": [
     "lexicon"
    ]
@@ -300,6 +563,159 @@
    ]
   },
   {
+   "id": "hf2612.44936",
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+   "url": "https://huggingface.co/papers/2612.44936",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 7,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.44245",
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://huggingface.co/papers/2612.44245",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 70,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.45443",
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "url": "https://huggingface.co/papers/2612.45443",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 32,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.45409",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "url": "https://huggingface.co/papers/2612.45409",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 56,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.45348",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "url": "https://huggingface.co/papers/2612.45348",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 21,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.45377",
+   "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+   "url": "https://huggingface.co/papers/2612.45377",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 4,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.45408",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "url": "https://huggingface.co/papers/2612.45408",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 64,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.45073",
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "url": "https://huggingface.co/papers/2612.45073",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "apex",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.44197",
+   "title": "Contextual Person Search with Extended Identity",
+   "url": "https://huggingface.co/papers/2612.44197",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.44518",
+   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+   "url": "https://huggingface.co/papers/2612.44518",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon",
+    "archive",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.44265",
+   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "url": "https://huggingface.co/papers/2612.44265",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 11,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.45296",
+   "title": "OMNIVIA Technical Report",
+   "url": "https://huggingface.co/papers/2612.45296",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 7,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.45136",
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+   "url": "https://huggingface.co/papers/2612.45136",
+   "ts": 1798398000000,
+   "src": "HF Papers",
+   "score": 20,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn51074534",
    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -327,7 +743,7 @@
    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "ts": 1798378164000,
    "src": "Hacker News",
-   "score": 435,
+   "score": 437,
    "ps": [
     "orbix"
    ]
@@ -338,7 +754,7 @@
    "url": "https://www.nippon.com/en/articles/-/58275",
    "ts": 1798362999000,
    "src": "Hacker News",
-   "score": 569,
+   "score": 580,
    "ps": [
     "orbix"
    ]
@@ -349,7 +765,7 @@
    "url": "https://news.ycombinator.com/item?id=51067587",
    "ts": 1798324318000,
    "src": "Hacker News",
-   "score": 63,
+   "score": 64,
    "ps": [
     "orbix"
    ]
@@ -360,7 +776,67 @@
    "url": "https://huggingface.co/papers/2612.44020",
    "ts": 1798311600000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 4,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.43639",
+   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "url": "https://huggingface.co/papers/2612.43639",
+   "ts": 1798311600000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.43785",
+   "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+   "url": "https://huggingface.co/papers/2612.43785",
+   "ts": 1798311600000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "meridian",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.43363",
+   "title": "Human-Centered Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.43363",
+   "ts": 1798311600000,
+   "src": "HF Papers",
+   "score": 4,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.43752",
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "url": "https://huggingface.co/papers/2612.43752",
+   "ts": 1798311600000,
+   "src": "HF Papers",
+   "score": 19,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.43788",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "url": "https://huggingface.co/papers/2612.43788",
+   "ts": 1798311600000,
+   "src": "HF Papers",
+   "score": 43,
    "ps": [
     "lexicon",
     "orbix"
@@ -372,7 +848,7 @@
    "url": "https://news.ycombinator.com/item?id=51063238",
    "ts": 1798303337000,
    "src": "Hacker News",
-   "score": 359,
+   "score": 361,
    "ps": [
     "orbix"
    ]
@@ -394,7 +870,7 @@
    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
    "ts": 1798266069000,
    "src": "Hacker News",
-   "score": 219,
+   "score": 220,
    "ps": [
     "orbix"
    ]
@@ -456,12 +932,35 @@
    ]
   },
   {
+   "id": "hf2612.42892",
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+   "url": "https://huggingface.co/papers/2612.42892",
+   "ts": 1798225200000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.42984",
+   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+   "url": "https://huggingface.co/papers/2612.42984",
+   "ts": 1798225200000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "apex"
+   ]
+  },
+  {
    "id": "hn51051890",
    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
    "url": "https://github.com/italianconcerto/roguelm",
    "ts": 1798220898000,
    "src": "Hacker News",
-   "score": 100,
+   "score": 101,
    "ps": [
     "archive",
     "orbix"
@@ -473,7 +972,7 @@
    "url": "https://news.ycombinator.com/item?id=51050528",
    "ts": 1798212861000,
    "src": "Hacker News",
-   "score": 350,
+   "score": 352,
    "ps": [
     "gaya",
     "orbix"
@@ -561,6 +1060,29 @@
    ]
   },
   {
+   "id": "hf2612.42257",
+   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+   "url": "https://huggingface.co/papers/2612.42257",
+   "ts": 1798138800000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.41896",
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+   "url": "https://huggingface.co/papers/2612.41896",
+   "ts": 1798138800000,
+   "src": "HF Papers",
+   "score": 7,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
    "id": "hn51039208",
    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
    "url": "https://news.ycombinator.com/item?id=51039208",
@@ -623,7 +1145,7 @@
    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
    "ts": 1798055785000,
    "src": "Hacker News",
-   "score": 220,
+   "score": 221,
    "ps": [
     "orbix"
    ]
@@ -645,7 +1167,7 @@
    "url": "https://news.ycombinator.com/item?id=51027707",
    "ts": 1798053981000,
    "src": "Hacker News",
-   "score": 577,
+   "score": 578,
    "ps": [
     "orbix"
    ]
@@ -1028,6 +1550,75 @@
    ]
   },
   {
+   "id": "hf2612.41409",
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+   "url": "https://huggingface.co/papers/2612.41409",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 8,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.39754",
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "url": "https://huggingface.co/papers/2612.39754",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 4,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2609.35806",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+   "url": "https://huggingface.co/papers/2609.35806",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 3,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.40603",
+   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+   "url": "https://huggingface.co/papers/2612.40603",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 6,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.40754",
+   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+   "url": "https://huggingface.co/papers/2612.40754",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 6,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.41484",
+   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+   "url": "https://huggingface.co/papers/2612.41484",
+   "ts": 1798052400000,
+   "src": "HF Papers",
+   "score": 0,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn51025085",
    "title": "OpenAI also becomes unusable – what next?",
    "url": "https://news.ycombinator.com/item?id=51025085",
@@ -1176,7 +1767,7 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "ts": 1797968855000,
    "src": "Hacker News",
-   "score": 492,
+   "score": 493,
    "ps": [
     "orbix"
    ]
@@ -1624,7 +2215,7 @@
    "url": "https://news.ycombinator.com/item?id=51010557",
    "ts": 1797962400000,
    "src": "Hacker News",
-   "score": 355,
+   "score": 356,
    "ps": [
     "orbix"
    ]
@@ -1737,7 +2328,7 @@
    "url": "https://commontraces.org/",
    "ts": 1797882757000,
    "src": "Hacker News",
-   "score": 949,
+   "score": 950,
    "ps": [
     "lexicon",
     "orbix"
@@ -2176,6 +2767,30 @@
    "score": 6,
    "ps": [
     "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.37570",
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.37570",
+   "ts": 1797879600000,
+   "src": "HF Papers",
+   "score": 15,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.37636",
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+   "url": "https://huggingface.co/papers/2612.37636",
+   "ts": 1797879600000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon",
+    "orbix"
    ]
   },
   {
