@@ -1,0 +1,18 @@
+{
+ "month": "2027-01",
+ "updated": "2027-01-01T12:16:17.577Z",
+ "items": [
+  {
+   "id": "hn51143884",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "ts": 1798788070000,
+   "src": "Hacker News",
+   "score": 481,
+   "ps": [
+    "orbix"
+   ]
+  }
+ ],
+ "digests": []
+}
