@@ -8,6 +8,7 @@ import * as auth from '../systems/auth';
 import * as user from '../systems/user';
 import { health } from '../systems/health';
 import * as learning from '../systems/learning';
+import * as bench from '../systems/minders-benchmark';
 
 const json = (data: unknown, status = 200, headers: Record<string, string> = {}) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
@@ -34,6 +35,12 @@ export async function handle(req: Request, w: World): Promise<Response> {
       if (!b) return cached(await content.listEntries.run(w, { tag, domain: q.get('domain'), topic: q.get('topic'), year: q.get('year'), kind: q.get('kind') }, ctx), 300);
       if (b === 'facets') return cached(await content.facets.run(w, { tag }, ctx), 300);
       return cached(await content.getEntry.run(w, { tag, key: decodeURIComponent(b) }, ctx), 300);
+    }
+    if (a === 'minders-benchmark' && m === 'GET') {
+      if (!b) return cached(await bench.catalog.run(w, undefined, ctx), 300);
+      if (b === 'tests' && c) return cached(await bench.getTest.run(w, { key: decodeURIComponent(c) }, ctx), 300);
+      if (b === 'experiments' && c) return cached(await bench.getExperiment.run(w, { key: decodeURIComponent(c) }, ctx), 300);
+      if (b === 'models' && c) return cached(await bench.profile.run(w, { model: decodeURIComponent(c) }, ctx), 300);
     }
     if (a === 'atlas' && b === 'recent' && m === 'GET') return cached(await content.recent.run(w, { limit: clampInt(q.get('limit'), 10, 1, 50) }, ctx), 300);
     if (a === 'search' && m === 'GET') return cached(await search.run(w, { q: q.get('q'), tag: q.get('tag'), limit: clampInt(q.get('limit'), 20, 1, 50) }, ctx), 300);

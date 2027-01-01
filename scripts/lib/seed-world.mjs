@@ -3,7 +3,7 @@
 
 /**
  * @param {{ batch(stmts: {sql:string,args:unknown[]}[], mode:'write'): Promise<unknown>, execute(sql:string): Promise<unknown> }} db
- * @param {{ glossary?: any[], research?: any[], incidents?: any[], scores?: any, relations?: any[], pulse?: any[] }} src  pulse: массив сборок {updated, personas, items}
+ * @param {{ glossary?: any[], research?: any[], incidents?: any[], scores?: any, relations?: any[], bench?: { taxonomy?: any, tests?: any[], experiments?: any[] }, pulse?: any[] }} src  pulse: массив сборок {updated, personas, items}
  */
 export async function seedWorld(db, src) {
   const stmts = [];
@@ -52,15 +52,44 @@ export async function seedWorld(db, src) {
     push(`DELETE FROM c_result WHERE entity = ${E('benchmark:' + b.id)}`);
     for (const [model, v] of Object.entries(scores.results?.[b.id] ?? {})) if (typeof v === 'number') { set('benchmark:' + b.id, 'c_result', ['model', 'value'], [model, v], ['entity', 'model']); nRes++; }
   }
+  // ─── Minders Benchmark: механизмы отказа, тесты, эксперименты с запусками ───
+  const bench = src.bench ?? {}, mbRel = [];
+  const mechanisms = bench.taxonomy?.mechanisms ?? [], mbTests = bench.tests ?? [], mbExperiments = bench.experiments ?? [];
+  const link = (from, pred, tag, keys) => (keys ?? []).forEach(k => mbRel.push({ from, pred, to: `${tag}:${k}`, basis: 'editorial' }));
+  for (const m of mechanisms) {
+    const uid = `mechanism:${m.id}`; content.push(uid); spawn(uid, 'mechanism');
+    bi(uid, 'c_title', m.ru, m.en, 'title'); bi(uid, 'c_text', m.ru, m.en, 'text');
+    set(uid, 'c_domain', ['domain'], [m.block]); set(uid, 'c_topic', ['topic'], [m.topic]);
+    (m.incidents ?? []).forEach(k => mbRel.push({ from: `incident:${k}`, pred: 'exhibits', to: uid, basis: 'editorial' }));
+    link(uid, 'related_to', 'term', m.terms); link(uid, 'related_to', 'research', m.research);
+  }
+  for (const t of mbTests) {
+    const uid = `mbtest:${t.id}`, { id, version, status, title, summary, domain, level, task, method, links = {}, ...spec } = t;
+    content.push(uid); spawn(uid, 'mbtest');
+    set(uid, 'c_title', ['ru', 'en'], [title.ru, title.en]); set(uid, 'c_text', ['ru', 'en'], [summary.ru, summary.en]); set(uid, 'c_status', ['status'], [status]);
+    set(uid, 'c_mbtest', ['domain', 'level', 'task', 'method', 'version', 'spec'], [domain, level, task, method, version, JSON.stringify(spec)]);
+    link(uid, 'probes', 'mechanism', links.mechanisms); link(uid, 'related_to', 'incident', links.incidents); link(uid, 'related_to', 'research', links.research); link(uid, 'related_to', 'term', links.terms);
+    push(`DELETE FROM fts WHERE entity = ${E(uid)}`);
+    push(`INSERT INTO fts (entity, tag, body) VALUES (${E(uid)}, 'mbtest', ${q([id, title.en, plain(summary), plain(spec.hypothesis), plain(spec.weakness)].join(' '))})`);
+  }
+  for (const x of mbExperiments) {
+    const uid = `experiment:${x.id}`, { id, test, testVersion, model, modelVersion, scope, mode, status, started, runs = [], ...detail } = x;
+    content.push(uid); spawn(uid, 'experiment'); set(uid, 'c_status', ['status'], [status]);
+    const cols = { test_version: testVersion, model, model_version: modelVersion, scope, mode, started, detail: JSON.stringify(detail) }, k = Object.keys(cols);
+    push(`INSERT INTO c_experiment (entity, test, ${k.join(',')}) VALUES (${E(uid)}, ${E('mbtest:' + test)}, ${Object.values(cols).map(q).join(',')}) ON CONFLICT(entity) DO UPDATE SET test = excluded.test, ${k.map(c => `${c} = excluded.${c}`).join(', ')}`);
+    push(`DELETE FROM c_run WHERE entity = ${E(uid)}`);
+    runs.forEach((r, n) => set(uid, 'c_run', ['n', 'outcome', 'quality', 'critical', 'latency_ms', 'cost_usd', 'fault', 'recovered', 'detail'],
+      [n + 1, r.outcome, r.quality ?? null, r.critical ? 1 : 0, r.latencyMs ?? null, r.costUsd ?? null, r.fault ? 1 : 0, r.recovered ? 1 : 0, JSON.stringify({ failures: r.failures ?? [], variant: r.variant ?? null, output: r.output ?? null, note: r.note ?? null })], ['entity', 'n']));
+  }
   await flush();
   // связи между записями
   await db.execute('DELETE FROM c_relation');
-  for (const r of src.relations ?? []) if (r.from && r.to && r.pred) push(`INSERT OR IGNORE INTO c_relation (entity, target, pred, basis) SELECT a.id, b.id, ${q(r.pred)}, ${q(r.basis ?? 'editorial')} FROM entity a, entity b WHERE a.uid = ${q(r.from)} AND b.uid = ${q(r.to)}`);
+  for (const r of [...(src.relations ?? []), ...mbRel]) if (r.from && r.to && r.pred) push(`INSERT OR IGNORE INTO c_relation (entity, target, pred, basis) SELECT a.id, b.id, ${q(r.pred)}, ${q(r.basis ?? 'editorial')} FROM entity a, entity b WHERE a.uid = ${q(r.from)} AND b.uid = ${q(r.to)}`);
   if (scores.checked) push(`INSERT INTO meta (key, value) VALUES ('scores_checked', ${q(scores.checked)}) ON CONFLICT(key) DO UPDATE SET value = excluded.value`);
   await flush();
   // удалить записи контента, которых больше нет в data/
   const keep = content.map(q).join(',');
-  await db.execute(`DELETE FROM entity WHERE id IN (SELECT entity FROM c_tag WHERE tag IN ('term','research','incident','benchmark')) AND uid NOT IN (${keep || "''"})`);
+  await db.execute(`DELETE FROM entity WHERE id IN (SELECT entity FROM c_tag WHERE tag IN ('term','research','incident','benchmark','mechanism','mbtest','experiment')) AND uid NOT IN (${keep || "''"})`);
 
   // ─── пульс ────────────────────────────────────────────────────────────────
   const items = new Map(); let updated = null; const digests = [];
@@ -87,5 +116,5 @@ export async function seedWorld(db, src) {
   if (updated) push(`INSERT INTO meta (key, value) VALUES ('pulse_updated', ${q(updated)}) ON CONFLICT(key) DO UPDATE SET value = excluded.value`);
   push(`INSERT INTO meta (key, value) VALUES ('synced', ${q(new Date().toISOString())}) ON CONFLICT(key) DO UPDATE SET value = excluded.value`);
   await flush();
-  return { terms: glossary.length, research: research.length, incidents: incidents.length, benchmarks: (scores.benchmarks ?? []).length, results: nRes, pulse: items.size, digests: digests.length };
+  return { terms: glossary.length, research: research.length, incidents: incidents.length, benchmarks: (scores.benchmarks ?? []).length, results: nRes, mbTests: mbTests.length, mbExperiments: mbExperiments.length, pulse: items.size, digests: digests.length };
 }

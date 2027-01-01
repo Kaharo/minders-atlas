@@ -34,6 +34,6 @@ export const Favorite = defineComponent<{ target: number; created_at?: string }>
 export const Progress = defineComponent<{ item: string; state: string; updated_at?: string }>('progress', ['item', 'state'], ['item']);
 
 /** Теги-архетипы */
-export const TAG = { term: 'term', research: 'research', incident: 'incident', benchmark: 'benchmark', pulse: 'pulse', digest: 'digest', user: 'user', session: 'session', invite: 'invite', file: 'file' } as const;
+export const TAG = { term: 'term', research: 'research', incident: 'incident', benchmark: 'benchmark', pulse: 'pulse', digest: 'digest', user: 'user', session: 'session', invite: 'invite', file: 'file', mbtest: 'mbtest', mechanism: 'mechanism', experiment: 'experiment' } as const;
 export type Tag = typeof TAG[keyof typeof TAG];
 export const CONTENT_TAGS: Tag[] = ['term', 'research', 'incident', 'benchmark'];

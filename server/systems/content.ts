@@ -38,7 +38,7 @@ export const getEntry = defineSystem<{ tag: string; key: string }, Record<string
     w.get(e, Status), w.get(e, Severity), w.get(e, DateYM), w.getAll(e, Alias), w.getAll(e, Source), w.getAll(e, Result),
     w.run(`SELECT r.pred, r.basis, CASE WHEN r.entity = ? THEN 'out' ELSE 'in' END AS dir, o.uid, g.tag, t.ru, t.en
            FROM c_relation r JOIN entity o ON o.id = CASE WHEN r.entity = ? THEN r.target ELSE r.entity END
-           JOIN c_tag g ON g.entity = o.id AND g.tag IN ('term','research','incident','benchmark') LEFT JOIN c_title t ON t.entity = o.id
+           JOIN c_tag g ON g.entity = o.id AND g.tag IN ('term','research','incident','benchmark','mechanism','mbtest') LEFT JOIN c_title t ON t.entity = o.id
            WHERE r.entity = ? OR r.target = ?`, [e, e, e, e]),
     w.run("SELECT value FROM meta WHERE key = 'scores_checked'")
   ]);

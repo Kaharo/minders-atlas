@@ -5,12 +5,12 @@ import { api } from '@/shared/api/client';
 import { ROUTES } from '@/shared/config/routes';
 import s from './AtlasSearch.module.css';
 
-type Section = 'glossary' | 'research' | 'incidents' | 'benchmarks';
+type Section = 'glossary' | 'research' | 'incidents' | 'benchmarks' | 'tests';
 interface Hit { uid: string; tag: string; key: string; title: { ru: string | null; en: string | null }; ym: string | null; snippet: string }
 
-const SECTION: Record<string, Section> = { term: 'glossary', research: 'research', incident: 'incidents', benchmark: 'benchmarks' };
-const ORDER: Section[] = ['glossary', 'incidents', 'research', 'benchmarks'];
-const GROUP: Record<Section, [string, string]> = { glossary: ['Термины', 'Terms'], research: ['Исследования', 'Research'], incidents: ['Инциденты', 'Incidents'], benchmarks: ['Рейтинги', 'Benchmarks'] };
+const SECTION: Record<string, Section> = { term: 'glossary', research: 'research', incident: 'incidents', benchmark: 'benchmarks', mbtest: 'tests' };
+const ORDER: Section[] = ['glossary', 'incidents', 'research', 'benchmarks', 'tests'];
+const GROUP: Record<Section, [string, string]> = { glossary: ['Термины', 'Terms'], research: ['Исследования', 'Research'], incidents: ['Инциденты', 'Incidents'], benchmarks: ['Внешние бенчмарки', 'External benchmarks'], tests: ['Minders Benchmark', 'Minders Benchmark'] };
 const EXAMPLES: [string[], string[]] = [['агент', 'инъекция', 'Hugging Face', 'RAG'], ['agent', 'injection', 'Hugging Face', 'RAG']];
 
 /** Фрагмент из FTS приходит с <b>…</b> вокруг совпадений и начинается с заголовка записи. Заголовок убираем (он уже показан), HTML не вставляем. */
@@ -85,7 +85,7 @@ export function AtlasSearch() {
     return () => document.removeEventListener('keydown', slash);
   }, []);
 
-  const go = (h: Hit) => { setOpen(false); setQ(''); input.current?.blur(); nav(ROUTES.atlas(SECTION[h.tag], h.key)); };
+  const go = (h: Hit) => { setOpen(false); setQ(''); input.current?.blur(); const sec = SECTION[h.tag]; nav(sec === 'tests' ? ROUTES.bench.test(h.key) : ROUTES.atlas(sec, h.key)); };
   const onKey = (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key === 'Escape') { setOpen(false); return; }
     if (!items.length) return;
@@ -107,7 +107,7 @@ export function AtlasSearch() {
         <div className={s.panel}>
           {!typed && (
             <div className={s.intro}>
-              <p className={s.note}>{t('Ищет сразу по всем разделам: термины, инциденты, исследования и рейтинги. Введите от двух букв.', 'Searches every section at once: terms, incidents, research and benchmarks. Type at least two letters.')}</p>
+              <p className={s.note}>{t('Ищет сразу по всем разделам: термины, инциденты, исследования, бенчмарки и тесты Minders. Введите от двух букв.', 'Searches every section at once: terms, incidents, research, benchmarks and Minders tests. Type at least two letters.')}</p>
               <div className={s.examples}>
                 <span className={s.lbl}>{t('Например', 'Try')}</span>
                 {EXAMPLES[li].map(x => <button key={x} type="button" className={s.ex} onClick={() => { setQ(x); input.current?.focus(); }}>{x}</button>)}

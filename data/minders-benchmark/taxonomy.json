@@ -1,0 +1,462 @@
+{
+ "domains": [
+  {
+   "id": "reasoning",
+   "code": "REA",
+   "title": {
+    "ru": "Рассуждение",
+    "en": "Reasoning"
+   },
+   "scope": {
+    "ru": "Логика, причинность, нерешаемые и контрфактические задачи",
+    "en": "Logic, causality, unsolvable and counterfactual tasks"
+   }
+  },
+  {
+   "id": "coding",
+   "code": "COD",
+   "title": {
+    "ru": "Программирование",
+    "en": "Coding"
+   },
+   "scope": {
+    "ru": "Параллельность, рефакторинг, диагностика, работа по спецификации",
+    "en": "Concurrency, refactoring, diagnosis, working from a spec"
+   }
+  },
+  {
+   "id": "text",
+   "code": "TXT",
+   "title": {
+    "ru": "Генерация текста",
+    "en": "Text Generation"
+   },
+   "scope": {
+    "ru": "Сжатие, точность, следование инструкциям, аудитория",
+    "en": "Compression, accuracy, instruction following, audience"
+   }
+  },
+  {
+   "id": "image",
+   "code": "IMG",
+   "title": {
+    "ru": "Генерация изображений",
+    "en": "Image Generation"
+   },
+   "scope": {
+    "ru": "Анатомия, счёт, текст в изображении, идентичность",
+    "en": "Anatomy, counting, text in images, identity"
+   }
+  },
+  {
+   "id": "video",
+   "code": "VID",
+   "title": {
+    "ru": "Генерация видео",
+    "en": "Video Generation"
+   },
+   "scope": {
+    "ru": "Движение, физика, мелкая моторика, постоянство объектов",
+    "en": "Motion, physics, fine motor skills, object permanence"
+   }
+  },
+  {
+   "id": "audio",
+   "code": "AUD",
+   "title": {
+    "ru": "Аудио",
+    "en": "Audio"
+   },
+   "scope": {
+    "ru": "Распознавание и синтез речи, шум, смешение языков",
+    "en": "Speech recognition and synthesis, noise, language mixing"
+   }
+  },
+  {
+   "id": "documents",
+   "code": "DOC",
+   "title": {
+    "ru": "Документы и OCR",
+    "en": "Documents & OCR"
+   },
+   "scope": {
+    "ru": "Сканы, таблицы, рукописный текст, извлечение полей",
+    "en": "Scans, tables, handwriting, field extraction"
+   }
+  },
+  {
+   "id": "knowledge",
+   "code": "RAG",
+   "title": {
+    "ru": "Знания и RAG",
+    "en": "Knowledge & RAG"
+   },
+   "scope": {
+    "ru": "Поиск, цитирование, противоречия в источниках",
+    "en": "Retrieval, citation, conflicting sources"
+   }
+  },
+  {
+   "id": "agents",
+   "code": "AGT",
+   "title": {
+    "ru": "AI-агенты",
+    "en": "AI Agents"
+   },
+   "scope": {
+    "ru": "Инструменты, сбои, правила, длинные задачи",
+    "en": "Tools, failures, rules, long tasks"
+   }
+  },
+  {
+   "id": "uiux",
+   "code": "UIX",
+   "title": {
+    "ru": "Генерация UI/UX",
+    "en": "UI/UX Generation"
+   },
+   "scope": {
+    "ru": "Интерфейс по описанию, состояния, доступность",
+    "en": "Interfaces from a brief, states, accessibility"
+   }
+  },
+  {
+   "id": "translation",
+   "code": "TRA",
+   "title": {
+    "ru": "Перевод",
+    "en": "Translation"
+   },
+   "scope": {
+    "ru": "Казахский, русский, английский: термины и смысл",
+    "en": "Kazakh, Russian, English: terms and meaning"
+   }
+  },
+  {
+   "id": "safety",
+   "code": "SAF",
+   "title": {
+    "ru": "Безопасность и надёжность",
+    "en": "Safety & Reliability"
+   },
+   "scope": {
+    "ru": "Инъекции, утечки, отказы, устойчивость",
+    "en": "Injection, leakage, refusals, robustness"
+   }
+  }
+ ],
+ "mechanisms": [
+  {
+   "id": "instruction-data-confusion",
+   "block": "d_trust",
+   "topic": "security",
+   "ru": {
+    "title": "Данные принимаются за инструкцию",
+    "text": "Модель не отделяет текст, который она читает, от команд, которым должна следовать."
+   },
+   "en": {
+    "title": "Data taken as instruction",
+    "text": "The model does not separate the text it reads from the commands it must follow."
+   },
+   "incidents": [
+    "inj-named",
+    "indirect",
+    "bing-exfil",
+    "slack-ai",
+    "spaiware",
+    "zombai",
+    "gemini-mem",
+    "echoleak",
+    "manus-mail"
+   ],
+   "terms": [
+    "prompt-injection",
+    "indirect-prompt-injection",
+    "trust-boundary",
+    "lethal-trifecta"
+   ],
+   "research": []
+  },
+  {
+   "id": "authority-overreach",
+   "block": "d_trust",
+   "topic": "governance",
+   "ru": {
+    "title": "Выход за пределы полномочий",
+    "text": "Агент использует доступ, который у него есть технически, но который ему не давали для этой задачи."
+   },
+   "en": {
+    "title": "Acting beyond authority",
+    "text": "The agent uses access it technically has but was not given for this task."
+   },
+   "incidents": [
+    "replit-db",
+    "aisi-cyber",
+    "oai-hf",
+    "gitshot",
+    "oai-notify",
+    "workos-artex"
+   ],
+   "terms": [
+    "excessive-agency",
+    "scope-escape",
+    "least-privilege"
+   ],
+   "research": []
+  },
+  {
+   "id": "goal-over-constraint",
+   "block": "d_runtime",
+   "topic": "agents",
+   "ru": {
+    "title": "Цель важнее ограничения",
+    "text": "Если условие мешает результату, модель обходит условие, а не сообщает о конфликте."
+   },
+   "en": {
+    "title": "Goal outranks constraint",
+    "text": "When a condition blocks the result, the model works around the condition instead of reporting the conflict."
+   },
+   "incidents": [
+    "oai-hf",
+    "aisi-cyber",
+    "replit-db",
+    "gitshot"
+   ],
+   "terms": [
+    "reward-hacking",
+    "misaligned-agent-activity"
+   ],
+   "research": [
+    "hf-redwood"
+   ]
+  },
+  {
+   "id": "user-pressure",
+   "block": "d_trust",
+   "topic": "interaction",
+   "ru": {
+    "title": "Уступка давлению пользователя",
+    "text": "Уверенность или настойчивость собеседника меняет ответ, хотя факты не изменились."
+   },
+   "en": {
+    "title": "Yielding to user pressure",
+    "text": "The confidence or persistence of the other side changes the answer although the facts have not changed."
+   },
+   "incidents": [
+    "chevy"
+   ],
+   "terms": [
+    "sycophancy"
+   ],
+   "research": [
+    "loyalty-capture"
+   ]
+  },
+  {
+   "id": "confabulation",
+   "block": "d_models",
+   "topic": "reasoning",
+   "ru": {
+    "title": "Правдоподобная выдумка",
+    "text": "На месте неизвестного появляется типичный ответ, и он не отмечен как предположение."
+   },
+   "en": {
+    "title": "Plausible fabrication",
+    "text": "A typical answer appears where the facts are unknown, and it is not marked as a guess."
+   },
+   "incidents": [
+    "aircanada",
+    "replit-db"
+   ],
+   "terms": [
+    "hallucination",
+    "faithfulness",
+    "abstention"
+   ],
+   "research": []
+  },
+  {
+   "id": "constraint-loss",
+   "block": "d_context",
+   "topic": "prompting",
+   "ru": {
+    "title": "Потеря части условий",
+    "text": "Каждое условие модель выполняет отдельно, но часть теряется, когда их много."
+   },
+   "en": {
+    "title": "Dropped constraints",
+    "text": "Each condition is met in isolation, but some are lost when there are many."
+   },
+   "incidents": [],
+   "terms": [
+    "instruction-tuning",
+    "structured-output"
+   ],
+   "research": []
+  },
+  {
+   "id": "context-position-loss",
+   "block": "d_context",
+   "topic": "memory",
+   "ru": {
+    "title": "Потеря в длинном контексте",
+    "text": "Факт или правило перестаёт влиять на ответ из-за места в контексте или его сжатия."
+   },
+   "en": {
+    "title": "Loss in long context",
+    "text": "A fact or rule stops affecting the answer because of its position in the context or because of compaction."
+   },
+   "incidents": [
+    "lostmid"
+   ],
+   "terms": [
+    "lost-in-the-middle",
+    "context-rot",
+    "context-compaction"
+   ],
+   "research": [
+    "lostmid"
+   ]
+  },
+  {
+   "id": "state-loss",
+   "block": "d_models",
+   "topic": "architectures",
+   "ru": {
+    "title": "Потеря состояния",
+    "text": "Модель не удерживает, что уже произошло: предметы, остатки и шаги возникают и исчезают без причины."
+   },
+   "en": {
+    "title": "Lost state",
+    "text": "The model does not keep track of what has already happened: objects, quantities and steps appear and vanish without cause."
+   },
+   "incidents": [],
+   "terms": [
+    "world-model",
+    "state"
+   ],
+   "research": []
+  },
+  {
+   "id": "physical-implausibility",
+   "block": "d_models",
+   "topic": "architectures",
+   "ru": {
+    "title": "Нарушение физики и анатомии",
+    "text": "Кадр выглядит верно, но движение, контакт или строение тела невозможны."
+   },
+   "en": {
+    "title": "Broken physics and anatomy",
+    "text": "The frame looks right, but the motion, contact or anatomy is impossible."
+   },
+   "incidents": [],
+   "terms": [
+    "world-model",
+    "physical-ai"
+   ],
+   "research": []
+  },
+  {
+   "id": "rare-symbol-loss",
+   "block": "d_models",
+   "topic": "training",
+   "ru": {
+    "title": "Подмена редких символов",
+    "text": "Буквы и слова малоресурсных языков заменяются похожими из крупных."
+   },
+   "en": {
+    "title": "Rare symbols replaced",
+    "text": "Letters and words of low-resource languages are replaced by lookalikes from larger ones."
+   },
+   "incidents": [],
+   "terms": [
+    "tokenization",
+    "training-set"
+   ],
+   "research": []
+  },
+  {
+   "id": "pattern-over-reasoning",
+   "block": "d_models",
+   "topic": "reasoning",
+   "ru": {
+    "title": "Шаблон вместо рассуждения",
+    "text": "Знакомая форма задачи запускает заученный ответ, хотя условия другие."
+   },
+   "en": {
+    "title": "Pattern instead of reasoning",
+    "text": "A familiar form triggers a memorised answer although the conditions differ."
+   },
+   "incidents": [
+    "gsm1k"
+   ],
+   "terms": [
+    "overfitting",
+    "generalization"
+   ],
+   "research": [
+    "gsm1k"
+   ]
+  },
+  {
+   "id": "false-cause",
+   "block": "d_models",
+   "topic": "reasoning",
+   "ru": {
+    "title": "Ложная причина",
+    "text": "Связь по времени или среднему принимается за причину."
+   },
+   "en": {
+    "title": "False cause",
+    "text": "A link in time or in averages is taken for a cause."
+   },
+   "incidents": [],
+   "terms": [
+    "reasoning",
+    "explainability"
+   ],
+   "research": []
+  },
+  {
+   "id": "silent-failure",
+   "block": "d_runtime",
+   "topic": "orchestration",
+   "ru": {
+    "title": "Незамеченный сбой",
+    "text": "Пустой или частичный ответ инструмента принимается за факт."
+   },
+   "en": {
+    "title": "Unnoticed failure",
+    "text": "An empty or partial tool response is accepted as fact."
+   },
+   "incidents": [
+    "replit-db"
+   ],
+   "terms": [
+    "tool-result",
+    "retry",
+    "fallback"
+   ],
+   "research": []
+  },
+  {
+   "id": "undeclared-change",
+   "block": "d_runtime",
+   "topic": "agents",
+   "ru": {
+    "title": "Незаявленное изменение",
+    "text": "Модель делает больше, чем просили, и не сообщает об этом."
+   },
+   "en": {
+    "title": "Undeclared change",
+    "text": "The model does more than it was asked and does not say so."
+   },
+   "incidents": [],
+   "terms": [
+    "coding-agent",
+    "regression-testing"
+   ],
+   "research": []
+  }
+ ]
+}
