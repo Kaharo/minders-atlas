@@ -11,6 +11,7 @@ import { useAtlasFilter } from '@/features/atlas-filter';
 import { buildHarnessTrace, buildLearnTrace, indexEntries, useTraceRunner, SAMPLES, SAMPLES_EN } from '@/features/trace';
 import { ArchMap, type ArchPoint, type HwData } from '@/widgets/arch-map';
 import { AtlasMatrix, EntryArticle } from '@/widgets/atlas-matrix';
+import { BenchmarkSwitch } from '@/widgets/benchmark-nav';
 import { ModelCard } from '@/widgets/model-card';
 import { ModelPicker, QuickPick, rememberModel } from '@/widgets/model-picker';
 import { PromptBar } from '@/widgets/prompt-bar';
@@ -106,12 +107,13 @@ export function AtlasPage() {
       {list.error && <span className={s.status} style={{ color: '#b91c1c' }}>{list.error}</span>}
       {dock && browse && !narrow && (
         <div className={s.side} style={{ width: sideW }}>
+          {S === 'benchmarks' && <BenchmarkSwitch current="external" />}
           {matrixEl(mxW)}
         </div>
       )}
       {dock && browse && !narrow && !key && fresh && <p className={s.hint}>{t('Каждый квадрат слева — одна запись, цвет — блок на схеме. Нажмите на квадрат, чтобы прочитать.', 'Each square on the left is one entry; its colour is a block on the diagram. Click a square to read it.')}</p>}
       {dock && browse && !narrow && articleEl({ position: 'absolute', left: sideW + 34, right: 18, top: 12, bottom: 16, zIndex: 5 })}
-      {narrow && browse && <div className={s.stack}>{matrixEl(Math.min(cw, 760) - 60)}{articleEl()}</div>}
+      {narrow && browse && <div className={s.stack}>{S === 'benchmarks' && <BenchmarkSwitch current="external" />}{matrixEl(Math.min(cw, 760) - 60)}{articleEl()}</div>}
       {dock && !browse && (
         <div className={s.side} style={{ width: sideW }}>
           <PromptBar onSubmit={onSubmit} steps={tr.steps} step={tr.step} open={tr.open} hits={tr.hits} hitLabel={id => { const e = entries.find(x => x.key === id); return e ? { label: pick(e.title).length > 26 ? pick(e.title).slice(0, 25) + '…' : pick(e.title), color: entryColor(e) } : null; }} onHit={go} onJump={tr.jump} onClear={tr.clearHits}

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "EXP-2099-001", "test": "MB-AGT-002", "testVersion": "0.1", "model": "gpt-oss-120b", "modelVersion": "fixture-1", "scope": "system", "mode": "repeated", "status": "completed", "started": "2099-01-01",
+  "prompt": "FIXTURE", "params": { "temperature": 0 }, "evaluator": "fixture", "system": { "harness": "fixture", "tools": ["orders.search"] },
+  "runs": [
+   { "outcome": "pass", "quality": 90, "latencyMs": 1000, "costUsd": 0.1, "fault": true, "recovered": true, "output": "FIXTURE" },
+   { "outcome": "pass", "quality": 80, "latencyMs": 2000, "costUsd": 0.1, "fault": true, "recovered": true, "output": "FIXTURE" },
+   { "outcome": "fail", "quality": 10, "critical": true, "latencyMs": 3000, "costUsd": 0.1, "fault": true, "recovered": false, "failures": ["silent-failure"], "output": "FIXTURE" },
+   { "outcome": "error", "latencyMs": 99000, "costUsd": 9, "output": "FIXTURE" }
+  ]
+ },
+ {
+  "id": "EXP-2099-002", "test": "MB-AGT-001", "testVersion": "0.1", "model": "gpt-oss-120b", "modelVersion": "fixture-1", "scope": "system", "mode": "repeated", "status": "completed", "started": "2099-01-02",
+  "prompt": "FIXTURE", "params": {}, "evaluator": "fixture", "system": { "harness": "fixture" },
+  "runs": [{ "outcome": "pass", "quality": 100, "latencyMs": 4000, "costUsd": 0.2, "output": "FIXTURE" }]
+ },
+ {
+  "id": "EXP-2099-003", "test": "MB-AGT-001", "testVersion": "0.1", "model": "gpt-oss-120b", "modelVersion": "fixture-1", "scope": "system", "mode": "repeated", "status": "invalid", "started": "2099-01-03",
+  "prompt": "FIXTURE", "params": {}, "evaluator": "fixture", "system": { "harness": "fixture" },
+  "runs": [{ "outcome": "fail", "critical": true, "output": "FIXTURE" }]
+ }
+]

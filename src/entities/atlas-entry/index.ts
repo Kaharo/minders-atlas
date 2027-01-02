@@ -4,7 +4,7 @@ import type { BlockId } from '@/entities/term';
 
 export type Section = 'glossary' | 'research' | 'incidents' | 'benchmarks';
 export const SECTIONS: Section[] = ['glossary', 'research', 'incidents', 'benchmarks'];
-export const SECTION_LABEL: Record<Section, [string, string]> = { glossary: ['Глоссарий', 'Glossary'], research: ['Исследования', 'Research'], incidents: ['Инциденты', 'Incidents'], benchmarks: ['Рейтинги', 'Rankings'] };
+export const SECTION_LABEL: Record<Section, [string, string]> = { glossary: ['Глоссарий', 'Glossary'], research: ['Исследования', 'Research'], incidents: ['Инциденты', 'Incidents'], benchmarks: ['Бенчмарки', 'Benchmarks'] };
 export const SECTION_TAG: Record<Section, string> = { glossary: 'term', research: 'research', incidents: 'incident', benchmarks: 'benchmark' };
 export const isSection = (s: string | undefined): s is Section => !!s && (SECTIONS as string[]).includes(s);
 
@@ -61,7 +61,7 @@ export const SECTION_L: Record<Section, Record<'points' | 'byDate' | 'empty' | '
   glossary: { points: ['Термины', 'Terms'], byDate: ['от новых к старым', 'newest first'], empty: ['По этим фильтрам терминов нет.', 'No terms for these filters.'], found: ['появилось', 'introduced'], where: ['кто', 'by'], response: ['как это работает', 'how it works'], kicker: ['Термин', 'Term'] },
   research: { points: ['Исследования', 'Research'], byDate: ['по дате публикации', 'by publication date'], empty: ['По этим фильтрам исследований нет.', 'No studies for these filters.'], found: ['опубликовано', 'published'], where: ['кто · выборка', 'who · sample'], response: ['что это значит на практике', 'what it means in practice'], kicker: ['Исследование', 'Study'] },
   incidents: { points: ['Инциденты', 'Incidents'], byDate: ['по дате обнаружения', 'by discovery date'], empty: ['По этим фильтрам задокументированных точек нет.', 'No documented points for these filters.'], found: ['обнаружено', 'discovered'], where: ['где', 'where'], response: ['как отреагировали', 'response'], kicker: ['', ''] },
-  benchmarks: { points: ['Рейтинги', 'Rankings'], byDate: ['по дате появления бенчмарка', 'by benchmark release date'], empty: ['По этим фильтрам бенчмарков нет.', 'No benchmarks for these filters.'], found: ['появился', 'released'], where: ['кто · объём', 'who · size'], response: ['как читать результат', 'how to read the result'], kicker: ['', ''] }
+  benchmarks: { points: ['Внешние бенчмарки', 'External benchmarks'], byDate: ['по дате появления бенчмарка', 'by benchmark release date'], empty: ['По этим фильтрам бенчмарков нет.', 'No benchmarks for these filters.'], found: ['появился', 'released'], where: ['кто · объём', 'who · size'], response: ['как читать результат', 'how to read the result'], kicker: ['', ''] }
 };
 export const KIND_FILTERS: Record<Section, [string, [string, string]][]> = {
   glossary: [['technique', ['техники', 'techniques']], ['product', ['продукты', 'products']], ['standard', ['стандарты', 'standards']], ['concept', ['понятия', 'concepts']]],

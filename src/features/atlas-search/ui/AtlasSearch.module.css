@@ -25,3 +25,4 @@
 .snip mark { background: rgba(59, 91, 253, 0.14); color: inherit; border-radius: 3px; padding: 0 1px; }
 .keys { margin: 4px 0 0; padding: 7px 10px 3px; border-top: 1px solid var(--line); font-size: 11px; color: var(--muted); }
 @media (max-width: 760px) { .box { flex: 0 0 34px; min-width: 34px; } .box:not(:focus-within) .input { padding-left: 26px; padding-right: 0; color: transparent; } .box:not(:focus-within) .input::placeholder { color: transparent; } .box:focus-within { position: absolute; left: 8px; right: 8px; z-index: 3; } .panel { left: 0; right: auto; } .keys { display: none; } }
+.tests { color: #5b34d6; }

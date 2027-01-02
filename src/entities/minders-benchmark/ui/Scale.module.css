@@ -1,0 +1,4 @@
+.row { display: inline-flex; gap: 3px; flex: none; }
+.row i { width: 8px; height: 8px; border-radius: 50%; background: var(--mds-color-group-off); }
+.row .on { background: var(--mds-color-brand-blue); }
+.row .bad { background: var(--mds-color-status-danger); }

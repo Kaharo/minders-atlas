@@ -11,7 +11,13 @@ const PAGES = [
   ['example', '/atlas/example'], ['example-run', '/atlas/example', 'run'], ['example-model', '/atlas/example', 'model'],
   ['glossary', '/atlas/glossary'], ['glossary-card', '/atlas/glossary/agent-loop'], ['research', '/atlas/research'], ['incidents', '/atlas/incidents'],
   ['benchmarks', '/atlas/benchmarks'], ['pulse', '/pulse'], ['about', '/about'], ['glossary-list', '/glossary'],
+  ['bench', '/atlas/benchmarks/minders'], ['bench-tests', '/atlas/benchmarks/minders/tests'], ['bench-test', '/atlas/benchmarks/minders/tests/MB-AGT-003'],
+  ['bench-models', '/atlas/benchmarks/minders/models'], ['bench-experiments', '/atlas/benchmarks/minders/experiments'], ['bench-method', '/atlas/benchmarks/minders/methodology'],
 ];
+
+// UI_ONLY=bench,pulse — только эти экраны; UI_WIDTHS=390,1440 — только эти ширины
+const only = (process.env.UI_ONLY || '').split(',').filter(Boolean), widths = (process.env.UI_WIDTHS || '').split(',').filter(Boolean).map(Number);
+const pages = PAGES.filter(p => !only.length || only.includes(p[0])), viewports = VIEWPORTS.filter(v => !widths.length || widths.includes(v[0]));
 
 /** Собирает нарушения прямо в странице. */
 const audit = () => {
@@ -46,7 +52,7 @@ const audit = () => {
 let srv = null;
 if (!process.env.UI_BASE) { srv = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'ignore' }); await new Promise(r => setTimeout(r, 2500)); }
 const browser = await chromium.launch(); let fails = 0; const radii = {};
-for (const [w, h] of VIEWPORTS) for (const [id, path, act] of PAGES) {
+for (const [w, h] of viewports) for (const [id, path, act] of pages) {
   const page = await browser.newPage({ viewport: { width: w, height: h } });
   await page.addInitScript(() => localStorage.setItem('atlas.guide.seen', '1'));
   const errs = []; page.on('pageerror', e => errs.push(e.message));

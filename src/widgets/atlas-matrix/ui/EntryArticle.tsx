@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { ROUTES } from '@/shared/config/routes';
 import { useLocale } from '@/shared/i18n';
 import { useLoad } from '@/shared/lib/useLoad';
 import { ErrorNote } from '@/shared/ui';
@@ -32,6 +34,7 @@ export function EntryArticle({ section, recordKey, entries, modelId, onPick, onO
   const bd = x?.results ? board({ id: x.key, key: x.key, title: { ru: null, en: null }, kind: x.kind ?? '', results: x.results }) : [];
   const top = bd[0]?.[1] ?? 100, mine = bd.findIndex(r => r[0] === modelId), lim = 10;
   const rows = bd.map((_, i) => i).filter(i => all || i < lim || i === mine);
+  const rel = x?.relations ?? [], mechs = rel.filter(r => r.other.tag === 'mechanism'), tests = rel.filter(r => r.other.tag === 'mbtest'), near = rel.filter(r => r.other.tag !== 'mechanism' && r.other.tag !== 'mbtest');
   const i = entries.findIndex(e => e.key === recordKey), older = entries[i + 1], newer = i > 0 ? entries[i - 1] : undefined;
   const origin = x ? pick(x.origin) : '';
   const tags = x ? [x.kind ? KIND_LABEL[x.kind]?.[li] ?? x.kind : '', x.sev ? SEV[x.sev]?.[li] : '', x.topic ? TOPICS[x.topic]?.[li] : ''].filter(Boolean).slice(0, 3) : [];
@@ -61,10 +64,17 @@ export function EntryArticle({ section, recordKey, entries, modelId, onPick, onO
                 {bd.length > lim && <button type="button" className={s.more} onClick={() => setAll(a => !a)}>{all ? t('Показать первые 10', 'Show top 10') : t('Показать все ', 'Show all ') + bd.length}</button>}
               </div>
             )}
-            {x.relations.length > 0 && (
+            {(mechs.length > 0 || tests.length > 0) && (
+              <div className={s.sec}>
+                <span className={s.lab}>Minders Benchmark</span>
+                {mechs.map(r => <Link key={r.other.key} className={s.rel} to={`${ROUTES.bench.root}?m=${r.other.key}#chain`}><small>{t('механизм отказа:', 'failure mechanism:')}</small> {pick(r.other.title)}</Link>)}
+                {tests.map(r => <Link key={r.other.key} className={s.rel} to={ROUTES.bench.test(r.other.key)}><small>{t('проверяется тестом:', 'checked by the test:')}</small> {pick(r.other.title)}</Link>)}
+              </div>
+            )}
+            {near.length > 0 && (
               <div className={s.sec}>
                 <span className={s.lab}>{t('Рядом в атласе', 'Nearby in the atlas')}</span>
-                {x.relations.slice(0, 8).map((r, k) => <button key={k} type="button" className={s.rel} onClick={() => onOpen(tagSection(r.other.tag), r.other.key)}><small>{(r.dir === 'out' ? PHRASE : PHRASE_IN)[r.pred]?.[li] ?? ''}</small> {pick(r.other.title)}</button>)}
+                {near.slice(0, 8).map((r, k) => <button key={k} type="button" className={s.rel} onClick={() => onOpen(tagSection(r.other.tag), r.other.key)}><small>{(r.dir === 'out' ? PHRASE : PHRASE_IN)[r.pred]?.[li] ?? ''}</small> {pick(r.other.title)}</button>)}
               </div>
             )}
             <div className={s.foot}>

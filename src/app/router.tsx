@@ -5,6 +5,7 @@ import { Header } from '@/widgets/header';
 import { HomePage } from '@/pages/home';
 import { AtlasPage } from '@/pages/atlas';
 import { AtlasAboutPage } from '@/pages/atlas-about';
+import { BenchOverviewPage, BenchTestsPage, BenchTestPage, BenchModelsPage, BenchModelPage, BenchExperimentsPage, BenchExperimentPage, BenchMethodologyPage } from '@/pages/minders-benchmark';
 import { PulsePage } from '@/pages/pulse';
 import { GlossaryPage } from '@/pages/glossary';
 import { AboutPage } from '@/pages/about';
@@ -26,9 +27,10 @@ function Layout() {
   const mainRef = useRef<HTMLElement>(null);
   // Новая страница всегда открывается сверху (кроме перехода к якорю).
   useEffect(() => { if (!hash) { mainRef.current?.scrollTo(0, 0); window.scrollTo(0, 0); } }, [pathname, hash]);
-  const full = pathname.startsWith('/atlas') && pathname !== ROUTES.atlasAbout;
+  const bench = pathname === ROUTES.bench.root || pathname.startsWith(ROUTES.bench.root + '/');
+  const full = pathname.startsWith('/atlas') && pathname !== ROUTES.atlasAbout && !bench;
   // Студийные страницы во всю ширину: свои поля и сетка задаются внутри страницы.
-  const wide = pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work') || pathname.startsWith('/products');
+  const wide = bench || pathname === ROUTES.home || pathname.startsWith('/about') || pathname.startsWith('/work') || pathname.startsWith('/products');
   return (
     <div className={styles.shell}>
       <Header />
@@ -47,6 +49,14 @@ export const router = createBrowserRouter([
     children: [
       { path: ROUTES.home, element: <HomePage /> },
       { path: ROUTES.atlasAbout, element: <AtlasAboutPage /> },
+      { path: ROUTES.bench.root, element: <BenchOverviewPage /> },
+      { path: ROUTES.bench.tests, element: <BenchTestsPage /> },
+      { path: ROUTES.bench.tests + '/:key', element: <BenchTestPage /> },
+      { path: ROUTES.bench.models, element: <BenchModelsPage /> },
+      { path: ROUTES.bench.models + '/:id', element: <BenchModelPage /> },
+      { path: ROUTES.bench.experiments, element: <BenchExperimentsPage /> },
+      { path: ROUTES.bench.experiments + '/:key', element: <BenchExperimentPage /> },
+      { path: ROUTES.bench.methodology, element: <BenchMethodologyPage /> },
       { path: '/atlas/:section', element: <AtlasPage /> },
       { path: '/atlas/:section/:key', element: <AtlasPage /> },
       { path: ROUTES.pulse, element: <PulsePage /> },

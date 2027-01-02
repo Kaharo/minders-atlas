@@ -10,10 +10,10 @@
 ```
 src/                      фронтенд (FSD)
   app/                    точка входа, роутер, провайдеры (локаль, сессия, избранное), глобальные стили
-  pages/                  atlas (карта: glossary · research · incidents · benchmarks) · glossary (список) · pulse · about · not-found
-  widgets/                arch-map (canvas-движок карты + «Где помещается») · prompt-bar (запрос, шаги, активированные записи) · learn-panel · atlas-list · model-card · model-picker · timeline-band · record-card · header · pulse-feed · pulse-sidebar · personas-modal · term-card
-  features/               auth · favorites · atlas-filter · trace (учебный режим: запрос → шаги по карте) · persona-filter · pulse-search · glossary-filter
-  entities/               atlas-entry (записи, глиф, курс) · model (реестр, архитектура, онтология, поддержка блоков) · benchmark · persona · pulse-item · term · user
+  pages/                  atlas (карта: glossary · research · incidents · benchmarks) · glossary (список) · minders-benchmark (обзор, тесты, модели, эксперименты, методология) · pulse · about · not-found
+  widgets/                arch-map (canvas-движок карты + «Где помещается») · benchmark-nav · evidence-chain (инцидент, механизм, тест, результат) · prompt-bar (запрос, шаги, активированные записи) · learn-panel · atlas-list · model-card · model-picker · timeline-band · record-card · header · pulse-feed · pulse-sidebar · personas-modal · term-card
+  features/               auth · favorites · atlas-filter · trace (учебный режим: запрос → шаги по карте) · persona-filter · pulse-search · glossary-filter · copy-text
+  entities/               atlas-entry (записи, глиф, курс) · model (реестр, архитектура, онтология, поддержка блоков) · benchmark (внешние) · minders-benchmark (собственные тесты) · persona · pulse-item · term · user
   shared/                 api-клиент · i18n · ui-кит · lib · config
 
 api/index.ts          единственная функция Vercel; импортирует бандл server-dist/handler.mjs
@@ -21,12 +21,13 @@ server-dist/              бандл сервера, собирается в npm
 server/                   бэкенд (ECS)
   ecs/core.ts             World, defineComponent, defineSystem, query, nest
   components/             компоненты = таблицы c_* (Title, Date, Domain, Persona, Credential…)
-  systems/                content · pulse · search · auth · user · health
+  systems/                content · pulse · search · minders-benchmark · benchmark-metrics · auth · user · health
   http/handler.ts         точка входа бандла
   http/router.ts          HTTP → система
   storage/turso.ts        Turso, а без переменных — libSQL в памяти, засеянный из JSON при старте
 migrations/0001_ecs.mjs   схема: entity + таблица на каждый компонент + FTS5
 migrations/0002_relations.mjs  связи между записями (c_relation)
+migrations/0004_minders_benchmark.mjs  тесты, эксперименты, запуски
 scripts/lib/seed-world    посев мира из JSON (общий для Turso и режима без базы)
 scripts/                  validate-data · migrate · seed · build-pulse · reflect · draft-entries · update-scores
 data/*.json               источник правды для контента (правится через PR); relations.json — связи между записями
@@ -54,6 +55,7 @@ personas/*.md             профили семи персон
 | GET | `/api/health` | health |
 | GET | `/api/glossary?domain=&topic=&year=&kind=` · `/api/glossary/facets` · `/api/glossary/:key` | content.list · facets · get |
 | GET | `/api/research`, `/api/incidents`, `/api/benchmarks` (те же подмаршруты) | content.* |
+| GET | `/api/minders-benchmark` · `/tests/:id` · `/models/:id` · `/experiments/:id` | minders-benchmark.* |
 | GET | `/api/atlas/recent?limit=` | content.recent |
 | GET | `/api/search?q=&tag=` | search |
 | GET | `/api/pulse?q=&persona=&from=&to=&before=&limit=` · `/api/pulse/counts` | pulse.feed · counts |
@@ -61,6 +63,16 @@ personas/*.md             профили семи персон
 | GET / DELETE | `/api/me` | auth.me · delete |
 | GET / POST / DELETE | `/api/favorites` | favorites.* |
 | GET / PUT | `/api/progress` | progress.* |
+
+## Minders Benchmark
+
+Собственные диагностические тесты: `/atlas/benchmarks/minders`. Внешние бенчмарки остались на `/atlas/benchmarks`. Формат записей описан в `data/README.md`.
+
+- Результат не хранится готовым числом. В базе лежат отдельные запуски, метрики считает `server/systems/benchmark-metrics.mjs`. Нет запусков, значит `Not tested`.
+- Модель и AI-система (`scope`), а также четыре режима (`mode`) никогда не смешиваются в одной цифре. Общего балла нет.
+- API только читает. Раннер, который вызывает модели, не написан: он должен записывать эксперименты в том же формате, интерфейс менять не придётся.
+
+Проверки: `npm test` (данные, метрики, API), `npm run test:ui` (вёрстка; `UI_ONLY=bench,bench-tests`, `UI_WIDTHS=390,1440` сужают прогон).
 
 ## Запуск
 

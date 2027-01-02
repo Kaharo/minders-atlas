@@ -6,12 +6,16 @@ import { World } from '../ecs/core';
 import { sql as schema } from '../../migrations/0001_ecs.mjs';
 import { sql as schema2 } from '../../migrations/0002_relations.mjs';
 import { sql as schema3 } from '../../migrations/0003_learning.mjs';
+import { sql as schema4 } from '../../migrations/0004_minders_benchmark.mjs';
 import { seedWorld } from '../../scripts/lib/seed-world.mjs';
 import glossary from '../../data/glossary.json';
 import research from '../../data/research.json';
 import incidents from '../../data/incidents.json';
 import scores from '../../data/scores.json';
 import relations from '../../data/relations.json';
+import mbTaxonomy from '../../data/minders-benchmark/taxonomy.json';
+import mbTests from '../../data/minders-benchmark/tests.json';
+import mbExperiments from '../../data/minders-benchmark/experiments.json';
 import pulse from '../../atlas-pulse.json';
 import archive from 'virtual:pulse-archive';
 
@@ -35,7 +39,8 @@ export async function world(): Promise<World> {
         await c.executeMultiple(schema);
         await c.executeMultiple(schema2);
         await c.executeMultiple(schema3);
-        await seedWorld(c, { glossary, research, incidents, scores, relations, pulse: [...archive, pulse] });
+        await c.executeMultiple(schema4);
+        await seedWorld(c, { glossary, research, incidents, scores, relations, bench: { taxonomy: mbTaxonomy, tests: mbTests, experiments: mbExperiments }, pulse: [...archive, pulse] });
       })();
     }
   }
