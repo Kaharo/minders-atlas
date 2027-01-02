@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2027-01-01T12:16:17.577Z",
+ "updated": "2027-01-02T11:09:41.877Z",
  "items": [
   {
    "id": "hn51140488",
@@ -8,7 +8,7 @@
    "url": "https://news.ycombinator.com/item?id=51140488",
    "ts": 1798761518000,
    "src": "Hacker News",
-   "score": 138,
+   "score": 157,
    "ps": [
     "orbix"
    ]
@@ -19,7 +19,7 @@
    "url": "https://twitter.com/thdxr/status/2138493207973376212",
    "ts": 1798751555000,
    "src": "Hacker News",
-   "score": 395,
+   "score": 412,
    "ps": [
     "orbix"
    ]
@@ -30,7 +30,7 @@
    "url": "https://river.ai/river-1-base",
    "ts": 1798742142000,
    "src": "Hacker News",
-   "score": 896,
+   "score": 1116,
    "ps": [
     "orbix"
    ]
@@ -41,7 +41,7 @@
    "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
    "ts": 1798734840000,
    "src": "Hacker News",
-   "score": 75,
+   "score": 78,
    "ps": [
     "orbix"
    ]
@@ -52,7 +52,7 @@
    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
    "ts": 1798729764000,
    "src": "Hacker News",
-   "score": 262,
+   "score": 265,
    "ps": [
     "orbix"
    ]
@@ -63,7 +63,7 @@
    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "ts": 1798729285000,
    "src": "Hacker News",
-   "score": 1419,
+   "score": 1493,
    "ps": [
     "orbix"
    ]
@@ -74,7 +74,7 @@
    "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
    "ts": 1798719393000,
    "src": "Hacker News",
-   "score": 104,
+   "score": 106,
    "ps": [
     "orbix"
    ]
@@ -85,7 +85,7 @@
    "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
    "ts": 1798715460000,
    "src": "Hacker News",
-   "score": 211,
+   "score": 214,
    "ps": [
     "meridian"
    ]
@@ -108,7 +108,7 @@
    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
    "ts": 1798679672000,
    "src": "Hacker News",
-   "score": 612,
+   "score": 622,
    "ps": [
     "orbix"
    ]
@@ -119,7 +119,7 @@
    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
    "ts": 1798658195000,
    "src": "Hacker News",
-   "score": 77,
+   "score": 79,
    "ps": [
     "orbix"
    ]
@@ -142,7 +142,7 @@
    "url": "https://huggingface.co/papers/2612.51119",
    "ts": 1798657200000,
    "src": "HF Papers",
-   "score": 18,
+   "score": 22,
    "ps": [
     "lexicon",
     "orbix"
@@ -154,7 +154,7 @@
    "url": "https://huggingface.co/papers/2612.50249",
    "ts": 1798657200000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 2,
    "ps": [
     "lexicon",
     "orbix"
@@ -166,10 +166,33 @@
    "url": "https://huggingface.co/papers/2612.51192",
    "ts": 1798657200000,
    "src": "HF Papers",
-   "score": 24,
+   "score": 40,
    "ps": [
     "lexicon",
     "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.49973",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "url": "https://huggingface.co/papers/2612.49973",
+   "ts": 1798657200000,
+   "src": "HF Papers",
+   "score": 28,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.51060",
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+   "url": "https://huggingface.co/papers/2612.51060",
+   "ts": 1798657200000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon"
    ]
   },
   {
@@ -178,7 +201,7 @@
    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "ts": 1798654174000,
    "src": "Hacker News",
-   "score": 566,
+   "score": 571,
    "ps": [
     "orbix"
    ]
@@ -189,7 +212,7 @@
    "url": "https://www.jonathanlhuang.com/llms/",
    "ts": 1798648709000,
    "src": "Hacker News",
-   "score": 1137,
+   "score": 1151,
    "ps": [
     "orbix"
    ]
@@ -200,7 +223,7 @@
    "url": "https://news.ycombinator.com/item?id=51119725",
    "ts": 1798643252000,
    "src": "Hacker News",
-   "score": 58,
+   "score": 60,
    "ps": [
     "orbix"
    ]
@@ -211,7 +234,7 @@
    "url": "https://github.com/pgmesa/raxis",
    "ts": 1798639521000,
    "src": "Hacker News",
-   "score": 51,
+   "score": 53,
    "ps": [
     "orbix"
    ]
@@ -222,7 +245,7 @@
    "url": "https://huggingface.co/papers/2612.47699",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon"
    ]
@@ -256,7 +279,7 @@
    "url": "https://huggingface.co/papers/2612.48479",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 26,
+   "score": 28,
    "ps": [
     "lexicon",
     "orbix"
@@ -291,7 +314,7 @@
    "url": "https://huggingface.co/papers/2612.48821",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 54,
+   "score": 107,
    "ps": [
     "lexicon",
     "orbix"
@@ -419,7 +442,7 @@
    "url": "https://huggingface.co/papers/2612.47860",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 5,
    "ps": [
     "lexicon",
     "apex",
@@ -433,7 +456,7 @@
    "url": "https://huggingface.co/papers/2609.37656",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 3,
    "ps": [
     "lexicon",
     "archive"
@@ -445,7 +468,7 @@
    "url": "https://huggingface.co/papers/2612.47935",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 10,
+   "score": 13,
    "ps": [
     "lexicon",
     "meridian",
@@ -458,7 +481,7 @@
    "url": "https://huggingface.co/papers/2612.49296",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 7,
+   "score": 9,
    "ps": [
     "lexicon"
    ]
@@ -469,7 +492,7 @@
    "url": "https://huggingface.co/papers/2612.48314",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 6,
+   "score": 9,
    "ps": [
     "lexicon"
    ]
@@ -502,7 +525,7 @@
    "url": "https://huggingface.co/papers/2612.49042",
    "ts": 1798570800000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 1,
    "ps": [
     "lexicon",
     "orbix"
@@ -520,12 +543,70 @@
    ]
   },
   {
+   "id": "hf2612.49288",
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "url": "https://huggingface.co/papers/2612.49288",
+   "ts": 1798570800000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.48018",
+   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+   "url": "https://huggingface.co/papers/2612.48018",
+   "ts": 1798570800000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.48539",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "ts": 1798570800000,
+   "src": "HF Papers",
+   "score": 41,
+   "ps": [
+    "lexicon",
+    "orbix"
+   ]
+  },
+  {
+   "id": "hf2612.49350",
+   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+   "url": "https://huggingface.co/papers/2612.49350",
+   "ts": 1798570800000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
+   "id": "hf2612.49429",
+   "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+   "url": "https://huggingface.co/papers/2612.49429",
+   "ts": 1798570800000,
+   "src": "HF Papers",
+   "score": 2,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn51108165",
    "title": "Ask HN: What is the end game of AI?",
    "url": "https://news.ycombinator.com/item?id=51108165",
    "ts": 1798570770000,
    "src": "Hacker News",
-   "score": 72,
+   "score": 74,
    "ps": [
     "orbix"
    ]
@@ -536,7 +617,7 @@
    "url": "https://osano.ai/words/anthropic-is-evil",
    "ts": 1798569308000,
    "src": "Hacker News",
-   "score": 795,
+   "score": 799,
    "ps": [
     "orbix"
    ]
@@ -558,7 +639,7 @@
    "url": "https://kantiai.com/",
    "ts": 1798554896000,
    "src": "Hacker News",
-   "score": 254,
+   "score": 257,
    "ps": [
     "orbix"
    ]
@@ -569,7 +650,7 @@
    "url": "https://news.ycombinator.com/item?id=51104172",
    "ts": 1798554489000,
    "src": "Hacker News",
-   "score": 92,
+   "score": 94,
    "ps": [
     "orbix"
    ]
@@ -580,7 +661,7 @@
    "url": "https://news.ycombinator.com/item?id=51103021",
    "ts": 1798549288000,
    "src": "Hacker News",
-   "score": 101,
+   "score": 103,
    "ps": [
     "orbix"
    ]
@@ -591,7 +672,7 @@
    "url": "https://github.com/colombo-77/trapman",
    "ts": 1798543835000,
    "src": "Hacker News",
-   "score": 202,
+   "score": 207,
    "ps": [
     "orbix"
    ]
@@ -602,7 +683,7 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "ts": 1798542773000,
    "src": "Hacker News",
-   "score": 666,
+   "score": 667,
    "ps": [
     "orbix"
    ]
@@ -635,7 +716,7 @@
    "url": "https://buildwithchorus.com/review",
    "ts": 1798514126000,
    "src": "Hacker News",
-   "score": 81,
+   "score": 82,
    "ps": [
     "orbix"
    ]
@@ -657,7 +738,7 @@
    "url": "https://github.com/facebookresearch/stem-fission",
    "ts": 1798493327000,
    "src": "Hacker News",
-   "score": 158,
+   "score": 159,
    "ps": [
     "archive",
     "orbix"
@@ -669,7 +750,7 @@
    "url": "https://edison-land.github.io/fraude/?lang=en",
    "ts": 1798490397000,
    "src": "Hacker News",
-   "score": 537,
+   "score": 541,
    "ps": [
     "orbix"
    ]
@@ -855,7 +936,7 @@
    "url": "https://huggingface.co/papers/2612.46094",
    "ts": 1798484400000,
    "src": "HF Papers",
-   "score": 4,
+   "score": 5,
    "ps": [
     "lexicon"
    ]
@@ -1017,7 +1098,7 @@
    "url": "https://huggingface.co/papers/2612.47348",
    "ts": 1798484400000,
    "src": "HF Papers",
-   "score": 1,
+   "score": 3,
    "ps": [
     "archive",
     "lexicon",
@@ -1030,7 +1111,7 @@
    "url": "https://huggingface.co/papers/2612.44359",
    "ts": 1798484400000,
    "src": "HF Papers",
-   "score": 16,
+   "score": 26,
    "ps": [
     "lexicon",
     "orbix"
@@ -1066,7 +1147,7 @@
    "url": "https://foal.neocities.org/post/llm_programming",
    "ts": 1798483167000,
    "src": "Hacker News",
-   "score": 108,
+   "score": 109,
    "ps": [
     "orbix"
    ]
@@ -1077,7 +1158,7 @@
    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
    "ts": 1798476461000,
    "src": "Hacker News",
-   "score": 332,
+   "score": 334,
    "ps": [
     "apex",
     "orbix"
@@ -1111,7 +1192,7 @@
    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
    "ts": 1798461377000,
    "src": "Hacker News",
-   "score": 2075,
+   "score": 2076,
    "ps": [
     "lexicon"
    ]
@@ -1122,7 +1203,7 @@
    "url": "https://news.ycombinator.com/item?id=51083345",
    "ts": 1798443527000,
    "src": "Hacker News",
-   "score": 2134,
+   "score": 2139,
    "ps": [
     "orbix"
    ]
@@ -1145,7 +1226,7 @@
    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
    "ts": 1798425135000,
    "src": "Hacker News",
-   "score": 3099,
+   "score": 3103,
    "ps": [
     "orbix"
    ]
@@ -1167,7 +1248,7 @@
    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
    "ts": 1798412755000,
    "src": "Hacker News",
-   "score": 636,
+   "score": 637,
    "ps": [
     "orbix"
    ]
@@ -1544,7 +1625,7 @@
    "url": "https://huggingface.co/papers/2612.44631",
    "ts": 1798398000000,
    "src": "HF Papers",
-   "score": 0,
+   "score": 1,
    "ps": [
     "lexicon"
    ]
@@ -1599,7 +1680,7 @@
    "url": "https://www.nippon.com/en/articles/-/58275",
    "ts": 1798362999000,
    "src": "Hacker News",
-   "score": 580,
+   "score": 581,
    "ps": [
     "orbix"
    ]
@@ -1750,7 +1831,7 @@
    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
    "ts": 1798266069000,
    "src": "Hacker News",
-   "score": 221,
+   "score": 222,
    "ps": [
     "orbix"
    ]
@@ -1772,7 +1853,7 @@
    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
    "ts": 1798228711000,
    "src": "Hacker News",
-   "score": 480,
+   "score": 481,
    "ps": [
     "orbix"
    ]
@@ -1998,6 +2079,17 @@
    ]
   },
   {
+   "id": "hf2612.41929",
+   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+   "url": "https://huggingface.co/papers/2612.41929",
+   "ts": 1798138800000,
+   "src": "HF Papers",
+   "score": 1,
+   "ps": [
+    "lexicon"
+   ]
+  },
+  {
    "id": "hn51039208",
    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
    "url": "https://news.ycombinator.com/item?id=51039208",
@@ -2038,7 +2130,7 @@
    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
    "ts": 1798078428000,
    "src": "Hacker News",
-   "score": 468,
+   "score": 469,
    "ps": [
     "orbix"
    ]
@@ -2539,7 +2631,7 @@
    "url": "https://huggingface.co/papers/2612.43762",
    "ts": 1798052400000,
    "src": "HF Papers",
-   "score": 2,
+   "score": 4,
    "ps": [
     "lexicon"
    ]
@@ -2606,7 +2698,7 @@
    "url": "https://news.ycombinator.com/item?id=51019938",
    "ts": 1798013228000,
    "src": "Hacker News",
-   "score": 1651,
+   "score": 1652,
    "ps": [
     "orbix"
    ]

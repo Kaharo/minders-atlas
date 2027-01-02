@@ -1,14 +1,102 @@
 {
  "month": "2027-01",
- "updated": "2027-01-01T12:16:17.577Z",
+ "updated": "2027-01-02T11:09:41.877Z",
  "items": [
+  {
+   "id": "hn51157653",
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "ts": 1798877753000,
+   "src": "Hacker News",
+   "score": 78,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51155017",
+   "title": "Gemini 4 Neon is in a sustained nerf",
+   "url": "https://www.nerfcheck.com",
+   "ts": 1798853958000,
+   "src": "Hacker News",
+   "score": 50,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51154827",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "ts": 1798852487000,
+   "src": "Hacker News",
+   "score": 279,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51153304",
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "url": "https://news.ycombinator.com/item?id=51153304",
+   "ts": 1798843663000,
+   "src": "Hacker News",
+   "score": 41,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51147543",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "ts": 1798815889000,
+   "src": "Hacker News",
+   "score": 457,
+   "ps": [
+    "archive"
+   ]
+  },
+  {
+   "id": "hn51147014",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "ts": 1798812739000,
+   "src": "Hacker News",
+   "score": 574,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51145835",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "ts": 1798804957000,
+   "src": "Hacker News",
+   "score": 426,
+   "ps": [
+    "orbix"
+   ]
+  },
   {
    "id": "hn51143884",
    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
    "url": "https://github.com/openai/codex/issues/71902",
    "ts": 1798788070000,
    "src": "Hacker News",
-   "score": 481,
+   "score": 972,
+   "ps": [
+    "orbix"
+   ]
+  },
+  {
+   "id": "hn51143447",
+   "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+   "url": "https://henrygetz.github.io/PhotoBomb3D/",
+   "ts": 1798783227000,
+   "src": "Hacker News",
+   "score": 54,
    "ps": [
     "orbix"
    ]
