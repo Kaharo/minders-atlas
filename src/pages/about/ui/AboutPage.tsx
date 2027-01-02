@@ -6,6 +6,7 @@ import { useReveal } from '@/shared/ui/DotField';
 import { Icon } from '@/shared/ui/icons';
 import { Wordmark } from '@/shared/ui/Wordmark';
 import { ContactBlock, StudioFooter } from '@/widgets/lab';
+import { TeamCards } from '@/widgets/team';
 import x from '@/shared/ui/studio.module.css';
 
 /** О студии: что делаем, как работаем, команда, направления. Работы основателя у работодателя здесь не выдаются за проекты студии. */
@@ -47,6 +48,7 @@ export function AboutPage() {
               <span style={{ display: 'flex', flexDirection: 'column', gap: 6 }}><span className={x.workTitle}>{t('Қанат Базаралы', 'Kanat Bazaraly')}</span><span className={x.mono}>{t('основатель', 'founder')}</span></span>
               <span className={x.h3}>→</span>
             </Link>
+            <TeamCards />
             <div className={x.tiles}>
               <div data-reveal=""><h3 className={x.h3}>{t('Инженерия', 'Engineering')}</h3></div>
               <div data-reveal=""><h3 className={x.h3}>{t('Дизайн', 'Design')}</h3></div>

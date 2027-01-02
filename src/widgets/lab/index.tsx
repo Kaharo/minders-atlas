@@ -6,6 +6,7 @@ import { Wordmark } from '@/shared/ui/Wordmark';
 import { Mosaic } from '@/shared/ui/Mosaic';
 import type { IconName } from '@/shared/ui/icons';
 import { DIRECTIONS } from '@/entities/lab/portfolio';
+import { PEOPLE } from '@/entities/lab/people';
 import { openAtlas } from '@/widgets/atlas-window';
 import x from '@/shared/ui/studio.module.css';
 
@@ -135,6 +136,7 @@ export function StudioFooter() {
           <h4>{t('О нас', 'About')}</h4>
           <Link to="/about">{t('Студия', 'Studio')}</Link>
           <Link to="/about/kanat">{t('Қанат Базаралы', 'Kanat Bazaraly')}</Link>
+          {PEOPLE.map(p => <Link key={p.id} to={`/about/${p.id}`}>{pick(p.first)} {pick(p.last)}</Link>)}
         </div>
         <div>
           <h4>{t('Контакты', 'Contact')}</h4>

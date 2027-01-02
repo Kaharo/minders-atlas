@@ -9,6 +9,7 @@ import { PulsePage } from '@/pages/pulse';
 import { GlossaryPage } from '@/pages/glossary';
 import { AboutPage } from '@/pages/about';
 import { KanatPage } from '@/pages/kanat';
+import { PersonPage } from '@/pages/person';
 import { WorkPage } from '@/pages/work';
 import { LearningPage } from '@/pages/learning';
 import { ProgramPage } from '@/pages/program';
@@ -52,6 +53,7 @@ export const router = createBrowserRouter([
       { path: ROUTES.pulse, element: <PulsePage /> },
       { path: ROUTES.about, element: <AboutPage /> },
       { path: ROUTES.kanat, element: <KanatPage /> },
+      { path: '/about/:id', element: <PersonPage /> },
       { path: '/work/:id', element: <WorkPage /> },
       { path: ROUTES.products, element: <ProductsPage /> },
       { path: '/products/:id', element: <DirectionPage /> },
